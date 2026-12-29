@@ -1,0 +1,13 @@
+{
+  "exclude": [
+    "adobe", "appwrite", "bing", "capcut", "colab", "cybercut", "docsearch", "figma", "make",
+    "notion", "obsidian", "railway", "rsshub", "zapier", "zeabur"
+  ],
+  "agent": [
+    "amp", "antigravity", "claudecode", "cline", "codebuddy", "codeflicker", "commandcode", "copilot",
+    "cursor", "devin", "geminicli", "githubcopilot", "goose", "hermesagent", "junie", "kilocode",
+    "kiro", "manus", "openclaw", "opencode", "openhands", "qoder", "roocode", "trae", "windsurf",
+    "zencoder"
+  ],
+  "gateway": ["openrouter", "vercel", "cloudflare", "aihubmix", "aimlapi", "poe", "glama"]
+}

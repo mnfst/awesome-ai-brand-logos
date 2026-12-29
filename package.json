@@ -1,0 +1,15 @@
+{
+  "name": "llm-provider-logos",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Logos of LLM providers, models, gateways and agents, as SVG and PNG, in colour, black and white.",
+  "license": "MIT",
+  "type": "module",
+  "repository": "github:mnfst/llm-provider-logos",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "seed": "node scripts/seed.mjs",
+    "import:lobe": "node scripts/import-lobe.mjs",
+    "build:index": "node scripts/build-index.mjs"
+  }
+}
