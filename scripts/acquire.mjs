@@ -190,7 +190,7 @@ const acquire = async (browser, bench, brand) => {
 
 const browser = await chromium.launch();
 const benchContext = await browser.newContext({ viewport: { width: 1200, height: 800 } });
-const bench = await benchContext.newPage();
+let bench = await benchContext.newPage();
 await bench.setContent('<body style="margin:0"></body>');
 const report = [];
 for (const brand of queue) {
@@ -202,6 +202,10 @@ for (const brand of queue) {
     ]);
   } catch (e) {
     result = { ok: false, reason: String(e.message).split('\n')[0].slice(0, 160) };
+    // A brand that ran out of time may still be working: the next one gets a page of its own.
+    await bench.close().catch(() => {});
+    bench = await benchContext.newPage();
+    await bench.setContent('<body style="margin:0"></body>');
   }
   report.push({ slug: brand.slug, name: brand.name, ...result });
   console.log(`${result.ok ? 'ok  ' : 'no  '} ${brand.slug}: ${result.ok ? result.files.join(', ') : result.reason}`);

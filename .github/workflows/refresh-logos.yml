@@ -14,6 +14,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  actions: write
 
 concurrency:
   group: refresh-logos
@@ -65,6 +66,8 @@ jobs:
             git commit -q -m "feat: $(sed 's/^\(.\)/\L\1/' "$out/title.txt")"
             git push -q origin "$branch"
             node scripts/ci/pull-request.mjs "$RUNNER_TEMP/report.json" --out "$out" --update --sha "$(git rev-parse HEAD)"
+            # A pull request opened by a workflow does not start the Check workflow by itself.
+            gh workflow run check.yml --ref "$branch"
             pr=$(gh pr create --base main --head "$branch" --title "$(cat "$out/title.txt")" --body-file "$out/body.md")
             node scripts/ci/pull-request.mjs "$RUNNER_TEMP/report.json" --out "$out" --update --pr "$pr"
             cat "$out/body.md" >> "$GITHUB_STEP_SUMMARY"
