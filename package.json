@@ -13,6 +13,12 @@
     "seed": "node scripts/seed.mjs",
     "import:lobe": "node scripts/import-lobe.mjs",
     "build:index": "node scripts/build-index.mjs",
-    "build:readme": "node scripts/build-readme.mjs"
+    "build:readme": "node scripts/build-readme.mjs",
+    "acquire": "node scripts/acquire.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "pngjs": "^7.0.0",
+    "svgo": "^4.1.0"
   }
 }

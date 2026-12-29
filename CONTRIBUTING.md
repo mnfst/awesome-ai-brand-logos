@@ -15,14 +15,20 @@ scripts/                         seed, import and build
 
 ## Where a logo comes from
 
-A logo comes from the brand's own kit or website when there is one, and from
-[Lobe Icons](https://github.com/lobehub/lobe-icons) otherwise. `meta.json` records the origin
+A logo comes from the brand's own website when it can be taken there as clean SVG, and from
+[Lobe Icons](https://github.com/lobehub/lobe-icons) otherwise.
+
+`scripts/acquire.mjs` takes it from the website. It opens the site in a browser as a light and as
+a dark page, reads the logo of the header as the site draws it, and cuts it into the symbol, the
+lettering and the full logo. It draws nothing itself: a logo that is a bitmap, that writes its
+name with a font, or that it cannot find is refused with the reason. `meta.json` records the origin
 of every file.
 
 ## Scripts
 
 ```
 npm run seed                      rebuild data/brands.json from the upstream lists
+npm run acquire -- --slug x --name X --website https://x.com    take a logo from the brand's site
 npm run import:lobe -- openai     import a brand's drawings from Lobe Icons
 npm run build:index               rebuild index.json from logos/
 npm run build:readme              rebuild the grid of README.md from index.json
