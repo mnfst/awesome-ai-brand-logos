@@ -1,0 +1,48 @@
+{
+  "slug": "primalabs",
+  "name": "PrimaLabs",
+  "category": "provider",
+  "website": "https://docs.primalabs.ai",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-29"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-29",
+    "from": "https://docs.primalabs.ai/inference/introduction",
+    "hash": "575387fb258fd462"
+  },
+  "files": {
+    "lockup-dark.svg": {
+      "origin": "official",
+      "source": "https://mintcdn.com/prima-labs-ai/2HDEkAJ-OjCo05XV/logo/wordmark-white.svg?fit=max&auto=format&n=2HDEkAJ-OjCo05XV&q=85&s=e962616a1f08cc4eb106bac6a76eb910"
+    },
+    "lockup-light.svg": {
+      "origin": "official",
+      "source": "https://mintcdn.com/prima-labs-ai/2HDEkAJ-OjCo05XV/logo/wordmark-white.svg?fit=max&auto=format&n=2HDEkAJ-OjCo05XV&q=85&s=e962616a1f08cc4eb106bac6a76eb910",
+      "adapted": "Repainted for a light page from the logo the site shows on a dark page"
+    },
+    "mark-dark.svg": {
+      "origin": "official",
+      "source": "https://mintcdn.com/prima-labs-ai/2HDEkAJ-OjCo05XV/logo/wordmark-white.svg?fit=max&auto=format&n=2HDEkAJ-OjCo05XV&q=85&s=e962616a1f08cc4eb106bac6a76eb910"
+    },
+    "mark-light.svg": {
+      "origin": "official",
+      "source": "https://mintcdn.com/prima-labs-ai/2HDEkAJ-OjCo05XV/logo/wordmark-white.svg?fit=max&auto=format&n=2HDEkAJ-OjCo05XV&q=85&s=e962616a1f08cc4eb106bac6a76eb910",
+      "adapted": "Repainted for a light page from the logo the site shows on a dark page"
+    },
+    "wordmark-dark.svg": {
+      "origin": "official",
+      "source": "https://mintcdn.com/prima-labs-ai/2HDEkAJ-OjCo05XV/logo/wordmark-white.svg?fit=max&auto=format&n=2HDEkAJ-OjCo05XV&q=85&s=e962616a1f08cc4eb106bac6a76eb910"
+    },
+    "wordmark-light.svg": {
+      "origin": "official",
+      "source": "https://mintcdn.com/prima-labs-ai/2HDEkAJ-OjCo05XV/logo/wordmark-white.svg?fit=max&auto=format&n=2HDEkAJ-OjCo05XV&q=85&s=e962616a1f08cc4eb106bac6a76eb910",
+      "adapted": "Repainted for a light page from the logo the site shows on a dark page"
+    }
+  }
+}
