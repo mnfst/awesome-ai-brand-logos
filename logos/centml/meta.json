@@ -12,49 +12,46 @@
       "since": "2026-12-29"
     }
   ],
-  "missing": [
-    "wordmark-color.svg"
-  ],
   "files": {
-    "mark-black.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (centml.svg)"
-    },
-    "mark-white.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (centml.svg)"
-    },
-    "mark-color.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (centml-color.svg)"
-    },
-    "wordmark-black.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (centml-text.svg)"
-    },
-    "wordmark-white.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (centml-text.svg)"
-    },
     "lockup-black.svg": {
       "origin": "lobe-icons",
       "license": "MIT",
       "source": "https://github.com/lobehub/lobe-icons (centml-brand.svg)"
+    },
+    "lockup-light.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (centml-brand-color.svg)"
     },
     "lockup-white.svg": {
       "origin": "lobe-icons",
       "license": "MIT",
       "source": "https://github.com/lobehub/lobe-icons (centml-brand.svg)"
     },
-    "lockup-color.svg": {
+    "mark-black.svg": {
       "origin": "lobe-icons",
       "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (centml-brand-color.svg)"
+      "source": "https://github.com/lobehub/lobe-icons (centml.svg)"
+    },
+    "mark-light.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (centml-color.svg)"
+    },
+    "mark-white.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (centml.svg)"
+    },
+    "wordmark-dark.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (centml-text.svg)"
+    },
+    "wordmark-light.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (centml-text.svg)"
     }
   }
 }

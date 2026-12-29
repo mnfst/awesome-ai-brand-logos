@@ -12,49 +12,46 @@
       "since": "2026-12-29"
     }
   ],
-  "missing": [
-    "wordmark-color.svg"
-  ],
   "files": {
-    "mark-black.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (stability.svg)"
-    },
-    "mark-white.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (stability.svg)"
-    },
-    "mark-color.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (stability-color.svg)"
-    },
-    "wordmark-black.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (stability-text.svg)"
-    },
-    "wordmark-white.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (stability-text.svg)"
-    },
     "lockup-black.svg": {
       "origin": "lobe-icons",
       "license": "MIT",
       "source": "https://github.com/lobehub/lobe-icons (stability-brand.svg)"
+    },
+    "lockup-light.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (stability-brand-color.svg)"
     },
     "lockup-white.svg": {
       "origin": "lobe-icons",
       "license": "MIT",
       "source": "https://github.com/lobehub/lobe-icons (stability-brand.svg)"
     },
-    "lockup-color.svg": {
+    "mark-black.svg": {
       "origin": "lobe-icons",
       "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (stability-brand-color.svg)"
+      "source": "https://github.com/lobehub/lobe-icons (stability.svg)"
+    },
+    "mark-light.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (stability-color.svg)"
+    },
+    "mark-white.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (stability.svg)"
+    },
+    "wordmark-dark.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (stability-text.svg)"
+    },
+    "wordmark-light.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (stability-text.svg)"
     }
   }
 }

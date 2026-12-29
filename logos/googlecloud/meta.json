@@ -12,37 +12,36 @@
       "since": "2026-12-29"
     }
   ],
-  "missing": [],
   "files": {
-    "mark-black.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (googlecloud.svg)"
-    },
-    "mark-white.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (googlecloud.svg)"
-    },
-    "mark-color.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (googlecloud-color.svg)"
-    },
     "lockup-black.svg": {
       "origin": "lobe-icons",
       "license": "MIT",
       "source": "https://github.com/lobehub/lobe-icons (googlecloud-brand.svg)"
+    },
+    "lockup-light.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (googlecloud-brand-color.svg)"
     },
     "lockup-white.svg": {
       "origin": "lobe-icons",
       "license": "MIT",
       "source": "https://github.com/lobehub/lobe-icons (googlecloud-brand.svg)"
     },
-    "lockup-color.svg": {
+    "mark-black.svg": {
       "origin": "lobe-icons",
       "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (googlecloud-brand-color.svg)"
+      "source": "https://github.com/lobehub/lobe-icons (googlecloud.svg)"
+    },
+    "mark-light.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (googlecloud-color.svg)"
+    },
+    "mark-white.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (googlecloud.svg)"
     }
   }
 }

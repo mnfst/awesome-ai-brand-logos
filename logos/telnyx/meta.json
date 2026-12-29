@@ -12,24 +12,20 @@
       "since": "2026-12-29"
     }
   ],
-  "missing": [
-    "lockup-color.svg",
-    "mark-color.svg"
-  ],
   "files": {
-    "lockup-black.svg": {
+    "lockup-dark.svg": {
       "origin": "official",
       "source": "https://telnyx.com/images/dec-home/telnyx-black.svg"
     },
-    "lockup-white.svg": {
+    "lockup-light.svg": {
       "origin": "official",
       "source": "https://telnyx.com/images/dec-home/telnyx-black.svg"
     },
-    "mark-black.svg": {
+    "mark-dark.svg": {
       "origin": "official",
       "source": "https://telnyx.com/images/dec-home/telnyx-black.svg"
     },
-    "mark-white.svg": {
+    "mark-light.svg": {
       "origin": "official",
       "source": "https://telnyx.com/images/dec-home/telnyx-black.svg"
     }

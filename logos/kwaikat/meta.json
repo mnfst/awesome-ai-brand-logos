@@ -12,16 +12,13 @@
       "since": "2026-12-29"
     }
   ],
-  "missing": [
-    "mark-color.svg"
-  ],
   "files": {
-    "mark-black.svg": {
+    "mark-dark.svg": {
       "origin": "lobe-icons",
       "license": "MIT",
       "source": "https://github.com/lobehub/lobe-icons (kwaikat.svg)"
     },
-    "mark-white.svg": {
+    "mark-light.svg": {
       "origin": "lobe-icons",
       "license": "MIT",
       "source": "https://github.com/lobehub/lobe-icons (kwaikat.svg)"
@@ -31,15 +28,15 @@
       "license": "MIT",
       "source": "https://github.com/lobehub/lobe-icons (kwaikat-text.svg)"
     },
+    "wordmark-light.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (kwaikat-text-color.svg)"
+    },
     "wordmark-white.svg": {
       "origin": "lobe-icons",
       "license": "MIT",
       "source": "https://github.com/lobehub/lobe-icons (kwaikat-text.svg)"
-    },
-    "wordmark-color.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (kwaikat-text-color.svg)"
     }
   }
 }

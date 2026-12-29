@@ -12,18 +12,12 @@
       "since": "2026-12-29"
     }
   ],
-  "missing": [
-    "lockup-black.svg",
-    "lockup-white.svg",
-    "mark-black.svg",
-    "mark-white.svg"
-  ],
   "files": {
-    "lockup-color.svg": {
+    "lockup-light.svg": {
       "origin": "official",
       "source": "https://withmartian.com"
     },
-    "mark-color.svg": {
+    "mark-light.svg": {
       "origin": "official",
       "source": "https://withmartian.com"
     }

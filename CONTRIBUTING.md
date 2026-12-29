@@ -3,7 +3,7 @@
 ## Layout
 
 ```
-logos/<slug>/mark-color.svg      one file per shape and tint
+logos/<slug>/mark-light.svg      one file per shape and page (light, dark)
 logos/<slug>/meta.json           name, category, website, aliases, origin of each file
 logos/<slug>/v1/                 the previous logo, kept when a brand changes its own
 index.json                       generated catalogue of the logos served
@@ -17,7 +17,7 @@ scripts/                         seed, import and build
 
 A logo comes from the brand's own kit or website when there is one, and from
 [Lobe Icons](https://github.com/lobehub/lobe-icons) otherwise. `meta.json` records the origin
-of every file, and lists under `missing` the files still to source.
+of every file.
 
 ## Scripts
 

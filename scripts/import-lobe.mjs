@@ -66,6 +66,21 @@ for (const brand of wanted) {
     continue;
   }
 
+  // Files are named by use. A colour logo is the one for a light page, and the black and white
+  // drawings stay beside it; without colour, black is for a light page and white for a dark one.
+  for (const { shape } of SHAPES) {
+    const move = (from, to) => {
+      if (!files[`${shape}-${from}.svg`]) return;
+      files[`${shape}-${to}.svg`] = files[`${shape}-${from}.svg`];
+      delete files[`${shape}-${from}.svg`];
+    };
+    if (files[`${shape}-color.svg`]) move('color', 'light');
+    else {
+      move('black', 'light');
+      move('white', 'dark');
+    }
+  }
+
   const dir = new URL(`${brand.slug}/`, outDir);
   await mkdir(dir, { recursive: true });
   for (const [name, file] of Object.entries(files)) await writeFile(new URL(name, dir), file.svg);
@@ -75,14 +90,9 @@ for (const brand of wanted) {
     name: brand.name,
     category: brand.category,
     website: brand.website,
-    color: null,
     aliases: [],
     version: 1,
     versions: [{ version: 1, since: today }],
-    // Lobe Icons has no colour drawing for these: source them from the brand.
-    missing: SHAPES.map(({ shape }) => `${shape}-color.svg`).filter(
-      (name) => files[name.replace('-color', '-black')] && !files[name],
-    ),
     files: Object.fromEntries(
       Object.entries(files).map(([name, file]) => [
         name,

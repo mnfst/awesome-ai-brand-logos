@@ -12,41 +12,36 @@
       "since": "2026-12-29"
     }
   ],
-  "missing": [
-    "mark-color.svg",
-    "wordmark-color.svg",
-    "lockup-color.svg"
-  ],
   "files": {
-    "mark-black.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (replicate.svg)"
-    },
-    "mark-white.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (replicate.svg)"
-    },
-    "wordmark-black.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (replicate-text.svg)"
-    },
-    "wordmark-white.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (replicate-text.svg)"
-    },
-    "lockup-black.svg": {
+    "lockup-dark.svg": {
       "origin": "lobe-icons",
       "license": "MIT",
       "source": "https://github.com/lobehub/lobe-icons (replicate-brand.svg)"
     },
-    "lockup-white.svg": {
+    "lockup-light.svg": {
       "origin": "lobe-icons",
       "license": "MIT",
       "source": "https://github.com/lobehub/lobe-icons (replicate-brand.svg)"
+    },
+    "mark-dark.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (replicate.svg)"
+    },
+    "mark-light.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (replicate.svg)"
+    },
+    "wordmark-dark.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (replicate-text.svg)"
+    },
+    "wordmark-light.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (replicate-text.svg)"
     }
   }
 }

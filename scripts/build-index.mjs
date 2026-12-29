@@ -13,20 +13,28 @@ for (const dirent of await readdir(logos, { withFileTypes: true })) {
   if (meta.slug !== dirent.name) throw new Error(`logos/${dirent.name}/meta.json says slug "${meta.slug}"`);
   const files = Object.keys(meta.files).sort();
   const has = (name) => files.includes(name);
-  const colour = has('mark-color.svg');
+  // For each shape, the file to show on a light page and on a dark page.
+  // A brand that draws one version only gets it on both.
+  const light = {};
+  const dark = {};
+  for (const shape of ['mark', 'wordmark', 'lockup']) {
+    if (!has(`${shape}-light.svg`)) continue;
+    light[shape] = `${shape}-light.svg`;
+    dark[shape] = has(`${shape}-dark.svg`) ? `${shape}-dark.svg` : light[shape];
+  }
+  const first = ['mark', 'lockup', 'wordmark'].find((shape) => light[shape]);
+  if (!first) throw new Error(`logos/${dirent.name} has no logo for a light page`);
   entries.push({
     slug: meta.slug,
     name: meta.name,
     category: meta.category,
     website: meta.website,
-    color: meta.color,
     aliases: meta.aliases,
     version: meta.version,
-    // The mark to show on a light page and on a dark page.
-    default: {
-      light: colour ? 'mark-color.svg' : 'mark-black.svg',
-      dark: has('mark-color-dark.svg') ? 'mark-color-dark.svg' : colour ? 'mark-color.svg' : 'mark-white.svg',
-    },
+    // The logo to show when one is enough: the mark, or the full logo when the brand has no mark.
+    default: { light: light[first], dark: dark[first] },
+    light,
+    dark,
     files,
   });
 }

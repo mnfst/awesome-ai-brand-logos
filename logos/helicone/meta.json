@@ -12,22 +12,16 @@
       "since": "2026-12-29"
     }
   ],
-  "missing": [
-    "lockup-black.svg",
-    "lockup-white.svg",
-    "mark-black.svg",
-    "mark-white.svg"
-  ],
   "files": {
-    "lockup-color-dark.svg": {
+    "lockup-dark.svg": {
       "origin": "official",
       "source": "https://www.helicone.ai/static/logo-text.svg"
     },
-    "lockup-color.svg": {
+    "lockup-light.svg": {
       "origin": "official",
       "source": "https://www.helicone.ai/static/logo-text.svg"
     },
-    "mark-color.svg": {
+    "mark-light.svg": {
       "origin": "official",
       "source": "https://www.helicone.ai/static/logo-text.svg"
     }

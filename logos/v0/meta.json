@@ -12,16 +12,13 @@
       "since": "2026-12-29"
     }
   ],
-  "missing": [
-    "mark-color.svg"
-  ],
   "files": {
-    "mark-black.svg": {
+    "mark-dark.svg": {
       "origin": "lobe-icons",
       "license": "MIT",
       "source": "https://github.com/lobehub/lobe-icons (v0.svg)"
     },
-    "mark-white.svg": {
+    "mark-light.svg": {
       "origin": "lobe-icons",
       "license": "MIT",
       "source": "https://github.com/lobehub/lobe-icons (v0.svg)"

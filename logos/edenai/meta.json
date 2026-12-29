@@ -12,15 +12,12 @@
       "since": "2026-12-29"
     }
   ],
-  "missing": [
-    "mark-color.svg"
-  ],
   "files": {
-    "mark-black.svg": {
+    "mark-dark.svg": {
       "origin": "official",
       "source": "https://docs.edenai.co/logo/light.svg"
     },
-    "mark-white.svg": {
+    "mark-light.svg": {
       "origin": "official",
       "source": "https://docs.edenai.co/logo/light.svg"
     }
