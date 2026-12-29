@@ -1308,6 +1308,28 @@
     ]
   },
   {
+    "slug": "bothub",
+    "name": "Bothub",
+    "category": "gateway",
+    "website": "https://bothub.ru",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
+    ]
+  },
+  {
     "slug": "brave",
     "name": "Brave",
     "category": "provider",
@@ -3267,6 +3289,28 @@
     ]
   },
   {
+    "slug": "freemodel",
+    "name": "FreeModel",
+    "category": "gateway",
+    "website": "https://freemodel.dev",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg"
+    },
+    "files": [
+      "mark-dark.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "friendli",
     "name": "Friendli",
     "category": "provider",
@@ -4091,6 +4135,28 @@
       "mark-white.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "hyper",
+    "name": "Charm Hyper",
+    "category": "provider",
+    "website": "https://hyper.charm.land",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
     ]
   },
   {
@@ -5312,6 +5378,28 @@
     ]
   },
   {
+    "slug": "logits",
+    "name": "Logits",
+    "category": "provider",
+    "website": "https://logits.com",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg"
+    },
+    "files": [
+      "mark-dark.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "longcat",
     "name": "LongCat",
     "category": "model",
@@ -6211,6 +6299,36 @@
       "mark-black.svg",
       "mark-light.svg",
       "mark-white.svg",
+      "wordmark-dark.svg",
+      "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "nodecode",
+    "name": "Nodecode",
+    "category": "agent",
+    "website": "https://nodecode.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "wordmark": "wordmark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg",
+      "wordmark": "wordmark-dark.svg",
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
+      "mark-dark.svg",
+      "mark-light.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
     ]
