@@ -18,10 +18,15 @@
       "license": "MIT",
       "source": "https://github.com/lobehub/lobe-icons (comfyui.svg)"
     },
-    "mark-light.svg": {
+    "mark-dark.svg": {
       "origin": "lobe-icons",
       "license": "MIT",
       "source": "https://github.com/lobehub/lobe-icons (comfyui-color.svg)"
+    },
+    "mark-light.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (comfyui.svg)"
     },
     "mark-white.svg": {
       "origin": "lobe-icons",

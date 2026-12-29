@@ -1,0 +1,42 @@
+name: Check
+
+# Every pull request and every push to main: each brand's files match its meta.json, each SVG is
+# clean, and each logo the change touches can be seen on a light and on a dark page.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Files and meta.json of every brand
+        run: node scripts/check.mjs
+      - name: Brands this change touches
+        id: touched
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if ! git cat-file -e "$BASE^{commit}" 2>/dev/null; then BASE=$(git rev-parse HEAD~1); fi
+          slugs=$(git diff --name-only --diff-filter=d "$BASE" HEAD -- logos | sed -n 's#^logos/\([^/]*\)/.*#\1#p' | sort -u | head -80 | tr '\n' ' ')
+          echo "slugs=$slugs" >> "$GITHUB_OUTPUT"
+      - name: Draw them on a light and on a dark page
+        if: steps.touched.outputs.slugs != ''
+        env:
+          SLUGS: ${{ steps.touched.outputs.slugs }}
+        run: |
+          npx playwright install --with-deps chromium
+          node scripts/check.mjs --render $SLUGS

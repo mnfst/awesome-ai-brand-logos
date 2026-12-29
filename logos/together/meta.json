@@ -18,6 +18,12 @@
       "license": "MIT",
       "source": "https://github.com/lobehub/lobe-icons (together-brand.svg)"
     },
+    "lockup-dark.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (together-brand-color.svg)",
+      "adapted": "Black parts repainted white for a dark page"
+    },
     "lockup-light.svg": {
       "origin": "lobe-icons",
       "license": "MIT",

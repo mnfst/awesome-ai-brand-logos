@@ -469,7 +469,10 @@ export function adaptLogo({ markup, page }) {
         return w > 0 && h > 0 && (w * h) / (b.width * b.height || 1) > 0.9;
       });
       if (onTop) continue;
-      node.setAttribute(attr, page === 'light' ? 'rgb(0, 0, 0)' : 'rgb(255, 255, 255)');
+      const paint = page === 'light' ? 'rgb(0, 0, 0)' : 'rgb(255, 255, 255)';
+      node.setAttribute(attr, paint);
+      // A stylesheet inside the file wins over the attribute.
+      if (getComputedStyle(node).getPropertyValue(attr) !== paint) node.style.setProperty(attr, paint);
       changed++;
     }
   });

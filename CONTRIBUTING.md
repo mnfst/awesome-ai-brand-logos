@@ -29,6 +29,7 @@ of every file.
 ```
 npm run seed                      rebuild data/brands.json from the upstream lists
 npm run acquire -- --slug x --name X --website https://x.com    take a logo from the brand's site
+npm run check -- --render x       check a brand's files and draw them on a light and a dark page
 npm run import:lobe -- openai     import a brand's drawings from Lobe Icons
 npm run build:index               rebuild index.json from logos/
 npm run build:readme              rebuild the grid of README.md from index.json
