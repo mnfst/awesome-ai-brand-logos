@@ -1,0 +1,44 @@
+name: Publish
+
+# After every change to the logos on main: rebuilds index.json and the README grid,
+# then tells the registry which brands are live.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'logos/**'
+      - 'scripts/build-*.mjs'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Rebuild index.json and the README grid
+        run: |
+          node scripts/build-index.mjs
+          node scripts/build-readme.mjs
+          if ! git diff --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -q -am "chore: rebuild index.json and the README grid"
+            git push -q origin HEAD:main
+          fi
+      - name: Tell the registry which brands are live
+        env:
+          REPORT_URL: ${{ secrets.LOGOS_REPORT_URL }}
+        run: |
+          jq '{results: [.[] | {slug, status: "LIVE"}], run: {kind: "live"}}' index.json > "$RUNNER_TEMP/live.json"
+          curl -fsS --retry 3 --max-time 600 -X POST -H 'Content-Type: application/json' --data @"$RUNNER_TEMP/live.json" "$REPORT_URL"
