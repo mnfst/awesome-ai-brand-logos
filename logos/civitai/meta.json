@@ -1,0 +1,48 @@
+{
+  "slug": "civitai",
+  "name": "Civitai",
+  "category": "provider",
+  "website": "https://civitai.com",
+  "color": null,
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-29"
+    }
+  ],
+  "missing": [],
+  "files": {
+    "mark-black.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (civitai.svg)"
+    },
+    "mark-white.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (civitai.svg)"
+    },
+    "mark-color.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (civitai-color.svg)"
+    },
+    "wordmark-black.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (civitai-text.svg)"
+    },
+    "wordmark-white.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (civitai-text.svg)"
+    },
+    "wordmark-color.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (civitai-text-color.svg)"
+    }
+  }
+}

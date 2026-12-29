@@ -1,0 +1,41 @@
+{
+  "slug": "parasail",
+  "name": "Parasail",
+  "category": "provider",
+  "website": "https://parasail.io/",
+  "color": null,
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-29"
+    }
+  ],
+  "missing": [
+    "mark-color.svg",
+    "wordmark-color.svg"
+  ],
+  "files": {
+    "mark-black.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (parasail.svg)"
+    },
+    "mark-white.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (parasail.svg)"
+    },
+    "wordmark-black.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (parasail-text.svg)"
+    },
+    "wordmark-white.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (parasail-text.svg)"
+    }
+  }
+}

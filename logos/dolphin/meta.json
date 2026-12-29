@@ -1,0 +1,41 @@
+{
+  "slug": "dolphin",
+  "name": "Dolphin (dphnAI)",
+  "category": "model",
+  "website": "https://dphn.ai",
+  "color": null,
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-29"
+    }
+  ],
+  "missing": [
+    "mark-color.svg",
+    "wordmark-color.svg"
+  ],
+  "files": {
+    "mark-black.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (dolphin.svg)"
+    },
+    "mark-white.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (dolphin.svg)"
+    },
+    "wordmark-black.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (dolphin-text.svg)"
+    },
+    "wordmark-white.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (dolphin-text.svg)"
+    }
+  }
+}

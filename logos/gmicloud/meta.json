@@ -1,0 +1,41 @@
+{
+  "slug": "gmicloud",
+  "name": "GMI Cloud",
+  "category": "provider",
+  "website": "https://gmicloud.ai",
+  "color": null,
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-29"
+    }
+  ],
+  "missing": [
+    "mark-color.svg",
+    "wordmark-color.svg"
+  ],
+  "files": {
+    "mark-black.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (gmicloud.svg)"
+    },
+    "mark-white.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (gmicloud.svg)"
+    },
+    "wordmark-black.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (gmicloud-text.svg)"
+    },
+    "wordmark-white.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (gmicloud-text.svg)"
+    }
+  }
+}

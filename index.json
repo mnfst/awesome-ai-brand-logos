@@ -1,1 +1,6842 @@
-[]
+[
+  {
+    "slug": "ace",
+    "name": "ACE",
+    "category": "model",
+    "website": "https://github.com/ace-step/ACE-Step",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "adobefirefly",
+    "name": "Firefly (Adobe)",
+    "category": "app",
+    "website": "https://firefly.adobe.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "agentvoice",
+    "name": "AgentVoice",
+    "category": "provider",
+    "website": "https://agentvoice.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "agnesai",
+    "name": "Agnes AI",
+    "category": "app",
+    "website": "https://agnes-ai.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "agui",
+    "name": "AG-UI",
+    "category": "app",
+    "website": "https://ag-ui.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "ai2",
+    "name": "Ai2",
+    "category": "model",
+    "website": "https://allenai.org/",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "ai21",
+    "name": "Ai21Labs (Jamba)",
+    "category": "model",
+    "website": "https://huggingface.co/ai21labs",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "lockup-black.svg",
+      "lockup-color.svg",
+      "lockup-white.svg",
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "ai302",
+    "name": "302.AI",
+    "category": "provider",
+    "website": "https://302.ai/",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "ai360",
+    "name": "Ai360 (360智脑)",
+    "category": "provider",
+    "website": "https://ai.360.com/",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "aihubmix",
+    "name": "AiHubMix (推理时代)",
+    "category": "gateway",
+    "website": "https://aihubmix.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "aimass",
+    "name": "AiMass (紫东太初)",
+    "category": "provider",
+    "website": "https://ai-maas.wair.ac.cn",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "aimlapi",
+    "name": "AI/ML API",
+    "category": "gateway",
+    "website": "https://aimlapi.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "aionlabs",
+    "name": "AionLabs",
+    "category": "model",
+    "website": "https://aionlabs.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "airjelly",
+    "name": "AirJelly",
+    "category": "app",
+    "website": "https://airjelly.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "aistudio",
+    "name": "AI Studio (Google)",
+    "category": "provider",
+    "website": "https://aistudio.google.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "akashchat",
+    "name": "AkashChat",
+    "category": "provider",
+    "website": "https://chatapi.akash.network",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "alephalpha",
+    "name": "AlephAlpha",
+    "category": "provider",
+    "website": "https://aleph-alpha.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "alibaba",
+    "name": "Alibaba",
+    "category": "provider",
+    "website": "https://alibaba.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "lockup-black.svg",
+      "lockup-color.svg",
+      "lockup-white.svg",
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "alibabacloud",
+    "name": "AlibabaCloud (阿里云)",
+    "category": "provider",
+    "website": "https://aliyun.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "amdradeoncloud",
+    "name": "AMD Radeon Cloud",
+    "category": "provider",
+    "website": "https://developer.amd.com.cn/radeon",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "amp",
+    "name": "Amp",
+    "category": "agent",
+    "website": "https://ampcode.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "anspire",
+    "name": "Anspire",
+    "category": "provider",
+    "website": "https://anspire.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "antgroup",
+    "name": "AntGroup",
+    "category": "provider",
+    "website": "https://antgroup.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "lockup-black.svg",
+      "lockup-color.svg",
+      "lockup-white.svg",
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "anthropic",
+    "name": "Anthropic",
+    "category": "provider",
+    "website": "https://anthropic.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "antigravity",
+    "name": "Antigravity (Google)",
+    "category": "agent",
+    "website": "https://antigravity.google",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "anyscale",
+    "name": "Anyscale",
+    "category": "provider",
+    "website": "https://anyscale.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "apertis",
+    "name": "Apertis",
+    "category": "provider",
+    "website": "https://apertis.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "apple",
+    "name": "Apple",
+    "category": "provider",
+    "website": "https://apple.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "arcee",
+    "name": "Arcee",
+    "category": "model",
+    "website": "https://arcee.ai/",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "askverdict",
+    "name": "AskVerdict",
+    "category": "app",
+    "website": "https://askverdict.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "assemblyai",
+    "name": "AssemblyAI",
+    "category": "model",
+    "website": "https://assemblyai.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "atlascloud",
+    "name": "AtlasCloud",
+    "category": "provider",
+    "website": "https://atlascloud.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "automatic",
+    "name": "Automatic1111 (SD Webui)",
+    "category": "app",
+    "website": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "aws",
+    "name": "AWS",
+    "category": "provider",
+    "website": "https://aws.amazon.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "lockup-black.svg",
+      "lockup-color.svg",
+      "lockup-white.svg",
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "aya",
+    "name": "Aya (Cohere)",
+    "category": "model",
+    "website": "https://cohere.com/research/aya",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "azure",
+    "name": "Microsoft Azure",
+    "category": "provider",
+    "website": "https://azure.microsoft.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "azureai",
+    "name": "AzureAI",
+    "category": "provider",
+    "website": "https://ai.azure.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "baai",
+    "name": "BAAI (智源研究院)",
+    "category": "model",
+    "website": "https://baai.ac.cn",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "baichuan",
+    "name": "Baichuan (百川)",
+    "category": "model",
+    "website": "https://baichuan-ai.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "baidu",
+    "name": "Baidu",
+    "category": "provider",
+    "website": "https://baidu.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "lockup-black.svg",
+      "lockup-color.svg",
+      "lockup-white.svg",
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "baiducloud",
+    "name": "BaiduCloud (百度智能云)",
+    "category": "provider",
+    "website": "https://cloud.baidu.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "bailian",
+    "name": "Bailian (阿里云百炼)",
+    "category": "provider",
+    "website": "https://bailian.console.aliyun.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "baseten",
+    "name": "Baseten",
+    "category": "provider",
+    "website": "https://baseten.co",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "bedrock",
+    "name": "Bedrock (AWS)",
+    "category": "provider",
+    "website": "https://aws.amazon.com/bedrock",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "bfl",
+    "name": "Black Forest Labs (bfl)",
+    "category": "provider",
+    "website": "https://bfl.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "bilibili",
+    "name": "Bilibili (哔哩哔哩)",
+    "category": "provider",
+    "website": "https://github.com/bilibili",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "bilibiliindex",
+    "name": "Bilibili Index (Index Team)",
+    "category": "model",
+    "website": "https://huggingface.co/IndexTeam",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "bocha",
+    "name": "Bocha (博查)",
+    "category": "provider",
+    "website": "https://open.bochaai.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "brave",
+    "name": "Brave",
+    "category": "provider",
+    "website": "https://brave.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "briaai",
+    "name": "BRIA AI",
+    "category": "provider",
+    "website": "https://bria.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "browserless",
+    "name": "Browserless",
+    "category": "provider",
+    "website": "https://browserless.js.org",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "burncloud",
+    "name": "BurnCloud",
+    "category": "provider",
+    "website": "https://ai.burncloud.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "bytedance",
+    "name": "ByteDance",
+    "category": "provider",
+    "website": "https://bytedance.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "lockup-black.svg",
+      "lockup-color.svg",
+      "lockup-white.svg",
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "celestoai",
+    "name": "CelestoAI",
+    "category": "app",
+    "website": "https://celesto.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "centml",
+    "name": "CentML",
+    "category": "provider",
+    "website": "https://centml.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "lockup-black.svg",
+      "lockup-color.svg",
+      "lockup-white.svg",
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "cerebras",
+    "name": "Cerebras",
+    "category": "provider",
+    "website": "https://cerebras.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "lockup-black.svg",
+      "lockup-color.svg",
+      "lockup-white.svg",
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "chatglm",
+    "name": "ChatGLM (智谱)",
+    "category": "model",
+    "website": "https://github.com/THUDM/ChatGLM-6B",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "cheaperinference",
+    "name": "Cheaper Inference",
+    "category": "provider",
+    "website": "https://cheaperinference.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "cherrystudio",
+    "name": "Cherry Studio",
+    "category": "app",
+    "website": "https://cherry-ai.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "chutes",
+    "name": "Chutes",
+    "category": "provider",
+    "website": "https://chutes.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "civitai",
+    "name": "Civitai",
+    "category": "provider",
+    "website": "https://civitai.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-color.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "claude",
+    "name": "Claude",
+    "category": "model",
+    "website": "https://claude.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "claudecode",
+    "name": "Claude Code",
+    "category": "agent",
+    "website": "https://code.claude.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "cline",
+    "name": "Cline",
+    "category": "agent",
+    "website": "https://cline.bot",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "clipdrop",
+    "name": "Clipdrop",
+    "category": "app",
+    "website": "https://clipdrop.co",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "cloudflare",
+    "name": "Cloudflare",
+    "category": "gateway",
+    "website": "https://cloudflare.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "codebuddy",
+    "name": "CodeBuddy",
+    "category": "agent",
+    "website": "https://codebuddy.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "codeflicker",
+    "name": "CodeFlicker",
+    "category": "agent",
+    "website": "https://codeflicker.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "codegeex",
+    "name": "CodeGeeX",
+    "category": "model",
+    "website": "https://codegeex.cn/",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "codex",
+    "name": "Codex (OpenAI)",
+    "category": "model",
+    "website": "https://openai.com/codex",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "cogvideo",
+    "name": "CogVideo",
+    "category": "model",
+    "website": "https://github.com/THUDM/CogVideo",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "cogview",
+    "name": "CogView",
+    "category": "model",
+    "website": "https://github.com/THUDM/CogView3",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "cohere",
+    "name": "Cohere",
+    "category": "provider",
+    "website": "https://cohere.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "cometapi",
+    "name": "Comet API",
+    "category": "provider",
+    "website": "https://cometapi.com/",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "comfyui",
+    "name": "ComfyUI",
+    "category": "app",
+    "website": "https://comfy.org",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "commanda",
+    "name": "CommandA (Cohere)",
+    "category": "model",
+    "website": "https://cohere.com/blog/command",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "commandcode",
+    "name": "Command Code",
+    "category": "agent",
+    "website": "https://commandcode.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "copilot",
+    "name": "Microsoft Copilot",
+    "category": "agent",
+    "website": "https://copilot.microsoft.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "copilotkit",
+    "name": "CopilotKit",
+    "category": "app",
+    "website": "https://copilotkit.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "coqui",
+    "name": "Coqui",
+    "category": "app",
+    "website": "https://github.com/coqui-ai/TTS",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "coze",
+    "name": "Coze",
+    "category": "app",
+    "website": "https://coze.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "crewai",
+    "name": "CrewAI",
+    "category": "app",
+    "website": "https://crewai.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "lockup-black.svg",
+      "lockup-color.svg",
+      "lockup-white.svg",
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "crusoe",
+    "name": "Crusoe",
+    "category": "provider",
+    "website": "https://crusoe.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "cursor",
+    "name": "Cursor",
+    "category": "agent",
+    "website": "https://cursor.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "dalle",
+    "name": "DALL·E (OpenAI)",
+    "category": "model",
+    "website": "https://openai.com/dall-e-3",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "dbrx",
+    "name": "DBRX (Databricks)",
+    "category": "model",
+    "website": "https://databricks.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "lockup-black.svg",
+      "lockup-color.svg",
+      "lockup-white.svg",
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "decart",
+    "name": "Decart",
+    "category": "provider",
+    "website": "https://decart.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "deepai",
+    "name": "DeepAI",
+    "category": "app",
+    "website": "https://deepai.org",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "deepcogito",
+    "name": "Deep Cogito",
+    "category": "model",
+    "website": "https://deepcogito.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "deepinfra",
+    "name": "DeepInfra",
+    "category": "provider",
+    "website": "https://deepinfra.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "deepl",
+    "name": "DeepL",
+    "category": "app",
+    "website": "https://deepl.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "deepmind",
+    "name": "DeepMind (Google)",
+    "category": "provider",
+    "website": "https://deepmind.google",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "deepseek",
+    "name": "DeepSeek",
+    "category": "model",
+    "website": "https://deepseek.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "devin",
+    "name": "Devin",
+    "category": "agent",
+    "website": "https://devin.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "dify",
+    "name": "Dify",
+    "category": "app",
+    "website": "https://dify.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-color.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "digitalocean",
+    "name": "DigitalOcean",
+    "category": "provider",
+    "website": "https://digitalocean.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "doc2x",
+    "name": "Doc2X",
+    "category": "app",
+    "website": "https://doc2x.noedgeai.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "dolphin",
+    "name": "Dolphin (dphnAI)",
+    "category": "model",
+    "website": "https://dphn.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "dothoosh",
+    "name": "DotHoosh",
+    "category": "provider",
+    "website": "https://gateway.dothoosh.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "dotsstudio",
+    "name": "Dots Studio",
+    "category": "model",
+    "website": "https://studio.dots.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "doubao",
+    "name": "Doubao (豆包)",
+    "category": "model",
+    "website": "https://team.doubao.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "dreammachine",
+    "name": "DreamMachine (Luma)",
+    "category": "app",
+    "website": "https://lumalabs.ai/dream-machine",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "elevenlabs",
+    "name": "ElevenLabs",
+    "category": "model",
+    "website": "https://elevenlabs.io",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "elevenx",
+    "name": "11x",
+    "category": "app",
+    "website": "https://11x.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "empiriolabs",
+    "name": "EmpirioLabs AI",
+    "category": "provider",
+    "website": "https://empiriolabs.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "essentialai",
+    "name": "Essential AI",
+    "category": "model",
+    "website": "https://essential.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "exa",
+    "name": "Exa",
+    "category": "provider",
+    "website": "https://exa.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "fal",
+    "name": "Fal",
+    "category": "provider",
+    "website": "https://fal.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "fastgpt",
+    "name": "FastGPT",
+    "category": "app",
+    "website": "https://tryfastgpt.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "featherless",
+    "name": "Featherless.ai",
+    "category": "provider",
+    "website": "https://featherless.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "firecrawl",
+    "name": "Firecrawl",
+    "category": "app",
+    "website": "https://firecrawl.dev",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "fireworks",
+    "name": "Fireworks",
+    "category": "provider",
+    "website": "https://fireworks.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "fishaudio",
+    "name": "FishAudio (Bert)",
+    "category": "model",
+    "website": "https://github.com/fishaudio",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "flexai",
+    "name": "FlexAI",
+    "category": "provider",
+    "website": "https://flex.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "flora",
+    "name": "Flora",
+    "category": "app",
+    "website": "https://florafauna.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "flowith",
+    "name": "Flowith",
+    "category": "app",
+    "website": "https://flowith.io",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "flux",
+    "name": "Flux (black forest labs)",
+    "category": "model",
+    "website": "https://blackforestlabs.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "friendli",
+    "name": "Friendli",
+    "category": "provider",
+    "website": "https://friendli.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "gemini",
+    "name": "Gemini (Google)",
+    "category": "model",
+    "website": "https://deepmind.google/technologies/gemini",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "lockup-black.svg",
+      "lockup-color.svg",
+      "lockup-white.svg",
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "geminicli",
+    "name": "Gemini CLI",
+    "category": "agent",
+    "website": "https://geminicli.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "gemma",
+    "name": "Gemma (Google)",
+    "category": "model",
+    "website": "https://ai.google.dev/gemma",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "giteeai",
+    "name": "GiteeAI",
+    "category": "provider",
+    "website": "https://ai-assets.gitee.com/",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "github",
+    "name": "Github",
+    "category": "provider",
+    "website": "https://github.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "githubcopilot",
+    "name": "Github Copilot",
+    "category": "agent",
+    "website": "https://github.com/features/copilot",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "glama",
+    "name": "Glama",
+    "category": "gateway",
+    "website": "https://glama.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "glif",
+    "name": "Glif",
+    "category": "app",
+    "website": "https://glif.app",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "glmv",
+    "name": "GLM-V",
+    "category": "model",
+    "website": "https://huggingface.co/zai-org/GLM-4.1V-9B-Thinking",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "gmicloud",
+    "name": "GMI Cloud",
+    "category": "provider",
+    "website": "https://gmicloud.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "google",
+    "name": "Google",
+    "category": "provider",
+    "website": "https://google.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "lockup-black.svg",
+      "lockup-color.svg",
+      "lockup-white.svg",
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg"
+    ]
+  },
+  {
+    "slug": "googlecloud",
+    "name": "GoogleCloud",
+    "category": "provider",
+    "website": "https://cloud.google.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "lockup-black.svg",
+      "lockup-color.svg",
+      "lockup-white.svg",
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg"
+    ]
+  },
+  {
+    "slug": "goose",
+    "name": "Goose (codename)",
+    "category": "agent",
+    "website": "https://block.github.io/goose",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "gradio",
+    "name": "Gradio",
+    "category": "app",
+    "website": "https://gradio.app",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "greenpt",
+    "name": "GreenPT",
+    "category": "provider",
+    "website": "https://greenpt.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "greptile",
+    "name": "Greptile",
+    "category": "app",
+    "website": "https://greptile.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "grok",
+    "name": "Grok (xAI)",
+    "category": "model",
+    "website": "https://grok.x.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "grokbot",
+    "name": "Grok Bot",
+    "category": "app",
+    "website": "https://x.ai/bot",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "groq",
+    "name": "Groq",
+    "category": "provider",
+    "website": "https://wow.groq.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "hailuo",
+    "name": "Hailuo (海螺)",
+    "category": "app",
+    "website": "https://hailuoai.video",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "haiper",
+    "name": "Haiper",
+    "category": "app",
+    "website": "https://haiper.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "happyhorse",
+    "name": "HappyHorse",
+    "category": "model",
+    "website": "https://happyhorse.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "hedra",
+    "name": "Hedra",
+    "category": "app",
+    "website": "https://hedra.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "hermesagent",
+    "name": "Hermes Agent",
+    "category": "agent",
+    "website": "https://hermes-agent.nousresearch.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "higress",
+    "name": "Higress",
+    "category": "provider",
+    "website": "https://higress.cn/",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "huawei",
+    "name": "Huawei",
+    "category": "provider",
+    "website": "https://huawei.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "huaweicloud",
+    "name": "HuaweiCloud (华为云)",
+    "category": "provider",
+    "website": "https://huaweicloud.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "huggingface",
+    "name": "HuggingFace",
+    "category": "provider",
+    "website": "https://huggingface.co",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "hunyuan",
+    "name": "Hunyuan (腾讯混元)",
+    "category": "model",
+    "website": "https://hunyuan.tencent.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "hyperbolic",
+    "name": "Hyperbolic",
+    "category": "provider",
+    "website": "https://hyperbolic.xyz",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "ibm",
+    "name": "IBM (Granite)",
+    "category": "provider",
+    "website": "https://huggingface.co/ibm-granite",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "ideogram",
+    "name": "Ideogram",
+    "category": "app",
+    "website": "https://ideogram.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "iflytekcloud",
+    "name": "IFlyTekCloud (讯飞开放平台)",
+    "category": "provider",
+    "website": "https://xfyun.cn",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "inception",
+    "name": "Inception Labs",
+    "category": "model",
+    "website": "https://inceptionlabs.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "inceptron",
+    "name": "Inceptron",
+    "category": "provider",
+    "website": "https://inceptron.io",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "inference",
+    "name": "Inference",
+    "category": "provider",
+    "website": "https://inference.net",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "infermatic",
+    "name": "Infermatic",
+    "category": "provider",
+    "website": "https://infermatic.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "infinigence",
+    "name": "Infinigence (无问芯穹)",
+    "category": "provider",
+    "website": "https://cloud.infini-ai.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "inflection",
+    "name": "Inflection",
+    "category": "model",
+    "website": "https://inflection.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "internlm",
+    "name": "InternLM",
+    "category": "provider",
+    "website": "https://internlm.intern-ai.org.cn",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "ionet",
+    "name": "io.net",
+    "category": "provider",
+    "website": "https://io.net",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "jimeng",
+    "name": "Jimeng (即梦)",
+    "category": "app",
+    "website": "https://jimeng.jianying.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "jina",
+    "name": "Jina AI",
+    "category": "provider",
+    "website": "https://jina.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "junie",
+    "name": "Junie",
+    "category": "agent",
+    "website": "https://jetbrains.com/junie",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "kagi",
+    "name": "Kagi",
+    "category": "provider",
+    "website": "https://kagi.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "kilocode",
+    "name": "Kilo Code",
+    "category": "agent",
+    "website": "https://kilo.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "kimi",
+    "name": "Kimi",
+    "category": "app",
+    "website": "https://kimi.moonshot.cn",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "kiro",
+    "name": "Kiro",
+    "category": "agent",
+    "website": "https://kiro.dev",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "kling",
+    "name": "Kling (可灵)",
+    "category": "app",
+    "website": "https://klingai.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "kluster",
+    "name": "Kluster",
+    "category": "provider",
+    "website": "https://kluster.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "kolors",
+    "name": "Kolors (快手可图)",
+    "category": "model",
+    "website": "https://kolors.kuaishou.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "krea",
+    "name": "Krea",
+    "category": "app",
+    "website": "https://krea.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "kwaikat",
+    "name": "KwaiKAT (KAT-Coder)",
+    "category": "model",
+    "website": "https://streamlake.ai/product/kat-coder",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-color.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "kwaipilot",
+    "name": "Kwaipilot",
+    "category": "model",
+    "website": "https://kwaipilot.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "lambda",
+    "name": "Lambda",
+    "category": "provider",
+    "website": "https://lambdalabs.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "langchain",
+    "name": "LangChain",
+    "category": "app",
+    "website": "https://langchain.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "langfuse",
+    "name": "Langfuse",
+    "category": "app",
+    "website": "https://langfuse.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "langgraph",
+    "name": "LangGraph (LangChain)",
+    "category": "app",
+    "website": "https://langchain.com/LangGraph",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "langsmith",
+    "name": "LangSmith (LangChain)",
+    "category": "app",
+    "website": "https://langchain.com/langsmith",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "leptonai",
+    "name": "LeptonAI",
+    "category": "provider",
+    "website": "https://lepton.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "lg",
+    "name": "LG AI (KMMLU/EXAONE)",
+    "category": "provider",
+    "website": "https://lgresearch.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "lightricks",
+    "name": "Lightricks",
+    "category": "app",
+    "website": "https://lightricks.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "ling",
+    "name": "Ling (百灵)",
+    "category": "model",
+    "website": "https://www.ant-ling.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "liquid",
+    "name": "Liquid",
+    "category": "model",
+    "website": "https://liquid.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "livekit",
+    "name": "LiveKit",
+    "category": "app",
+    "website": "https://livekit.io",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "llamaindex",
+    "name": "LlamaIndex",
+    "category": "app",
+    "website": "https://llamaindex.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "llava",
+    "name": "LLaVA",
+    "category": "model",
+    "website": "https://github.com/haotian-liu/LLaVA",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "llmapi",
+    "name": "LLM API",
+    "category": "provider",
+    "website": "https://llmapi.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "llmgateway",
+    "name": "LLM Gateway",
+    "category": "provider",
+    "website": "https://llmgateway.io",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "lmstudio",
+    "name": "LM Studio",
+    "category": "provider",
+    "website": "https://lmstudio.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "lobebase",
+    "name": "LobeBase",
+    "category": "provider",
+    "website": "https://lobebase.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "lobehub",
+    "name": "LobeHub",
+    "category": "provider",
+    "website": "https://lobehub.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "lobot",
+    "name": "Lobot",
+    "category": "app",
+    "website": "https://lobot.im",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "longcat",
+    "name": "LongCat",
+    "category": "model",
+    "website": "https://longcat.chat/",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "lovable",
+    "name": "Lovable",
+    "category": "app",
+    "website": "https://lovable.dev",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "lovart",
+    "name": "Lovart",
+    "category": "app",
+    "website": "https://lovart.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "luma",
+    "name": "Luma",
+    "category": "app",
+    "website": "https://lumalabs.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "magic",
+    "name": "Magic",
+    "category": "model",
+    "website": "https://magic.dev",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "magpie",
+    "name": "Magpie",
+    "category": "provider",
+    "website": "https://usemagpie.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "manus",
+    "name": "Manus",
+    "category": "agent",
+    "website": "https://manus.im",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "mastra",
+    "name": "Mastra",
+    "category": "app",
+    "website": "https://mastra.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "mcp",
+    "name": "MCP (Model Context Protocol)",
+    "category": "app",
+    "website": "https://modelcontextprotocol.io",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "mcpso",
+    "name": "MCP.so",
+    "category": "app",
+    "website": "https://mcp.so",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "menlo",
+    "name": "MENLO (Lucy/Jan-nano)",
+    "category": "provider",
+    "website": "https://menlo.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "meshy",
+    "name": "Meshy",
+    "category": "model",
+    "website": "https://meshy.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "meta",
+    "name": "Meta",
+    "category": "provider",
+    "website": "https://llama.meta.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "lockup-black.svg",
+      "lockup-color.svg",
+      "lockup-white.svg",
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "metaai",
+    "name": "MetaAI",
+    "category": "app",
+    "website": "https://meta.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "metagpt",
+    "name": "MetaGPT",
+    "category": "app",
+    "website": "https://github.com/FoundationAgents/MetaGPT",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "microsoft",
+    "name": "Microsoft",
+    "category": "provider",
+    "website": "https://microsoft.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "midjourney",
+    "name": "Midjourney",
+    "category": "app",
+    "website": "https://midjourney.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "minimax",
+    "name": "Minimax",
+    "category": "model",
+    "website": "https://api.minimax.chat",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "mistral",
+    "name": "Mistral",
+    "category": "model",
+    "website": "https://mistral.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "modelscope",
+    "name": "ModelScope (魔搭)",
+    "category": "provider",
+    "website": "https://modelscope.cn",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "monica",
+    "name": "Monica",
+    "category": "app",
+    "website": "https://monica.im",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "moonshot",
+    "name": "Moonshot (月之暗面)",
+    "category": "provider",
+    "website": "https://moonshot.cn",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "morph",
+    "name": "Morph",
+    "category": "model",
+    "website": "https://morphllm.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "moxt",
+    "name": "Moxt",
+    "category": "app",
+    "website": "https://moxt.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "muse",
+    "name": "Muse (Meta)",
+    "category": "model",
+    "website": "https://muse.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "myshell",
+    "name": "MyShell",
+    "category": "app",
+    "website": "https://myshell.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "n8n",
+    "name": "n8n",
+    "category": "app",
+    "website": "https://n8n.io",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "nanobanana",
+    "name": "Nano Banana (Google)",
+    "category": "model",
+    "website": "https://gemini.google/overview/image-generation",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "nebius",
+    "name": "Nebius",
+    "category": "provider",
+    "website": "https://nebius.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "newapi",
+    "name": "New API",
+    "category": "provider",
+    "website": "https://newapi.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "nextbit",
+    "name": "Nextbit",
+    "category": "provider",
+    "website": "https://nextbit256.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "notebooklm",
+    "name": "NotebookLM",
+    "category": "app",
+    "website": "https://notebooklm.google",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "nousresearch",
+    "name": "NousResearch (Hermes)",
+    "category": "provider",
+    "website": "https://nousresearch.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "nova",
+    "name": "Nova (AWS)",
+    "category": "model",
+    "website": "https://nova.amazon.com/",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "novelai",
+    "name": "NovelAI",
+    "category": "app",
+    "website": "https://novelai.net",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "novita",
+    "name": "Novita",
+    "category": "provider",
+    "website": "https://novita.ai/",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "nplcloud",
+    "name": "NPLCloud",
+    "category": "provider",
+    "website": "https://nlpcloud.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "nvidia",
+    "name": "Nvidia (Nemotron)",
+    "category": "provider",
+    "website": "https://nvidia.com/en-us/ai-on-rtx/chat-with-rtx-generative-ai/",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "ollama",
+    "name": "Ollama",
+    "category": "provider",
+    "website": "https://ollama.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "omlx",
+    "name": "oMLX",
+    "category": "provider",
+    "website": "https://omlx.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "openai",
+    "name": "OpenAI (ChatGPT)",
+    "category": "provider",
+    "website": "https://openai.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "openchat",
+    "name": "OpenChat",
+    "category": "model",
+    "website": "https://huggingface.co/openchat",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "openclaw",
+    "name": "OpenClaw (MoltBot/ClawdBot)",
+    "category": "agent",
+    "website": "https://openclaw.dev",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "opencode",
+    "name": "opencode",
+    "category": "agent",
+    "website": "https://opencode.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "openhands",
+    "name": "OpenHands",
+    "category": "agent",
+    "website": "https://openhands.dev",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "openhuman",
+    "name": "OpenHuman",
+    "category": "app",
+    "website": "https://tinyhumans.ai/openhuman",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "openrouter",
+    "name": "OpenRouter",
+    "category": "gateway",
+    "website": "https://openrouter.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "openwebui",
+    "name": "OpenWebUI",
+    "category": "app",
+    "website": "https://openwebui.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "palm",
+    "name": "PaLM (Google)",
+    "category": "model",
+    "website": "https://ai.google/discover/palm2",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "parasail",
+    "name": "Parasail",
+    "category": "provider",
+    "website": "https://parasail.io/",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "perceptron",
+    "name": "Perceptron",
+    "category": "model",
+    "website": "https://perceptron.inc",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "perplexity",
+    "name": "Perplexity",
+    "category": "provider",
+    "website": "https://perplexity.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "phala",
+    "name": "Phala",
+    "category": "provider",
+    "website": "https://phala.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "phidata",
+    "name": "Phidata",
+    "category": "app",
+    "website": "https://phidata.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "phind",
+    "name": "Phind",
+    "category": "model",
+    "website": "https://phind.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "pi",
+    "name": "Pi Agent",
+    "category": "provider",
+    "website": "https://pi.dev",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "pika",
+    "name": "Pika",
+    "category": "app",
+    "website": "https://pika.art",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "pixverse",
+    "name": "PixVerse",
+    "category": "app",
+    "website": "https://app.pixverse.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "player2",
+    "name": "Player2",
+    "category": "app",
+    "website": "https://player2.game",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "poe",
+    "name": "Poe",
+    "category": "gateway",
+    "website": "https://poe.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "pollinations",
+    "name": "Pollinations",
+    "category": "app",
+    "website": "https://pollinations.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "poolside",
+    "name": "Poolside",
+    "category": "model",
+    "website": "https://poolside.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "ppio",
+    "name": "PPIO",
+    "category": "provider",
+    "website": "https://ppinfra.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "lockup-black.svg",
+      "lockup-color.svg",
+      "lockup-white.svg",
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "prunaai",
+    "name": "Pruna AI",
+    "category": "model",
+    "website": "https://pruna.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "pydanticai",
+    "name": "PydanticAI",
+    "category": "app",
+    "website": "https://ai.pydantic.dev",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "qingyan",
+    "name": "Qingyan (智谱清言)",
+    "category": "app",
+    "website": "https://chatglm.cn",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "qiniu",
+    "name": "Qiniu (七牛云)",
+    "category": "provider",
+    "website": "https://qiniu.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "qoder",
+    "name": "Qoder",
+    "category": "agent",
+    "website": "https://qoder.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "qwen",
+    "name": "Qwen (千问)",
+    "category": "model",
+    "website": "https://huggingface.co/Qwen",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "recraft",
+    "name": "Recraft",
+    "category": "app",
+    "website": "https://recraft.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "reflection",
+    "name": "Reflection",
+    "category": "provider",
+    "website": "https://reflection.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "reka",
+    "name": "Reka",
+    "category": "model",
+    "website": "https://reka.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "relace",
+    "name": "Relace",
+    "category": "model",
+    "website": "https://relace.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "replicate",
+    "name": "Replicate",
+    "category": "provider",
+    "website": "https://replicate.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "lockup-black.svg",
+      "lockup-white.svg",
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "replit",
+    "name": "Replit",
+    "category": "app",
+    "website": "https://replit.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "reve",
+    "name": "Reve",
+    "category": "model",
+    "website": "https://app.reve.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "roocode",
+    "name": "RooCode",
+    "category": "agent",
+    "website": "https://roocode.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "runway",
+    "name": "Runway",
+    "category": "app",
+    "website": "https://runwayml.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "rwkv",
+    "name": "RWKV",
+    "category": "model",
+    "website": "https://github.com/RWKV",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "sakana",
+    "name": "Sakana",
+    "category": "model",
+    "website": "https://sakana.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "sambanova",
+    "name": "SambaNova",
+    "category": "provider",
+    "website": "https://sambanova.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "search1api",
+    "name": "Search1API",
+    "category": "provider",
+    "website": "https://search1api.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "searchapi",
+    "name": "SearchApi",
+    "category": "provider",
+    "website": "https://searchapi.io",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "searxng",
+    "name": "SearXNG",
+    "category": "provider",
+    "website": "https://searxng.org",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "sensenova",
+    "name": "SenseNova (商汤)",
+    "category": "model",
+    "website": "https://platform.sensenova.cn",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "lockup-black.svg",
+      "lockup-color.svg",
+      "lockup-white.svg",
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "siliconcloud",
+    "name": "SiliconCloud (SiliconFlow)",
+    "category": "provider",
+    "website": "https://siliconflow.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "sillytavern",
+    "name": "SillyTavern",
+    "category": "app",
+    "website": "https://github.com/SillyTavern",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "skywork",
+    "name": "Skywork (天工)",
+    "category": "model",
+    "website": "https://skywork.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "slock",
+    "name": "Slock",
+    "category": "app",
+    "website": "https://slock.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "smithery",
+    "name": "Smithery",
+    "category": "app",
+    "website": "https://smithery.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "snowflake",
+    "name": "Snowflake",
+    "category": "provider",
+    "website": "https://snowflake.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "sophnet",
+    "name": "SophNet",
+    "category": "provider",
+    "website": "https://sophnet.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "sora",
+    "name": "Sora (OpenAI)",
+    "category": "model",
+    "website": "https://platform.openai.com/docs/models/sora-2",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "spark",
+    "name": "Spark (讯飞星火)",
+    "category": "model",
+    "website": "https://xinghuo.xfyun.cn",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "speedai",
+    "name": "SpeedAI",
+    "category": "provider",
+    "website": "https://speedai.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "stability",
+    "name": "Stability (StableDiffusion)",
+    "category": "provider",
+    "website": "https://deepmind.google/technologies/gemini",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "lockup-black.svg",
+      "lockup-color.svg",
+      "lockup-white.svg",
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "statecloud",
+    "name": "StateCloud (天翼云)",
+    "category": "provider",
+    "website": "https://ctyun.cn/act/xirang/deepseek",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "stepfun",
+    "name": "Stepfun (阶跃星辰)",
+    "category": "model",
+    "website": "https://stepfun.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "straico",
+    "name": "Straico",
+    "category": "provider",
+    "website": "https://straico.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "streamlake",
+    "name": "StreamLake",
+    "category": "provider",
+    "website": "https://streamlake.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "sub2api",
+    "name": "Sub2API",
+    "category": "provider",
+    "website": "https://sub2api.org",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "submodel",
+    "name": "SubModel",
+    "category": "provider",
+    "website": "https://submodel.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "suno",
+    "name": "Suno",
+    "category": "app",
+    "website": "https://app.suno.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "sync",
+    "name": "Sync",
+    "category": "app",
+    "website": "https://sync.so",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "tabbit",
+    "name": "Tabbit",
+    "category": "app",
+    "website": "https://tabbit.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "targon",
+    "name": "Targon",
+    "category": "provider",
+    "website": "https://targon.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "tavily",
+    "name": "Tavily",
+    "category": "app",
+    "website": "https://tavily.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "tencent",
+    "name": "Tencent",
+    "category": "provider",
+    "website": "https://tencent.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "lockup-black.svg",
+      "lockup-color.svg",
+      "lockup-white.svg",
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "tencentcloud",
+    "name": "TencentCloud (腾讯云)",
+    "category": "provider",
+    "website": "https://cloud.tencent.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "tiangong",
+    "name": "Tiangong (天工)",
+    "category": "app",
+    "website": "https://tiangong.cn",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "tii",
+    "name": "Technology Innovation Institute (Falcon)",
+    "category": "provider",
+    "website": "https://tii.ae",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "together",
+    "name": "together.ai",
+    "category": "provider",
+    "website": "https://together.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "lockup-black.svg",
+      "lockup-color.svg",
+      "lockup-white.svg",
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "topazlabs",
+    "name": "TopazLabs",
+    "category": "app",
+    "website": "https://topazlabs.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "trae",
+    "name": "TRAE",
+    "category": "agent",
+    "website": "https://trae.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "tripo",
+    "name": "Tripo",
+    "category": "app",
+    "website": "https://tripo3d.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "turix",
+    "name": "TuriX",
+    "category": "app",
+    "website": "https://turix.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "typesafeai",
+    "name": "TypeSafe AI",
+    "category": "provider",
+    "website": "https://typesafe.ai/",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "udio",
+    "name": "Udio",
+    "category": "app",
+    "website": "https://udio.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "unionalpha",
+    "name": "Union Alpha",
+    "category": "model",
+    "website": "https://union-alpha.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "unsloth",
+    "name": "Unsloth",
+    "category": "provider",
+    "website": "https://unsloth.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "unstructured",
+    "name": "Unstructured",
+    "category": "app",
+    "website": "https://unstructured.io",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "upstage",
+    "name": "Upstage",
+    "category": "provider",
+    "website": "https://upstage.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "v0",
+    "name": "V0 (Vercel)",
+    "category": "app",
+    "website": "https://v0.dev",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg"
+    ]
+  },
+  {
+    "slug": "vectorizerai",
+    "name": "Vectorizer.AI",
+    "category": "app",
+    "website": "https://vectorizer.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "venice",
+    "name": "Venice",
+    "category": "app",
+    "website": "https://venice.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "vercel",
+    "name": "Vercel",
+    "category": "gateway",
+    "website": "https://sdk.vercel.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "vertexai",
+    "name": "VertexAI (Google)",
+    "category": "provider",
+    "website": "https://cloud.google.com/generative-ai-studio",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "vidu",
+    "name": "Vidu",
+    "category": "app",
+    "website": "https://vidu.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "viggle",
+    "name": "Viggle",
+    "category": "app",
+    "website": "https://viggle.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "vllm",
+    "name": "vLLM",
+    "category": "provider",
+    "website": "https://github.com/vllm-project",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "volcengine",
+    "name": "Volcengine (火山引擎)",
+    "category": "provider",
+    "website": "https://volcengine.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "voyage",
+    "name": "Voyage",
+    "category": "model",
+    "website": "https://voyageai.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "wafer",
+    "name": "Wafer",
+    "category": "provider",
+    "website": "https://wafer.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "wandb",
+    "name": "Weights & Biases",
+    "category": "app",
+    "website": "https://wandb.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "wavespeed",
+    "name": "WaveSpeed",
+    "category": "provider",
+    "website": "https://wavespeed.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "wenxin",
+    "name": "Wenxin (文心)",
+    "category": "model",
+    "website": "https://yiyan.baidu.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "windsurf",
+    "name": "Windsurf",
+    "category": "agent",
+    "website": "https://windsurf.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "workbuddy",
+    "name": "WorkBuddy",
+    "category": "app",
+    "website": "https://workbuddy.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "workersai",
+    "name": "WorkersAI (Cloudflare)",
+    "category": "provider",
+    "website": "https://developers.cloudflare.com/workers-ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "worldrouter",
+    "name": "WorldRouter",
+    "category": "provider",
+    "website": "https://worldrouter.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "xai",
+    "name": "xAI",
+    "category": "provider",
+    "website": "https://x.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "xiaomimimo",
+    "name": "Xiaomi MiMo",
+    "category": "model",
+    "website": "https://platform.xiaomimimo.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "xinference",
+    "name": "Xinference",
+    "category": "provider",
+    "website": "https://github.com/xorbitsai/inference",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "xpay",
+    "name": "Xpay",
+    "category": "provider",
+    "website": "https://xpay.sh",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "xuanyuan",
+    "name": "Xuanyuan (度小满轩辕)",
+    "category": "model",
+    "website": "https://github.com/Duxiaoman-DI/XuanYuan",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "yandex",
+    "name": "Yandex",
+    "category": "provider",
+    "website": "https://ai.yandex.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "yi",
+    "name": "Yi (零一万物)",
+    "category": "model",
+    "website": "https://github.com/01-ai/Yi",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "youmind",
+    "name": "YouMind",
+    "category": "app",
+    "website": "https://youmind.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "yuanbao",
+    "name": "Yuanbao (腾讯元宝)",
+    "category": "app",
+    "website": "https://yuanbao.tencent.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "zai",
+    "name": "Z.ai",
+    "category": "app",
+    "website": "https://z.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "zencoder",
+    "name": "Zencoder",
+    "category": "agent",
+    "website": "https://zencoder.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "zenmux",
+    "name": "ZenMux",
+    "category": "provider",
+    "website": "https://zenmux.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "zeroone",
+    "name": "01.AI (零一万物)",
+    "category": "provider",
+    "website": "https://lingyiwanwu.com/",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "zhipu",
+    "name": "Zhipu (智谱)",
+    "category": "provider",
+    "website": "https://zhipuai.cn",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg",
+      "wordmark-black.svg",
+      "wordmark-white.svg"
+    ]
+  }
+]

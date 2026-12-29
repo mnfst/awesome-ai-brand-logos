@@ -11,6 +11,9 @@ for (const dirent of await readdir(logos, { withFileTypes: true })) {
   if (!dirent.isDirectory()) continue;
   const meta = JSON.parse(await readFile(new URL(`${dirent.name}/meta.json`, logos), 'utf8'));
   if (meta.slug !== dirent.name) throw new Error(`logos/${dirent.name}/meta.json says slug "${meta.slug}"`);
+  const files = Object.keys(meta.files).sort();
+  const has = (name) => files.includes(name);
+  const colour = has('mark-color.svg');
   entries.push({
     slug: meta.slug,
     name: meta.name,
@@ -19,7 +22,12 @@ for (const dirent of await readdir(logos, { withFileTypes: true })) {
     color: meta.color,
     aliases: meta.aliases,
     version: meta.version,
-    files: Object.keys(meta.files).sort(),
+    // The mark to show on a light page and on a dark page.
+    default: {
+      light: colour ? 'mark-color.svg' : 'mark-black.svg',
+      dark: has('mark-color-dark.svg') ? 'mark-color-dark.svg' : colour ? 'mark-color.svg' : 'mark-white.svg',
+    },
+    files,
   });
 }
 
