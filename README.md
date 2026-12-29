@@ -33,6 +33,9 @@ of each shape for that page, and `default` the file to show when one logo is eno
 
 `@1` follows every release of major version 1. Pin an exact tag to freeze a logo.
 
+When a brand changes its logo, the new files take the same paths. The files it had before stay
+under `logos/<brand>/v1/`, then `v2/`, and `version` in `index.json` gives the current number.
+
 ## Logos
 
 <!-- LOGOS:START -->

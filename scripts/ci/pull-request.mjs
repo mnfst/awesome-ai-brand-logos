@@ -23,7 +23,8 @@ const refused = report.filter((r) => !r.ok && !r.skipped);
 
 const names = taken.map((r) => r.name);
 const shown = names.slice(0, 4).join(', ') + (names.length > 4 ? ` and ${names.length - 4} more` : '');
-const title = `${update ? 'Update' : 'Add'} ${names.length === 1 ? 'the logo of' : 'the logos of'} ${shown}`;
+const onlyAdded = update && taken.every((r) => r.kind === 'added');
+const title = `${onlyAdded ? 'Complete' : update ? 'Update' : 'Add'} ${names.length === 1 ? 'the logo of' : 'the logos of'} ${shown}`;
 
 const sections = [];
 for (const r of taken) {
@@ -43,7 +44,7 @@ for (const r of taken) {
 }
 const body = [
   update
-    ? `The website of ${names.length === 1 ? 'this brand shows' : 'these brands show'} a logo that differs from the one filed here.`
+    ? 'A new look at the websites of brands already filed here. A brand whose site shows another logo gets it as a new version, and the files it had move to a version folder. A brand that lacked a shape its site has, most often the full logo, gets that shape.'
     : `${names.length} ${names.length === 1 ? 'logo' : 'logos'} taken from the ${names.length === 1 ? "brand's own website" : "brands' own websites"} by \`scripts/acquire.mjs\`.`,
   'Each picture shows the files on a light and on a dark page. Check that each one is the logo of the brand, whole and not cropped, before merging.',
   ...sections,
@@ -62,5 +63,5 @@ const results = [
 await mkdir(out, { recursive: true });
 await writeFile(`${out}/title.txt`, title + '\n');
 await writeFile(`${out}/body.md`, body.join('\n\n') + '\n');
-await writeFile(`${out}/results.json`, JSON.stringify({ results, run: { kind: update ? 'update' : 'new', taken: taken.length, refused: refused.length, prUrl: pr ?? null } }) + '\n');
+await writeFile(`${out}/results.json`, JSON.stringify({ results, touch: update, run: { kind: update ? 'update' : 'new', taken: taken.length, refused: refused.length, prUrl: pr ?? null } }) + '\n');
 console.log(`${taken.length} taken, ${refused.length} refused, ${filed.length} already filed`);

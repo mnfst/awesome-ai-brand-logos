@@ -15,9 +15,12 @@ for (const r of report) {
   const run = spawnSync('node', [fileURLToPath(new URL('scripts/check.mjs', root)), '--render', r.slug], { encoding: 'utf8' });
   if (run.status === 0) continue;
   const first = run.stderr.split('\n').find((l) => l.startsWith('- ')) ?? '- the check failed';
+  // Back to what the repository held before: nothing for a new brand, its files for a brand already filed.
   await rm(new URL(`logos/${r.slug}/`, root), { recursive: true, force: true });
   await rm(new URL(`.github/previews/${r.slug}.png`, root), { force: true });
+  spawnSync('git', ['checkout', '-q', 'HEAD', '--', `logos/${r.slug}`, `.github/previews/${r.slug}.png`], { cwd: fileURLToPath(root) });
   r.ok = false;
+  if (r.kind) r.skipped = true;
   r.reason = `Taken but refused by the check: ${first.slice(2).replace(`${r.slug}/`, '')}`;
   console.log(`refused ${r.slug}: ${r.reason}`);
 }

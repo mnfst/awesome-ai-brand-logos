@@ -1,7 +1,8 @@
 name: Publish
 
-# After every change to the logos on main: rebuilds index.json and the README grid,
-# then tells the registry which brands are live.
+# After every change to the logos on main: rebuilds index.json and the README grid, tags a
+# release so that the @1 address of the CDN serves the change, then tells the registry which
+# brands are live.
 on:
   push:
     branches: [main]
@@ -23,6 +24,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -35,6 +38,18 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -q -am "chore: rebuild index.json and the README grid"
             git push -q origin HEAD:main
+          fi
+      - name: Tag a release when the logos changed
+        run: |
+          git fetch -q --tags
+          last=$(git tag --list 'v1.*' --sort=-v:refname | head -1)
+          if [ -z "$last" ]; then next=v1.0.0
+          elif git diff --quiet "$last" HEAD -- logos index.json; then next=""
+          else next="v1.$(echo "$last" | cut -d. -f2).$(( $(echo "$last" | cut -d. -f3) + 1 ))"; fi
+          if [ -n "$next" ]; then
+            git tag "$next"
+            git push -q origin "$next"
+            echo "Released $next" >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Tell the registry which brands are live
         env:

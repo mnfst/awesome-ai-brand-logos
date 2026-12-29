@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   report:
-    if: ${{ !github.event.pull_request.merged && startsWith(github.event.pull_request.head.ref, 'logos/') }}
+    if: ${{ !github.event.pull_request.merged && (startsWith(github.event.pull_request.head.ref, 'logos/') || startsWith(github.event.pull_request.head.ref, 'updates/')) }}
     runs-on: ubuntu-latest
     steps:
       - name: Tell the registry
@@ -20,8 +20,11 @@ jobs:
           REPORT_URL: ${{ secrets.LOGOS_REPORT_URL }}
           PR: ${{ github.event.pull_request.number }}
           PR_URL: ${{ github.event.pull_request.html_url }}
+          BRANCH: ${{ github.event.pull_request.head.ref }}
         run: |
+          # A new logo that was turned down has no logo; a brand whose update was turned down keeps the one it has.
+          case "$BRANCH" in updates/*) status=LIVE ;; *) status=NO_LOGO ;; esac
           gh api "repos/$GITHUB_REPOSITORY/pulls/$PR/files" --paginate --jq '.[].filename' \
             | sed -n 's#^logos/\([^/]*\)/meta\.json$#\1#p' | sort -u \
-            | jq -R . | jq -s --arg url "$PR_URL" '{results: [.[] | {slug: ., status: "NO_LOGO", reason: ("Pull request closed without merge: " + $url)}], run: {kind: "closed"}}' > "$RUNNER_TEMP/closed.json"
+            | jq -R . | jq -s --arg url "$PR_URL" --arg status "$status" '{results: [.[] | {slug: ., status: $status, reason: ("Pull request closed without merge: " + $url)}], touch: true, run: {kind: "closed"}}' > "$RUNNER_TEMP/closed.json"
           curl -fsS --retry 3 --max-time 300 -X POST -H 'Content-Type: application/json' --data @"$RUNNER_TEMP/closed.json" "$REPORT_URL"
