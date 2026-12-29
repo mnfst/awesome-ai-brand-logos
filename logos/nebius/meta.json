@@ -13,6 +13,10 @@
     }
   ],
   "files": {
+    "lockup-light.svg": {
+      "origin": "official",
+      "source": "https://nebius.com/logo.svg"
+    },
     "mark-dark.svg": {
       "origin": "lobe-icons",
       "license": "MIT",

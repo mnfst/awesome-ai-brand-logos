@@ -13,6 +13,15 @@
     }
   ],
   "files": {
+    "lockup-dark.svg": {
+      "origin": "official",
+      "source": "https://lumalabs.ai/app",
+      "adapted": "Repainted for a dark page from the logo the site shows on a light page"
+    },
+    "lockup-light.svg": {
+      "origin": "official",
+      "source": "https://lumalabs.ai/app"
+    },
     "mark-dark.svg": {
       "origin": "lobe-icons",
       "license": "MIT",
