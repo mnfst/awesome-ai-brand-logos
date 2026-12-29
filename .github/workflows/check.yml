@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: read
+  statuses: write
 
 jobs:
   check:
@@ -42,3 +43,13 @@ jobs:
         run: |
           npx playwright install --with-deps chromium
           node scripts/check.mjs --render $SLUGS
+      - name: Show the result on the pull request
+        # A run started by another workflow is not listed on the pull request: a commit status is.
+        if: always() && github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STATE: ${{ job.status == 'success' && 'success' || 'failure' }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/statuses/$GITHUB_SHA" -f state="$STATE" -f context="Check of the logos" \
+            -f description="Files, meta.json and how each logo shows on light and dark pages" \
+            -f target_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" > /dev/null
