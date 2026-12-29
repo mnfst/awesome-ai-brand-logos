@@ -1,0 +1,45 @@
+{
+  "slug": "sub2api",
+  "name": "Sub2API",
+  "category": "provider",
+  "website": "https://sub2api.org",
+  "color": null,
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-29"
+    }
+  ],
+  "missing": [
+    "wordmark-color.svg"
+  ],
+  "files": {
+    "mark-black.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (sub2api.svg)"
+    },
+    "mark-white.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (sub2api.svg)"
+    },
+    "mark-color.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (sub2api-color.svg)"
+    },
+    "wordmark-black.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (sub2api-text.svg)"
+    },
+    "wordmark-white.svg": {
+      "origin": "lobe-icons",
+      "license": "MIT",
+      "source": "https://github.com/lobehub/lobe-icons (sub2api-text.svg)"
+    }
+  }
+}
