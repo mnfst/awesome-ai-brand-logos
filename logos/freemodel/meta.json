@@ -1,0 +1,30 @@
+{
+  "slug": "freemodel",
+  "name": "FreeModel",
+  "category": "gateway",
+  "website": "https://freemodel.dev",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-29"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-29",
+    "from": "https://freemodel.dev/",
+    "hash": "375295cb058a2d03"
+  },
+  "files": {
+    "mark-dark.svg": {
+      "origin": "official",
+      "source": "https://freemodel.dev/"
+    },
+    "mark-light.svg": {
+      "origin": "official",
+      "source": "https://freemodel.dev/",
+      "adapted": "Repainted for a light page from the logo the site shows on a dark page"
+    }
+  }
+}
