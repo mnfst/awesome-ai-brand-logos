@@ -63,5 +63,6 @@ const results = [
 await mkdir(out, { recursive: true });
 await writeFile(`${out}/title.txt`, title + '\n');
 await writeFile(`${out}/body.md`, body.join('\n\n') + '\n');
-await writeFile(`${out}/results.json`, JSON.stringify({ results, touch: update, run: { kind: update ? 'update' : 'new', taken: taken.length, refused: refused.length, prUrl: pr ?? null } }) + '\n');
+const brands = report.map((r) => ({ slug: r.slug, website: r.website ?? null }));
+await writeFile(`${out}/results.json`, JSON.stringify({ results, brands, touch: update, run: { kind: update ? 'update' : 'new', taken: taken.length, refused: refused.length, prUrl: pr ?? null } }) + '\n');
 console.log(`${taken.length} taken, ${refused.length} refused, ${filed.length} already filed`);

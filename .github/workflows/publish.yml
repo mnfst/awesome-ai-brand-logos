@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: publish
@@ -51,6 +52,10 @@ jobs:
             git push -q origin "$next"
             echo "Released $next" >> "$GITHUB_STEP_SUMMARY"
           fi
+      - name: Close the issues of brands that now have a logo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/ci/issues.mjs --close
       - name: Tell the registry which brands are live
         env:
           REPORT_URL: ${{ secrets.LOGOS_REPORT_URL }}

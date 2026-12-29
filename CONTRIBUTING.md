@@ -24,6 +24,19 @@ lettering and the full logo. It draws nothing itself: a logo that is a bitmap, t
 name with a font, or that it cannot find is refused with the reason. `meta.json` records the origin
 of every file.
 
+## Add a logo by hand
+
+A brand whose logo could not be taken has an issue labelled `logo wanted`. To close one, get the
+brand's own SVG files from its press kit or brand page and open a pull request:
+
+1. Put them in `logos/<slug>/`, named `<shape>-<page>.svg`: `mark`, `wordmark` or `lockup`, then
+   `light` or `dark`. Leave out a shape the brand does not draw. Never trace, redraw or assemble one.
+2. Write `meta.json` like the one of a neighbouring brand, with `"origin": "official"` and the
+   page each file comes from as `source`.
+3. Run `npm run check -- --render <slug>`.
+
+The issue closes by itself once the pull request is merged.
+
 ## Scripts
 
 ```

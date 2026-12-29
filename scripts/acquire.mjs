@@ -100,7 +100,7 @@ const capture = async (browser, bench, brand, scheme) => {
 
 const acquire = async (browser, bench, brand) => {
   if (!/^[a-z0-9][a-z0-9-]*$/.test(brand.slug ?? '')) return { ok: false, reason: 'Bad slug' };
-  if (!/^https?:\/\//.test(brand.website ?? '')) return { ok: false, reason: 'No website' };
+  if (!/^https?:\/\//.test(brand.website ?? '')) return { ok: false, reason: 'The registry has no website for this brand' };
   const dir = new URL(`${brand.slug}/`, outDir);
   if (!force && (await exists(new URL('meta.json', dir)))) return { ok: false, reason: 'Already filed', skipped: true };
 
@@ -115,7 +115,10 @@ const acquire = async (browser, bench, brand) => {
       refusal ??= String(e.message).split('\n')[0].slice(0, 160);
     }
   }
-  if (shots.length === 0) return { ok: false, reason: refusal ?? 'The website did not load' };
+  if (shots.length === 0) {
+    const reason = refusal ?? 'The website did not load';
+    return { ok: false, reason: /Timeout|net::|ERR_|did not load|Navigation/i.test(reason) ? `Site unreachable: ${reason}` : reason };
+  }
 
   const seen = { light: shots.find((s) => s.kind === 'light'), dark: shots.find((s) => s.kind === 'dark') };
   const main = seen.light ?? seen.dark;
@@ -201,13 +204,13 @@ for (const brand of queue) {
       new Promise((_, reject) => setTimeout(() => reject(new Error('Took over two minutes')), 120000)),
     ]);
   } catch (e) {
-    result = { ok: false, reason: String(e.message).split('\n')[0].slice(0, 160) };
+    result = { ok: false, reason: `Site unreachable: ${String(e.message).split('\n')[0].slice(0, 140)}` };
     // A brand that ran out of time may still be working: the next one gets a page of its own.
     await bench.close().catch(() => {});
     bench = await benchContext.newPage();
     await bench.setContent('<body style="margin:0"></body>');
   }
-  report.push({ slug: brand.slug, name: brand.name, ...result });
+  report.push({ slug: brand.slug, name: brand.name, website: brand.website ?? null, ...result });
   console.log(`${result.ok ? 'ok  ' : 'no  '} ${brand.slug}: ${result.ok ? result.files.join(', ') : result.reason}`);
 }
 await browser.close();

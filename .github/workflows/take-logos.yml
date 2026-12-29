@@ -1,7 +1,8 @@
 name: Take new logos
 
 # Every day: asks the registry which brands still have no logo here, takes each logo from the
-# brand's own website, and opens one pull request with a picture of every file.
+# brand's own website, and opens one pull request with a picture of every file. A brand whose
+# logo cannot be taken gets a "Logo wanted" issue.
 on:
   schedule:
     - cron: '40 6 * * *'
@@ -11,13 +12,14 @@ on:
         description: How many brands to try
         default: '15'
       mode:
-        description: new (brands without a logo) or retry (brands refused over 30 days ago)
+        description: new (brands without a logo, then brands due for another try) or retry (only those)
         default: new
 
 permissions:
   contents: write
   pull-requests: write
   actions: write
+  issues: write
 
 concurrency:
   group: take-logos
@@ -80,5 +82,6 @@ jobs:
           else
             node scripts/ci/pull-request.mjs "$RUNNER_TEMP/report.json" --out "$out"
           fi
+          node scripts/ci/issues.mjs "$RUNNER_TEMP/report.json" "$out/results.json"
           curl -fsS --retry 3 --max-time 300 -X POST -H 'Content-Type: application/json' --data @"$out/results.json" "$REPORT_URL"
           cat "$out/body.md" >> "$GITHUB_STEP_SUMMARY"
