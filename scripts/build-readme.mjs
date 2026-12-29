@@ -26,11 +26,31 @@ const cell = (brand) => {
   return `<td align="center" width="140"><a href="${dir}">${logo}</a><br><sub>${label(brand.name)}</sub></td>`;
 };
 
-const rows = [];
-for (let i = 0; i < brands.length; i += COLUMNS) {
-  rows.push(`<tr>\n${brands.slice(i, i + COLUMNS).map(cell).join('\n')}\n</tr>`);
-}
-const grid = `${START}\n<table>\n${rows.join('\n')}\n</table>\n${END}`;
+const SECTIONS = [
+  ['lab', 'Labs', 'The companies that train models.'],
+  ['provider', 'Providers', 'The services that run models.'],
+  ['gateway', 'Gateways', 'The services that route requests to providers.'],
+  ['model', 'Models', 'Model families with a logo of their own.'],
+  ['agent', 'Agents', 'Coding and general agents.'],
+  ['app', 'Apps and tools', 'Products and libraries built on models.'],
+];
+
+const table = (list) => {
+  const rows = [];
+  for (let i = 0; i < list.length; i += COLUMNS) {
+    rows.push(`<tr>\n${list.slice(i, i + COLUMNS).map(cell).join('\n')}\n</tr>`);
+  }
+  return `<table>\n${rows.join('\n')}\n</table>`;
+};
+
+const unknown = brands.filter((b) => !SECTIONS.some(([category]) => category === b.category));
+if (unknown.length > 0) throw new Error(`No section for category "${unknown[0].category}" (${unknown[0].slug})`);
+
+const sections = SECTIONS.map(([category, title, note]) => {
+  const list = brands.filter((b) => b.category === category);
+  return `### ${title} (${list.length})\n\n${note}\n\n${table(list)}`;
+});
+const grid = `${START}\n${sections.join('\n\n')}\n${END}`;
 
 const path = new URL('README.md', root);
 const readme = await readFile(path, 'utf8');

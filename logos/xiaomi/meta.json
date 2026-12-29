@@ -1,0 +1,33 @@
+{
+  "slug": "xiaomi",
+  "name": "Xiaomi",
+  "category": "lab",
+  "website": "https://mi.com",
+  "color": null,
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-29"
+    }
+  ],
+  "missing": [],
+  "files": {
+    "mark-black.svg": {
+      "origin": "simple-icons",
+      "source": "https://github.com/simple-icons/simple-icons (xiaomi.svg)",
+      "license": "CC0-1.0"
+    },
+    "mark-color.svg": {
+      "origin": "simple-icons",
+      "source": "https://github.com/simple-icons/simple-icons (xiaomi.svg)",
+      "license": "CC0-1.0"
+    },
+    "mark-white.svg": {
+      "origin": "simple-icons",
+      "source": "https://github.com/simple-icons/simple-icons (xiaomi.svg)",
+      "license": "CC0-1.0"
+    }
+  }
+}

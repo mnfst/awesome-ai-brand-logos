@@ -1,0 +1,28 @@
+{
+  "slug": "elorian",
+  "name": "Elorian",
+  "category": "lab",
+  "website": "https://elorian.ai",
+  "color": null,
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-29"
+    }
+  ],
+  "missing": [
+    "mark-color.svg"
+  ],
+  "files": {
+    "mark-black.svg": {
+      "origin": "official",
+      "source": "https://elorian.ai/assets/logo-parchment.svg"
+    },
+    "mark-white.svg": {
+      "origin": "official",
+      "source": "https://elorian.ai/assets/logo-parchment.svg"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "byteplus",
+  "name": "BytePlus",
+  "category": "provider",
+  "website": "https://byteplus.com",
+  "color": null,
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-29"
+    }
+  ],
+  "missing": [
+    "mark-black.svg",
+    "mark-white.svg"
+  ],
+  "files": {
+    "mark-color.svg": {
+      "origin": "manifest",
+      "source": "https://github.com/mnfst/manifest (packages/frontend/public/icons/byteplus.svg)"
+    }
+  }
+}

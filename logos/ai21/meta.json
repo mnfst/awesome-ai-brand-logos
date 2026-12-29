@@ -1,7 +1,7 @@
 {
   "slug": "ai21",
   "name": "Ai21Labs (Jamba)",
-  "category": "model",
+  "category": "lab",
   "website": "https://huggingface.co/ai21labs",
   "color": null,
   "aliases": [],

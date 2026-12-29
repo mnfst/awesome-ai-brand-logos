@@ -1,0 +1,31 @@
+{
+  "slug": "martian",
+  "name": "Martian",
+  "category": "gateway",
+  "website": "https://withmartian.com",
+  "color": null,
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-29"
+    }
+  ],
+  "missing": [
+    "lockup-black.svg",
+    "lockup-white.svg",
+    "mark-black.svg",
+    "mark-white.svg"
+  ],
+  "files": {
+    "lockup-color.svg": {
+      "origin": "official",
+      "source": "https://withmartian.com"
+    },
+    "mark-color.svg": {
+      "origin": "official",
+      "source": "https://withmartian.com"
+    }
+  }
+}

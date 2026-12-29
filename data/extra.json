@@ -62,7 +62,7 @@
   {
     "slug": "elorian",
     "name": "Elorian",
-    "category": "provider",
+    "category": "lab",
     "website": "https://elorian.ai"
   },
   {
@@ -116,7 +116,7 @@
   {
     "slug": "xiaomi",
     "name": "Xiaomi",
-    "category": "provider",
+    "category": "lab",
     "website": "https://mi.com"
   },
   {

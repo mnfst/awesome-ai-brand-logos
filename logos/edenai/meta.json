@@ -1,0 +1,28 @@
+{
+  "slug": "edenai",
+  "name": "Eden AI",
+  "category": "gateway",
+  "website": "https://edenai.co",
+  "color": null,
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-29"
+    }
+  ],
+  "missing": [
+    "mark-color.svg"
+  ],
+  "files": {
+    "mark-black.svg": {
+      "origin": "official",
+      "source": "https://docs.edenai.co/logo/light.svg"
+    },
+    "mark-white.svg": {
+      "origin": "official",
+      "source": "https://docs.edenai.co/logo/light.svg"
+    }
+  }
+}

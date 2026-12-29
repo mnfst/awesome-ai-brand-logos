@@ -1,0 +1,37 @@
+{
+  "slug": "notdiamond",
+  "name": "Not Diamond",
+  "category": "gateway",
+  "website": "https://notdiamond.ai",
+  "color": null,
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-29"
+    }
+  ],
+  "missing": [
+    "lockup-color.svg",
+    "mark-color.svg"
+  ],
+  "files": {
+    "lockup-black.svg": {
+      "origin": "official",
+      "source": "https://notdiamond.ai/images/logo.svg"
+    },
+    "lockup-white.svg": {
+      "origin": "official",
+      "source": "https://notdiamond.ai/images/logo.svg"
+    },
+    "mark-black.svg": {
+      "origin": "official",
+      "source": "https://notdiamond.ai/images/logo.svg"
+    },
+    "mark-white.svg": {
+      "origin": "official",
+      "source": "https://notdiamond.ai/images/logo.svg"
+    }
+  }
+}

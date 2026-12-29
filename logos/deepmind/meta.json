@@ -1,7 +1,7 @@
 {
   "slug": "deepmind",
   "name": "DeepMind (Google)",
-  "category": "provider",
+  "category": "lab",
   "website": "https://deepmind.google",
   "color": null,
   "aliases": [],

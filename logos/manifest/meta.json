@@ -1,0 +1,35 @@
+{
+  "slug": "manifest",
+  "name": "Manifest",
+  "category": "gateway",
+  "website": "https://manifest.build",
+  "color": null,
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-29"
+    }
+  ],
+  "missing": [
+    "lockup-black.svg",
+    "lockup-white.svg",
+    "mark-black.svg",
+    "mark-white.svg"
+  ],
+  "files": {
+    "lockup-color-dark.svg": {
+      "origin": "official",
+      "source": "Manifest brand kit"
+    },
+    "lockup-color.svg": {
+      "origin": "official",
+      "source": "Manifest brand kit"
+    },
+    "mark-color.svg": {
+      "origin": "official",
+      "source": "Manifest brand kit"
+    }
+  }
+}

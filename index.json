@@ -99,7 +99,7 @@
   {
     "slug": "ai2",
     "name": "Ai2",
-    "category": "model",
+    "category": "lab",
     "website": "https://allenai.org/",
     "color": null,
     "aliases": [],
@@ -119,7 +119,7 @@
   {
     "slug": "ai21",
     "name": "Ai21Labs (Jamba)",
-    "category": "model",
+    "category": "lab",
     "website": "https://huggingface.co/ai21labs",
     "color": null,
     "aliases": [],
@@ -240,7 +240,7 @@
   {
     "slug": "aionlabs",
     "name": "AionLabs",
-    "category": "model",
+    "category": "lab",
     "website": "https://aionlabs.ai",
     "color": null,
     "aliases": [],
@@ -320,7 +320,7 @@
   {
     "slug": "alephalpha",
     "name": "AlephAlpha",
-    "category": "provider",
+    "category": "lab",
     "website": "https://aleph-alpha.com",
     "color": null,
     "aliases": [],
@@ -339,7 +339,7 @@
   {
     "slug": "alibaba",
     "name": "Alibaba",
-    "category": "provider",
+    "category": "lab",
     "website": "https://alibaba.com",
     "color": null,
     "aliases": [],
@@ -442,7 +442,7 @@
   {
     "slug": "antgroup",
     "name": "AntGroup",
-    "category": "provider",
+    "category": "lab",
     "website": "https://antgroup.com",
     "color": null,
     "aliases": [],
@@ -465,7 +465,7 @@
   {
     "slug": "anthropic",
     "name": "Anthropic",
-    "category": "provider",
+    "category": "lab",
     "website": "https://anthropic.com",
     "color": null,
     "aliases": [],
@@ -544,7 +544,7 @@
   {
     "slug": "apple",
     "name": "Apple",
-    "category": "provider",
+    "category": "lab",
     "website": "https://apple.com",
     "color": null,
     "aliases": [],
@@ -563,7 +563,7 @@
   {
     "slug": "arcee",
     "name": "Arcee",
-    "category": "model",
+    "category": "lab",
     "website": "https://arcee.ai/",
     "color": null,
     "aliases": [],
@@ -603,7 +603,7 @@
   {
     "slug": "assemblyai",
     "name": "AssemblyAI",
-    "category": "model",
+    "category": "lab",
     "website": "https://assemblyai.com",
     "color": null,
     "aliases": [],
@@ -745,7 +745,7 @@
   {
     "slug": "baai",
     "name": "BAAI (智源研究院)",
-    "category": "model",
+    "category": "lab",
     "website": "https://baai.ac.cn",
     "color": null,
     "aliases": [],
@@ -764,7 +764,7 @@
   {
     "slug": "baichuan",
     "name": "Baichuan (百川)",
-    "category": "model",
+    "category": "lab",
     "website": "https://baichuan-ai.com",
     "color": null,
     "aliases": [],
@@ -784,7 +784,7 @@
   {
     "slug": "baidu",
     "name": "Baidu",
-    "category": "provider",
+    "category": "lab",
     "website": "https://baidu.com",
     "color": null,
     "aliases": [],
@@ -886,7 +886,7 @@
   {
     "slug": "bfl",
     "name": "Black Forest Labs (bfl)",
-    "category": "provider",
+    "category": "lab",
     "website": "https://bfl.ai",
     "color": null,
     "aliases": [],
@@ -984,7 +984,7 @@
   {
     "slug": "briaai",
     "name": "BRIA AI",
-    "category": "provider",
+    "category": "lab",
     "website": "https://bria.ai",
     "color": null,
     "aliases": [],
@@ -1043,7 +1043,7 @@
   {
     "slug": "bytedance",
     "name": "ByteDance",
-    "category": "provider",
+    "category": "lab",
     "website": "https://bytedance.com",
     "color": null,
     "aliases": [],
@@ -1061,6 +1061,22 @@
       "mark-white.svg",
       "wordmark-black.svg",
       "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "byteplus",
+    "name": "BytePlus",
+    "category": "provider",
+    "website": "https://byteplus.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-color.svg"
     ]
   },
   {
@@ -1449,7 +1465,7 @@
   {
     "slug": "cohere",
     "name": "Cohere",
-    "category": "provider",
+    "category": "lab",
     "website": "https://cohere.com",
     "color": null,
     "aliases": [],
@@ -1708,6 +1724,24 @@
     ]
   },
   {
+    "slug": "databricks",
+    "name": "Databricks",
+    "category": "provider",
+    "website": "https://databricks.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg"
+    ]
+  },
+  {
     "slug": "dbrx",
     "name": "DBRX (Databricks)",
     "category": "model",
@@ -1733,7 +1767,7 @@
   {
     "slug": "decart",
     "name": "Decart",
-    "category": "provider",
+    "category": "lab",
     "website": "https://decart.ai",
     "color": null,
     "aliases": [],
@@ -1772,7 +1806,7 @@
   {
     "slug": "deepcogito",
     "name": "Deep Cogito",
-    "category": "model",
+    "category": "lab",
     "website": "https://deepcogito.com",
     "color": null,
     "aliases": [],
@@ -1832,7 +1866,7 @@
   {
     "slug": "deepmind",
     "name": "DeepMind (Google)",
-    "category": "provider",
+    "category": "lab",
     "website": "https://deepmind.google",
     "color": null,
     "aliases": [],
@@ -1852,7 +1886,7 @@
   {
     "slug": "deepseek",
     "name": "DeepSeek",
-    "category": "model",
+    "category": "lab",
     "website": "https://deepseek.com",
     "color": null,
     "aliases": [],
@@ -2047,9 +2081,26 @@
     ]
   },
   {
+    "slug": "edenai",
+    "name": "Eden AI",
+    "category": "gateway",
+    "website": "https://edenai.co",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg"
+    ]
+  },
+  {
     "slug": "elevenlabs",
     "name": "ElevenLabs",
-    "category": "model",
+    "category": "lab",
     "website": "https://elevenlabs.io",
     "color": null,
     "aliases": [],
@@ -2085,6 +2136,23 @@
     ]
   },
   {
+    "slug": "elorian",
+    "name": "Elorian",
+    "category": "lab",
+    "website": "https://elorian.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg"
+    ]
+  },
+  {
     "slug": "empiriolabs",
     "name": "EmpirioLabs AI",
     "category": "provider",
@@ -2107,7 +2175,7 @@
   {
     "slug": "essentialai",
     "name": "Essential AI",
-    "category": "model",
+    "category": "lab",
     "website": "https://essential.ai",
     "color": null,
     "aliases": [],
@@ -2247,7 +2315,7 @@
   {
     "slug": "fishaudio",
     "name": "FishAudio (Bert)",
-    "category": "model",
+    "category": "lab",
     "website": "https://github.com/fishaudio",
     "color": null,
     "aliases": [],
@@ -2558,7 +2626,7 @@
   {
     "slug": "google",
     "name": "Google",
-    "category": "provider",
+    "category": "lab",
     "website": "https://google.com",
     "color": null,
     "aliases": [],
@@ -2811,6 +2879,24 @@
     ]
   },
   {
+    "slug": "helicone",
+    "name": "Helicone",
+    "category": "gateway",
+    "website": "https://helicone.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "lockup-color-dark.svg",
+      "lockup-color.svg",
+      "mark-color.svg"
+    ]
+  },
+  {
     "slug": "hermesagent",
     "name": "Hermes Agent",
     "category": "agent",
@@ -2852,7 +2938,7 @@
   {
     "slug": "huawei",
     "name": "Huawei",
-    "category": "provider",
+    "category": "lab",
     "website": "https://huawei.com",
     "color": null,
     "aliases": [],
@@ -2952,7 +3038,7 @@
   {
     "slug": "ibm",
     "name": "IBM (Granite)",
-    "category": "provider",
+    "category": "lab",
     "website": "https://huggingface.co/ibm-granite",
     "color": null,
     "aliases": [],
@@ -3010,7 +3096,7 @@
   {
     "slug": "inception",
     "name": "Inception Labs",
-    "category": "model",
+    "category": "lab",
     "website": "https://inceptionlabs.ai",
     "color": null,
     "aliases": [],
@@ -3108,7 +3194,7 @@
   {
     "slug": "inflection",
     "name": "Inflection",
-    "category": "model",
+    "category": "lab",
     "website": "https://inflection.ai",
     "color": null,
     "aliases": [],
@@ -3127,7 +3213,7 @@
   {
     "slug": "internlm",
     "name": "InternLM",
-    "category": "provider",
+    "category": "lab",
     "website": "https://internlm.intern-ai.org.cn",
     "color": null,
     "aliases": [],
@@ -3362,6 +3448,41 @@
     ]
   },
   {
+    "slug": "kong",
+    "name": "Kong",
+    "category": "gateway",
+    "website": "https://konghq.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg"
+    ]
+  },
+  {
+    "slug": "koyeb",
+    "name": "Koyeb",
+    "category": "provider",
+    "website": "https://koyeb.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-white.svg"
+    ]
+  },
+  {
     "slug": "krea",
     "name": "Krea",
     "category": "app",
@@ -3542,7 +3663,7 @@
   {
     "slug": "lg",
     "name": "LG AI (KMMLU/EXAONE)",
-    "category": "provider",
+    "category": "lab",
     "website": "https://lgresearch.ai",
     "color": null,
     "aliases": [],
@@ -3601,7 +3722,7 @@
   {
     "slug": "liquid",
     "name": "Liquid",
-    "category": "model",
+    "category": "lab",
     "website": "https://liquid.ai",
     "color": null,
     "aliases": [],
@@ -3912,6 +4033,24 @@
     ]
   },
   {
+    "slug": "manifest",
+    "name": "Manifest",
+    "category": "gateway",
+    "website": "https://manifest.build",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "lockup-color-dark.svg",
+      "lockup-color.svg",
+      "mark-color.svg"
+    ]
+  },
+  {
     "slug": "manus",
     "name": "Manus",
     "category": "agent",
@@ -3928,6 +4067,23 @@
       "mark-white.svg",
       "wordmark-black.svg",
       "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "martian",
+    "name": "Martian",
+    "category": "gateway",
+    "website": "https://withmartian.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "lockup-color.svg",
+      "mark-color.svg"
     ]
   },
   {
@@ -4031,7 +4187,7 @@
   {
     "slug": "meta",
     "name": "Meta",
-    "category": "provider",
+    "category": "lab",
     "website": "https://llama.meta.com",
     "color": null,
     "aliases": [],
@@ -4093,7 +4249,7 @@
   {
     "slug": "microsoft",
     "name": "Microsoft",
-    "category": "provider",
+    "category": "lab",
     "website": "https://microsoft.com",
     "color": null,
     "aliases": [],
@@ -4132,7 +4288,7 @@
   {
     "slug": "minimax",
     "name": "Minimax",
-    "category": "model",
+    "category": "lab",
     "website": "https://api.minimax.chat",
     "color": null,
     "aliases": [],
@@ -4152,7 +4308,7 @@
   {
     "slug": "mistral",
     "name": "Mistral",
-    "category": "model",
+    "category": "lab",
     "website": "https://mistral.ai",
     "color": null,
     "aliases": [],
@@ -4167,6 +4323,24 @@
       "mark-white.svg",
       "wordmark-black.svg",
       "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "modal",
+    "name": "Modal",
+    "category": "provider",
+    "website": "https://modal.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg"
     ]
   },
   {
@@ -4212,7 +4386,7 @@
   {
     "slug": "moonshot",
     "name": "Moonshot (月之暗面)",
-    "category": "provider",
+    "category": "lab",
     "website": "https://moonshot.cn",
     "color": null,
     "aliases": [],
@@ -4231,7 +4405,7 @@
   {
     "slug": "morph",
     "name": "Morph",
-    "category": "model",
+    "category": "lab",
     "website": "https://morphllm.com",
     "color": null,
     "aliases": [],
@@ -4408,6 +4582,25 @@
     ]
   },
   {
+    "slug": "notdiamond",
+    "name": "Not Diamond",
+    "category": "gateway",
+    "website": "https://notdiamond.ai",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "lockup-black.svg",
+      "lockup-white.svg",
+      "mark-black.svg",
+      "mark-white.svg"
+    ]
+  },
+  {
     "slug": "notebooklm",
     "name": "NotebookLM",
     "category": "app",
@@ -4429,7 +4622,7 @@
   {
     "slug": "nousresearch",
     "name": "NousResearch (Hermes)",
-    "category": "provider",
+    "category": "lab",
     "website": "https://nousresearch.com",
     "color": null,
     "aliases": [],
@@ -4527,7 +4720,7 @@
   {
     "slug": "nvidia",
     "name": "Nvidia (Nemotron)",
-    "category": "provider",
+    "category": "lab",
     "website": "https://nvidia.com/en-us/ai-on-rtx/chat-with-rtx-generative-ai/",
     "color": null,
     "aliases": [],
@@ -4585,7 +4778,7 @@
   {
     "slug": "openai",
     "name": "OpenAI (ChatGPT)",
-    "category": "provider",
+    "category": "lab",
     "website": "https://openai.com",
     "color": null,
     "aliases": [],
@@ -4739,6 +4932,24 @@
     ]
   },
   {
+    "slug": "ovhcloud",
+    "name": "OVHcloud",
+    "category": "provider",
+    "website": "https://ovhcloud.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg"
+    ]
+  },
+  {
     "slug": "palm",
     "name": "PaLM (Google)",
     "category": "model",
@@ -4780,7 +4991,7 @@
   {
     "slug": "perceptron",
     "name": "Perceptron",
-    "category": "model",
+    "category": "lab",
     "website": "https://perceptron.inc",
     "color": null,
     "aliases": [],
@@ -4799,7 +5010,7 @@
   {
     "slug": "perplexity",
     "name": "Perplexity",
-    "category": "provider",
+    "category": "lab",
     "website": "https://perplexity.ai",
     "color": null,
     "aliases": [],
@@ -4995,7 +5206,7 @@
   {
     "slug": "poolside",
     "name": "Poolside",
-    "category": "model",
+    "category": "lab",
     "website": "https://poolside.ai",
     "color": null,
     "aliases": [],
@@ -5038,7 +5249,7 @@
   {
     "slug": "prunaai",
     "name": "Pruna AI",
-    "category": "model",
+    "category": "lab",
     "website": "https://pruna.ai",
     "color": null,
     "aliases": [],
@@ -5177,7 +5388,7 @@
   {
     "slug": "reflection",
     "name": "Reflection",
-    "category": "provider",
+    "category": "lab",
     "website": "https://reflection.ai",
     "color": null,
     "aliases": [],
@@ -5197,7 +5408,7 @@
   {
     "slug": "reka",
     "name": "Reka",
-    "category": "model",
+    "category": "lab",
     "website": "https://reka.ai",
     "color": null,
     "aliases": [],
@@ -5216,7 +5427,7 @@
   {
     "slug": "relace",
     "name": "Relace",
-    "category": "model",
+    "category": "lab",
     "website": "https://relace.ai",
     "color": null,
     "aliases": [],
@@ -5276,7 +5487,7 @@
   {
     "slug": "reve",
     "name": "Reve",
-    "category": "model",
+    "category": "lab",
     "website": "https://app.reve.com",
     "color": null,
     "aliases": [],
@@ -5309,6 +5520,25 @@
       "mark-white.svg",
       "wordmark-black.svg",
       "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "runpod",
+    "name": "RunPod",
+    "category": "provider",
+    "website": "https://runpod.io",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "lockup-black.svg",
+      "lockup-white.svg",
+      "mark-black.svg",
+      "mark-white.svg"
     ]
   },
   {
@@ -5353,7 +5583,7 @@
   {
     "slug": "sakana",
     "name": "Sakana",
-    "category": "model",
+    "category": "lab",
     "website": "https://sakana.ai",
     "color": null,
     "aliases": [],
@@ -5388,6 +5618,24 @@
       "mark-white.svg",
       "wordmark-black.svg",
       "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "scaleway",
+    "name": "Scaleway",
+    "category": "provider",
+    "website": "https://scaleway.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg"
     ]
   },
   {
@@ -5674,7 +5922,7 @@
   {
     "slug": "stability",
     "name": "Stability (StableDiffusion)",
-    "category": "provider",
+    "category": "lab",
     "website": "https://deepmind.google/technologies/gemini",
     "color": null,
     "aliases": [],
@@ -5717,7 +5965,7 @@
   {
     "slug": "stepfun",
     "name": "Stepfun (阶跃星辰)",
-    "category": "model",
+    "category": "lab",
     "website": "https://stepfun.com",
     "color": null,
     "aliases": [],
@@ -5913,9 +6161,28 @@
     ]
   },
   {
+    "slug": "telnyx",
+    "name": "Telnyx",
+    "category": "provider",
+    "website": "https://telnyx.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-black.svg",
+      "dark": "mark-white.svg"
+    },
+    "files": [
+      "lockup-black.svg",
+      "lockup-white.svg",
+      "mark-black.svg",
+      "mark-white.svg"
+    ]
+  },
+  {
     "slug": "tencent",
     "name": "Tencent",
-    "category": "provider",
+    "category": "lab",
     "website": "https://tencent.com",
     "color": null,
     "aliases": [],
@@ -5978,7 +6245,7 @@
   {
     "slug": "tii",
     "name": "Technology Innovation Institute (Falcon)",
-    "category": "provider",
+    "category": "lab",
     "website": "https://tii.ae",
     "color": null,
     "aliases": [],
@@ -6198,7 +6465,7 @@
   {
     "slug": "upstage",
     "name": "Upstage",
-    "category": "provider",
+    "category": "lab",
     "website": "https://upstage.ai",
     "color": null,
     "aliases": [],
@@ -6392,7 +6659,7 @@
   {
     "slug": "voyage",
     "name": "Voyage",
-    "category": "model",
+    "category": "lab",
     "website": "https://voyageai.com",
     "color": null,
     "aliases": [],
@@ -6568,7 +6835,7 @@
   {
     "slug": "xai",
     "name": "xAI",
-    "category": "provider",
+    "category": "lab",
     "website": "https://x.ai",
     "color": null,
     "aliases": [],
@@ -6582,6 +6849,24 @@
       "mark-white.svg",
       "wordmark-black.svg",
       "wordmark-white.svg"
+    ]
+  },
+  {
+    "slug": "xiaomi",
+    "name": "Xiaomi",
+    "category": "lab",
+    "website": "https://mi.com",
+    "color": null,
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-color.svg",
+      "dark": "mark-color.svg"
+    },
+    "files": [
+      "mark-black.svg",
+      "mark-color.svg",
+      "mark-white.svg"
     ]
   },
   {
@@ -6802,7 +7087,7 @@
   {
     "slug": "zeroone",
     "name": "01.AI (零一万物)",
-    "category": "provider",
+    "category": "lab",
     "website": "https://lingyiwanwu.com/",
     "color": null,
     "aliases": [],
@@ -6822,7 +7107,7 @@
   {
     "slug": "zhipu",
     "name": "Zhipu (智谱)",
-    "category": "provider",
+    "category": "lab",
     "website": "https://zhipuai.cn",
     "color": null,
     "aliases": [],

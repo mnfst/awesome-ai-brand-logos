@@ -1,7 +1,7 @@
 {
   "slug": "nvidia",
   "name": "Nvidia (Nemotron)",
-  "category": "provider",
+  "category": "lab",
   "website": "https://nvidia.com/en-us/ai-on-rtx/chat-with-rtx-generative-ai/",
   "color": null,
   "aliases": [],

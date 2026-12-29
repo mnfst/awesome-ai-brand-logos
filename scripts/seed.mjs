@@ -40,6 +40,7 @@ for (const icon of toc) {
   let category = LOBE_CATEGORY[icon.group] ?? 'app';
   if (overrides.agent.includes(slug)) category = 'agent';
   if (overrides.gateway.includes(slug)) category = 'gateway';
+  if (overrides.lab.includes(slug)) category = 'lab';
   brands.set(norm(slug), {
     slug,
     name: icon.fullTitle || icon.title,

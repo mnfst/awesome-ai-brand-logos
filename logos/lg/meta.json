@@ -1,7 +1,7 @@
 {
   "slug": "lg",
   "name": "LG AI (KMMLU/EXAONE)",
-  "category": "provider",
+  "category": "lab",
   "website": "https://lgresearch.ai",
   "color": null,
   "aliases": [],

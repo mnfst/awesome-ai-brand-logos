@@ -1,0 +1,35 @@
+{
+  "slug": "helicone",
+  "name": "Helicone",
+  "category": "gateway",
+  "website": "https://helicone.ai",
+  "color": null,
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-29"
+    }
+  ],
+  "missing": [
+    "lockup-black.svg",
+    "lockup-white.svg",
+    "mark-black.svg",
+    "mark-white.svg"
+  ],
+  "files": {
+    "lockup-color-dark.svg": {
+      "origin": "official",
+      "source": "https://www.helicone.ai/static/logo-text.svg"
+    },
+    "lockup-color.svg": {
+      "origin": "official",
+      "source": "https://www.helicone.ai/static/logo-text.svg"
+    },
+    "mark-color.svg": {
+      "origin": "official",
+      "source": "https://www.helicone.ai/static/logo-text.svg"
+    }
+  }
+}
