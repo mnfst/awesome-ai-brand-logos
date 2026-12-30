@@ -273,6 +273,31 @@
     ]
   },
   {
+    "slug": "aiand",
+    "name": "ai&",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://docs.aiand.com",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
+    ]
+  },
+  {
     "slug": "aihubmix",
     "name": "AiHubMix (推理时代)",
     "category": "gateway",
@@ -574,6 +599,34 @@
       "mark-white.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "amd",
+    "name": "AMD Token Factory (China)",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://developer.amd.com.cn",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "files": [
+      "lockup-light.svg",
+      "mark-dark.svg",
+      "mark-light.svg"
     ]
   },
   {
@@ -906,6 +959,31 @@
     ]
   },
   {
+    "slug": "artificial-analysis",
+    "name": "Artificial Analysis",
+    "category": "app",
+    "categories": [
+      "app"
+    ],
+    "website": "https://artificialanalysis.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg"
+    },
+    "files": [
+      "mark-dark.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "askverdict",
     "name": "AskVerdict",
     "category": "app",
@@ -996,6 +1074,31 @@
     ]
   },
   {
+    "slug": "atria",
+    "name": "Atria",
+    "category": "app",
+    "categories": [
+      "app"
+    ],
+    "website": "https://atria-asi.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
+    ]
+  },
+  {
     "slug": "augure",
     "name": "Augure",
     "category": "provider",
@@ -1021,6 +1124,31 @@
       "lockup-dark.svg",
       "lockup-light.svg",
       "mark-light.svg"
+    ]
+  },
+  {
+    "slug": "auriko",
+    "name": "Auriko",
+    "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
+    "website": "https://docs.auriko.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
     ]
   },
   {
@@ -1599,6 +1727,31 @@
     ]
   },
   {
+    "slug": "bright-data",
+    "name": "Bright Data",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://brightdata.com",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
+    ]
+  },
+  {
     "slug": "browserless",
     "name": "Browserless",
     "category": "provider",
@@ -1717,6 +1870,34 @@
     ]
   },
   {
+    "slug": "cartesia",
+    "name": "Cartesia",
+    "category": "lab",
+    "categories": [
+      "lab"
+    ],
+    "website": "https://cartesia.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "celestoai",
     "name": "CelestoAI",
     "category": "app",
@@ -1817,6 +1998,31 @@
     ]
   },
   {
+    "slug": "character-ai",
+    "name": "Character.AI",
+    "category": "app",
+    "categories": [
+      "app"
+    ],
+    "website": "https://character.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
+    ]
+  },
+  {
     "slug": "chatglm",
     "name": "ChatGLM (智谱)",
     "category": "model",
@@ -1844,6 +2050,30 @@
       "mark-white.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "cheapaimodel",
+    "name": "cheapaimodel",
+    "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
+    "website": "https://cheapaimodel.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg"
+    },
+    "files": [
+      "mark-light.svg"
     ]
   },
   {
@@ -2100,16 +2330,52 @@
     },
     "light": {
       "mark": "mark-light.svg",
-      "wordmark": "wordmark-light.svg"
+      "wordmark": "wordmark-light.svg",
+      "lockup": "lockup-light.svg"
     },
     "dark": {
       "mark": "mark-light.svg",
-      "wordmark": "wordmark-dark.svg"
+      "wordmark": "wordmark-dark.svg",
+      "lockup": "lockup-dark.svg"
     },
     "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
       "mark-black.svg",
       "mark-light.svg",
       "mark-white.svg",
+      "wordmark-dark.svg",
+      "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "cloudflare-ai-gateway",
+    "name": "Cloudflare AI Gateway",
+    "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
+    "website": "https://developers.cloudflare.com",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "wordmark": "wordmark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg",
+      "wordmark": "wordmark-dark.svg",
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
+      "mark-light.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
     ]
@@ -2535,6 +2801,30 @@
     ]
   },
   {
+    "slug": "coralbricks",
+    "name": "CoralBricks",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://www.coralbricks.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg"
+    },
+    "files": [
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "coze",
     "name": "Coze",
     "category": "app",
@@ -2836,6 +3126,39 @@
       "mark-black.svg",
       "mark-light.svg",
       "mark-white.svg",
+      "wordmark-dark.svg",
+      "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "deepgram",
+    "name": "Deepgram",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://deepgram.com",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "wordmark": "wordmark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg",
+      "wordmark": "wordmark-dark.svg",
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
+      "mark-dark.svg",
+      "mark-light.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
     ]
@@ -3434,6 +3757,30 @@
     ]
   },
   {
+    "slug": "everruns",
+    "name": "Everruns",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://everruns.com",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg"
+    },
+    "files": [
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "evroc",
     "name": "evroc",
     "category": "provider",
@@ -3554,6 +3901,30 @@
       "mark-white.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "fastrouter",
+    "name": "FastRouter",
+    "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
+    "website": "https://fastrouter.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg"
+    },
+    "files": [
+      "mark-light.svg"
     ]
   },
   {
@@ -4620,6 +4991,31 @@
     ]
   },
   {
+    "slug": "heygen",
+    "name": "HeyGen",
+    "category": "app",
+    "categories": [
+      "app"
+    ],
+    "website": "https://www.heygen.com",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
+    ]
+  },
+  {
     "slug": "higress",
     "name": "Higress",
     "category": "provider",
@@ -4908,6 +5304,35 @@
       "mark-black.svg",
       "mark-light.svg",
       "mark-white.svg",
+      "wordmark-dark.svg",
+      "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "impossibl",
+    "name": "Impossibl",
+    "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
+    "website": "https://impossibl.com",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "wordmark": "wordmark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg",
+      "wordmark": "wordmark-dark.svg"
+    },
+    "files": [
+      "mark-dark.svg",
+      "mark-light.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
     ]
@@ -5204,6 +5629,55 @@
     ]
   },
   {
+    "slug": "ionstream",
+    "name": "Ionstream",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://ionstream.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-light.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-light.svg"
+    },
+    "files": [
+      "lockup-light.svg"
+    ]
+  },
+  {
+    "slug": "jiekou",
+    "name": "Jiekou.AI",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://docs.jiekou.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
+    ]
+  },
+  {
     "slug": "jimeng",
     "name": "Jimeng (即梦)",
     "category": "app",
@@ -5414,6 +5888,35 @@
     ]
   },
   {
+    "slug": "kitani",
+    "name": "Kitani",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://kitani.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "wordmark": "wordmark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "wordmark": "wordmark-dark.svg",
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
+      "wordmark-dark.svg",
+      "wordmark-light.svg"
+    ]
+  },
+  {
     "slug": "kling",
     "name": "Kling (可灵)",
     "category": "app",
@@ -5441,6 +5944,30 @@
       "mark-white.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "klokintegration",
+    "name": "klokintegration.se",
+    "category": "app",
+    "categories": [
+      "app"
+    ],
+    "website": "https://klokintegration.se",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-light.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-light.svg"
+    },
+    "files": [
+      "lockup-light.svg"
     ]
   },
   {
@@ -5970,6 +6497,31 @@
     ]
   },
   {
+    "slug": "lithosai",
+    "name": "LithosAI",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://docs.lithosai.com",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
+    ]
+  },
+  {
     "slug": "livekit",
     "name": "LiveKit",
     "category": "app",
@@ -6380,6 +6932,33 @@
     ]
   },
   {
+    "slug": "lowrouter",
+    "name": "LowRouter",
+    "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
+    "website": "https://lowrouter.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "wordmark": "wordmark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg",
+      "wordmark": "wordmark-light.svg"
+    },
+    "files": [
+      "mark-light.svg",
+      "wordmark-light.svg"
+    ]
+  },
+  {
     "slug": "luma",
     "name": "Luma",
     "category": "app",
@@ -6530,6 +7109,31 @@
       "mark-light.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "mara",
+    "name": "Mara",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://www.mara.com",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
     ]
   },
   {
@@ -7130,6 +7734,31 @@
     ]
   },
   {
+    "slug": "munito-eu",
+    "name": "Munito AI (EU)",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://docs.munito.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg"
+    },
+    "files": [
+      "mark-dark.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "muse",
     "name": "Muse (Meta)",
     "category": "model",
@@ -7250,6 +7879,35 @@
     ]
   },
   {
+    "slug": "nearai",
+    "name": "NEAR AI Cloud",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://docs.near.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg",
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
+      "mark-dark.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "nebius",
     "name": "Nebius",
     "category": "provider",
@@ -7279,6 +7937,35 @@
       "mark-light.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "neuralwatt",
+    "name": "Neuralwatt",
+    "category": "app",
+    "categories": [
+      "app"
+    ],
+    "website": "https://portal.neuralwatt.com",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg",
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
+      "mark-dark.svg",
+      "mark-light.svg"
     ]
   },
   {
@@ -7636,6 +8323,30 @@
     ]
   },
   {
+    "slug": "oci",
+    "name": "OCI Generative AI",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://docs.oracle.com",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-light.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-light.svg"
+    },
+    "files": [
+      "lockup-light.svg"
+    ]
+  },
+  {
     "slug": "ollama",
     "name": "Ollama",
     "category": "provider",
@@ -7720,6 +8431,34 @@
       "mark-light.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "openbmb",
+    "name": "OpenBMB",
+    "category": "lab",
+    "categories": [
+      "lab"
+    ],
+    "website": "https://www.openbmb.cn",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
+      "mark-light.svg"
     ]
   },
   {
@@ -7940,6 +8679,34 @@
     "aliases": [],
     "version": 1,
     "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
+    "slug": "ornn",
+    "name": "Ornn",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://ornn.com",
+    "aliases": [],
+    "version": 1,
+    "default": {
       "light": "lockup-light.svg",
       "dark": "lockup-dark.svg"
     },
@@ -7952,6 +8719,30 @@
     "files": [
       "lockup-dark.svg",
       "lockup-light.svg"
+    ]
+  },
+  {
+    "slug": "outerlabs",
+    "name": "Outer Labs",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://outerlabs.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg"
+    },
+    "files": [
+      "mark-light.svg"
     ]
   },
   {
@@ -8527,6 +9318,35 @@
     ]
   },
   {
+    "slug": "qihang-ai",
+    "name": "QiHang",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://www.qhaigc.net",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg",
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
+      "mark-dark.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "qingyan",
     "name": "Qingyan (智谱清言)",
     "category": "app",
@@ -8644,6 +9464,31 @@
       "mark-white.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "rayline",
+    "name": "Rayline",
+    "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
+    "website": "https://docs.rayline.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
     ]
   },
   {
@@ -9005,6 +9850,30 @@
       "mark-white.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "salesforce-ai",
+    "name": "Salesforce AI",
+    "category": "lab",
+    "categories": [
+      "lab"
+    ],
+    "website": "https://www.salesforce.com/artificial-intelligence",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg"
+    },
+    "files": [
+      "mark-light.svg"
     ]
   },
   {
@@ -9424,6 +10293,31 @@
       "mark-white.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "sourceful",
+    "name": "Sourceful",
+    "category": "app",
+    "categories": [
+      "app"
+    ],
+    "website": "https://www.sourceful.com",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
     ]
   },
   {
@@ -9875,6 +10769,30 @@
     ]
   },
   {
+    "slug": "teapot-router",
+    "name": "Teapot Router",
+    "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
+    "website": "https://teapotrouter.com",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg"
+    },
+    "files": [
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "telnyx",
     "name": "Telnyx",
     "category": "provider",
@@ -9966,6 +10884,31 @@
       "mark-white.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "tensorx",
+    "name": "TensorX",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://docs.tensorx.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
     ]
   },
   {
@@ -10765,6 +11708,30 @@
     ]
   },
   {
+    "slug": "wally",
+    "name": "Wally",
+    "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
+    "website": "https://docs.runanywhere.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg"
+    },
+    "files": [
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "wandb",
     "name": "Weights & Biases",
     "category": "app",
@@ -10834,18 +11801,22 @@
     "aliases": [],
     "version": 1,
     "default": {
-      "light": "lockup-light.svg",
-      "dark": "lockup-dark.svg"
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
     },
     "light": {
+      "mark": "mark-light.svg",
       "lockup": "lockup-light.svg"
     },
     "dark": {
+      "mark": "mark-dark.svg",
       "lockup": "lockup-dark.svg"
     },
     "files": [
       "lockup-dark.svg",
-      "lockup-light.svg"
+      "lockup-light.svg",
+      "mark-dark.svg",
+      "mark-light.svg"
     ]
   },
   {
