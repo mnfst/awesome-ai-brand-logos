@@ -2,6 +2,9 @@
   "slug": "assemblyai",
   "name": "AssemblyAI",
   "category": "lab",
+  "categories": [
+    "model"
+  ],
   "website": "https://assemblyai.com",
   "color": null,
   "aliases": [],

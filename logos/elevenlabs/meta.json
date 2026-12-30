@@ -2,6 +2,9 @@
   "slug": "elevenlabs",
   "name": "ElevenLabs",
   "category": "lab",
+  "categories": [
+    "model"
+  ],
   "website": "https://elevenlabs.io",
   "color": null,
   "aliases": [],

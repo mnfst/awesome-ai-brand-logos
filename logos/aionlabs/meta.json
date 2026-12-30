@@ -2,6 +2,9 @@
   "slug": "aionlabs",
   "name": "AionLabs",
   "category": "lab",
+  "categories": [
+    "model"
+  ],
   "website": "https://aionlabs.ai",
   "color": null,
   "aliases": [],

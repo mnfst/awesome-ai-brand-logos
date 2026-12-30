@@ -2,6 +2,9 @@
   "slug": "mistral",
   "name": "Mistral",
   "category": "lab",
+  "categories": [
+    "model"
+  ],
   "website": "https://mistral.ai",
   "color": null,
   "aliases": [],

@@ -2,6 +2,9 @@
   "slug": "sakana",
   "name": "Sakana",
   "category": "lab",
+  "categories": [
+    "model"
+  ],
   "website": "https://sakana.ai",
   "color": null,
   "aliases": [],

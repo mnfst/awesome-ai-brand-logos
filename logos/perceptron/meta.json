@@ -2,6 +2,9 @@
   "slug": "perceptron",
   "name": "Perceptron",
   "category": "lab",
+  "categories": [
+    "model"
+  ],
   "website": "https://perceptron.inc",
   "color": null,
   "aliases": [],

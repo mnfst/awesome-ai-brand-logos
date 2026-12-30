@@ -2,6 +2,9 @@
   "slug": "reka",
   "name": "Reka",
   "category": "lab",
+  "categories": [
+    "model"
+  ],
   "website": "https://reka.ai",
   "color": null,
   "aliases": [],

@@ -2,6 +2,9 @@
   "slug": "morph",
   "name": "Morph",
   "category": "lab",
+  "categories": [
+    "model"
+  ],
   "website": "https://morphllm.com",
   "color": null,
   "aliases": [],

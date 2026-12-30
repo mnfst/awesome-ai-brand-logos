@@ -47,7 +47,8 @@ const unknown = brands.filter((b) => !SECTIONS.some(([category]) => category ===
 if (unknown.length > 0) throw new Error(`No section for category "${unknown[0].category}" (${unknown[0].slug})`);
 
 const sections = SECTIONS.map(([category, title, note]) => {
-  const list = brands.filter((b) => b.category === category);
+  // A brand filed under two categories shows in both.
+  const list = brands.filter((b) => b.categories.includes(category));
   return `### ${title} (${list.length})\n\n${note}\n\n${table(list)}`;
 });
 const grid = `${START}\n${sections.join('\n\n')}\n${END}`;

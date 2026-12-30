@@ -2,6 +2,9 @@
   "slug": "arcee",
   "name": "Arcee",
   "category": "lab",
+  "categories": [
+    "model"
+  ],
   "website": "https://arcee.ai/",
   "color": null,
   "aliases": [],

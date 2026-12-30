@@ -2,6 +2,9 @@
   "slug": "relace",
   "name": "Relace",
   "category": "lab",
+  "categories": [
+    "model"
+  ],
   "website": "https://relace.ai",
   "color": null,
   "aliases": [],

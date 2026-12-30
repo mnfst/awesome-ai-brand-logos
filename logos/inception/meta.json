@@ -2,6 +2,9 @@
   "slug": "inception",
   "name": "Inception Labs",
   "category": "lab",
+  "categories": [
+    "model"
+  ],
   "website": "https://inceptionlabs.ai",
   "color": null,
   "aliases": [],

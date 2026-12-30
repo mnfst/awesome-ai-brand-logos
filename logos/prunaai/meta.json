@@ -2,6 +2,9 @@
   "slug": "prunaai",
   "name": "Pruna AI",
   "category": "lab",
+  "categories": [
+    "model"
+  ],
   "website": "https://pruna.ai",
   "color": null,
   "aliases": [],

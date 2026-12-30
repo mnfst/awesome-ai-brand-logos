@@ -2,6 +2,9 @@
   "slug": "minimax",
   "name": "Minimax",
   "category": "lab",
+  "categories": [
+    "model"
+  ],
   "website": "https://api.minimax.chat",
   "color": null,
   "aliases": [],

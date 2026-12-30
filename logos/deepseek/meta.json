@@ -2,6 +2,9 @@
   "slug": "deepseek",
   "name": "DeepSeek",
   "category": "lab",
+  "categories": [
+    "model"
+  ],
   "website": "https://deepseek.com",
   "color": null,
   "aliases": [],

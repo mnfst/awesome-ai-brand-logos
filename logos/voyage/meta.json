@@ -2,6 +2,9 @@
   "slug": "voyage",
   "name": "Voyage",
   "category": "lab",
+  "categories": [
+    "model"
+  ],
   "website": "https://voyageai.com",
   "color": null,
   "aliases": [],

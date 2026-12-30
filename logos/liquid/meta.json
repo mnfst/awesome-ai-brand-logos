@@ -2,6 +2,9 @@
   "slug": "liquid",
   "name": "Liquid",
   "category": "lab",
+  "categories": [
+    "model"
+  ],
   "website": "https://liquid.ai",
   "color": null,
   "aliases": [],

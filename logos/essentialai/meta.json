@@ -2,6 +2,9 @@
   "slug": "essentialai",
   "name": "Essential AI",
   "category": "lab",
+  "categories": [
+    "model"
+  ],
   "website": "https://essential.ai",
   "color": null,
   "aliases": [],

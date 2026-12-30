@@ -2,6 +2,9 @@
   "slug": "ai2",
   "name": "Ai2",
   "category": "lab",
+  "categories": [
+    "model"
+  ],
   "website": "https://allenai.org/",
   "color": null,
   "aliases": [],

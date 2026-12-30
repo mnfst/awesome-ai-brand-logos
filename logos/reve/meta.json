@@ -2,6 +2,9 @@
   "slug": "reve",
   "name": "Reve",
   "category": "lab",
+  "categories": [
+    "model"
+  ],
   "website": "https://app.reve.com",
   "color": null,
   "aliases": [],

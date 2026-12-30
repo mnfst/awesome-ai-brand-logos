@@ -2,6 +2,9 @@
   "slug": "poolside",
   "name": "Poolside",
   "category": "lab",
+  "categories": [
+    "model"
+  ],
   "website": "https://poolside.ai",
   "color": null,
   "aliases": [],

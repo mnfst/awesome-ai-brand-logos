@@ -2,6 +2,9 @@
   "slug": "inflection",
   "name": "Inflection",
   "category": "lab",
+  "categories": [
+    "model"
+  ],
   "website": "https://inflection.ai",
   "color": null,
   "aliases": [],

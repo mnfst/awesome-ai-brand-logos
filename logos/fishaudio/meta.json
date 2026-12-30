@@ -2,6 +2,9 @@
   "slug": "fishaudio",
   "name": "FishAudio (Bert)",
   "category": "lab",
+  "categories": [
+    "model"
+  ],
   "website": "https://github.com/fishaudio",
   "color": null,
   "aliases": [],

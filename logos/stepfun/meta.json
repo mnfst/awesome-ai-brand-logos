@@ -2,6 +2,9 @@
   "slug": "stepfun",
   "name": "Stepfun (阶跃星辰)",
   "category": "lab",
+  "categories": [
+    "model"
+  ],
   "website": "https://stepfun.com",
   "color": null,
   "aliases": [],

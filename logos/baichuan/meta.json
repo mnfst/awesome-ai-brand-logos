@@ -2,6 +2,9 @@
   "slug": "baichuan",
   "name": "Baichuan (百川)",
   "category": "lab",
+  "categories": [
+    "model"
+  ],
   "website": "https://baichuan-ai.com",
   "color": null,
   "aliases": [],

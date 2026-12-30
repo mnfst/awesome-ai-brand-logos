@@ -35,6 +35,8 @@ jobs:
           npm ci
           npx playwright install --with-deps chromium
       - name: Rebuild the PNG files, index.json and the README grid
+        env:
+          QUEUE_URL: ${{ secrets.LOGOS_QUEUE_URL }}
         run: |
           last=$(git tag --list 'v1.*' --sort=-v:refname | head -1)
           changed=""
@@ -43,6 +45,8 @@ jobs:
           git add logos
           node scripts/build-index.mjs
           node scripts/build-readme.mjs
+          node scripts/build-coverage.mjs
+          git add COVERAGE.md
           if ! git diff --quiet HEAD; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
