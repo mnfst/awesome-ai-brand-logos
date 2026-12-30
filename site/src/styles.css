@@ -242,7 +242,6 @@ code, pre { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; }
 .former-file span { height: 80px; display: grid; place-items: center; border-radius: 10px; box-shadow: 0 0 0 2px var(--line); padding: 12px; }
 .former-file img { max-height: 56px; }
 .on-light { background: #fff; } .on-dark { background: #0d1117; }
-.origins { font-size: 13px; padding-left: 30px !important; display: grid; gap: 6px; word-break: break-word; }
 .panel-foot { font-size: 13px; color: var(--muted); margin: 22px 3px 0; }
 @media (max-width: 620px) {
   .files { grid-template-columns: 1fr; }

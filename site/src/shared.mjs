@@ -22,14 +22,6 @@ export const esc = (text) => String(text ?? '').replace(/[&<>"']/g, (c) => ({ '&
 export const short = (name) => name.replace(/\s*\(.*?\)\s*/g, ' ').trim() || name;
 export const issueUrl = (title, body = '') => `https://github.com/${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
 
-const ORIGIN = {
-  official: "the brand's own files",
-  'lobe-icons': 'Lobe Icons',
-  'simple-icons': 'Simple Icons',
-  library: 'a logo library',
-  manifest: 'Manifest',
-};
-
 // A small tile that links to a brand, used in the related lists.
 export function miniTile(brand, base) {
   return `<a class="mini" href="/${brand.slug}/" data-open="${brand.slug}"><span class="mini-face"><img loading="lazy" alt="" src="${base}/${brand.slug}/${brand.default.light}"></span><span class="mini-name">${esc(short(brand.name))}</span></a>`;
@@ -71,11 +63,6 @@ export function panelHTML(brand, all, base) {
 
   const former = (brand.former ?? []).map((old) => `<details class="fold"><summary>Version ${old.version}, the former logo</summary><div class="former">${old.files.map((file) => `<a class="former-file" href="${base}/${brand.slug}/v${old.version}/${file}" download="${brand.slug}-v${old.version}-${file}"><span class="${file.includes('dark') || file.includes('white') ? 'on-dark' : 'on-light'}"><img loading="lazy" alt="" src="${base}/${brand.slug}/v${old.version}/${file}"></span>${esc(file)}</a>`).join('')}</div></details>`).join('');
 
-  const origins = Object.entries(brand.origin ?? {}).map(([file, o]) => {
-    const from = /^https?:\/\//.test(o.source ?? '') ? `<a href="${esc(o.source)}" rel="noopener nofollow">${esc(new URL(o.source).hostname.replace(/^www\./, ''))}</a>` : esc(o.source ?? '');
-    return `<li><code>${esc(file)}</code> from ${esc(ORIGIN[o.origin] ?? o.origin)}${from ? `, ${from}` : ''}${o.adapted ? `. ${esc(o.adapted)}` : ''}${o.licence ? `. Licence: ${esc(o.licence)}` : ''}</li>`;
-  }).join('');
-
   const snippet = (code) => `<div class="code"><pre>${esc(code)}</pre><button class="btn btn-s btn-ghost" type="button" data-copy="${esc(code)}">Copy</button></div>`;
   const fold = (title, list, more = '') => (list.length ? `<details class="fold"><summary>${title} <span class="count">${list.length}</span></summary><div class="minis">${list.slice(0, 60).map((b) => miniTile(b, base)).join('')}</div>${more}</details>` : '');
 
@@ -102,7 +89,6 @@ export function panelHTML(brand, all, base) {
     ${maker ? fold(`Made by ${esc(short(maker.name))}`, [maker, ...all.filter((b) => b.maker === maker.slug && b.slug !== brand.slug)]) : ''}
     ${fold(`Other ${main.title.toLowerCase()}`, peers, peers.length > 60 ? `<p><a href="/${main.path}/">See all ${peers.length + 1} ${main.title.toLowerCase()}</a></p>` : '')}
     ${former}
-    ${origins ? `<details class="fold"><summary>Where these files come from</summary><ul class="origins">${origins}</ul></details>` : ''}
   </section>
   <p class="panel-foot">The ${esc(name)} logo belongs to its owner. <a href="${issueUrl(`Wrong logo: ${name}`, `Brand: ${brand.slug}\n\nWhat is wrong:\n\nWhere the right file is:\n`)}" rel="noopener">Report a wrong logo</a></p>`;
 }

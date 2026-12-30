@@ -21,17 +21,12 @@ const NAME = 'Awesome AI Brand Logos';
 const read = async (url) => JSON.parse(await readFile(url, 'utf8'));
 const index = await read(new URL('index.json', root));
 
-// What the panel needs beyond index.json: where each file comes from, and its licence.
+// What the panel needs beyond index.json: the licence an owner puts on its own files, when it has one.
 const brands = [];
 for (const entry of index) {
   const meta = await read(new URL(`logos/${entry.slug}/meta.json`, root));
-  const origin = {};
-  let licence = null;
-  for (const [file, o] of Object.entries(meta.files)) {
-    origin[file] = { origin: o.origin, source: o.source, adapted: o.adapted, licence: o.licence };
-    licence ??= o.licence ?? null;
-  }
-  brands.push({ ...entry, origin, licence });
+  const licence = Object.values(meta.files).map((o) => o.licence).find(Boolean) ?? null;
+  brands.push({ ...entry, licence });
 }
 const byName = (a, b) => short(a.name).localeCompare(short(b.name), 'en', { sensitivity: 'base' });
 brands.sort(byName);
@@ -263,12 +258,12 @@ await doc('/api/', 'Use the logos from code', 'How to load any AI brand logo fro
 await doc('/about/', 'About', 'What Awesome AI Brand Logos is, who makes it and who owns the logos.', `
 <h1>About</h1>
 <p>${NAME} is a free, open source collection of the logos of AI brands: labs, models, providers, gateways, agents and apps. It holds ${brands.length} brands today.</p>
-<p>The files live in the GitHub repository <a href="https://github.com/${REPO}" rel="noopener">${REPO}</a>. A set of scripts looks for new brands and new logos every day.</p>
+<p>The files live in the GitHub repository <a href="https://github.com/${REPO}" rel="noopener">${REPO}</a>. The collection is kept up to date, and it stays free.</p>
 <h2>Who makes it</h2>
 <p>The team of <a href="https://manifest.build" rel="noopener">Manifest</a>, an open source LLM gateway, makes and maintains it.</p>
 <h2>Who owns the logos</h2>
 <p>Every logo is a trademark of its owner. The files are shown here so that people can identify the brand, for instance in a model picker, a comparison or an article. This site claims no right over them and is not affiliated with any of the brands.</p>
-<p>Some owners publish their files under a licence of their own. When the repository records one, the brand page says so.</p>
+<p>Some owners publish their files under a licence of their own. When they do, the brand page says so.</p>
 <h2>A logo is wrong, or you own one</h2>
 <p>Each brand page has a link "Report a wrong logo". If you own a brand and want a file changed or removed, <a href="${issueUrl('Change or remove a logo: ')}" rel="noopener">open an issue</a> and we act on it.</p>
 <h2>A logo is missing</h2>
