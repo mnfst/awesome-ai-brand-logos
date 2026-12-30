@@ -311,7 +311,7 @@ The services that run models.
 </tr>
 </table>
 
-### Gateways (18)
+### Gateways (21)
 
 The services that route requests to providers.
 
@@ -329,16 +329,21 @@ The services that route requests to providers.
 <td align="center" width="140"><a href="logos/glama"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/glama/mark-dark.svg"><img src="logos/glama/mark-light.svg" width="48" height="48" alt="Glama"></picture></a><br><sub>Glama</sub></td>
 <td align="center" width="140"><a href="logos/helicone"><img src="logos/helicone/mark-light.svg" width="48" height="48" alt="Helicone"></a><br><sub>Helicone</sub></td>
 <td align="center" width="140"><a href="logos/kong"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/kong/mark-dark.svg"><img src="logos/kong/mark-light.svg" width="48" height="48" alt="Kong"></picture></a><br><sub>Kong</sub></td>
+<td align="center" width="140"><a href="logos/litellm"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/litellm/mark-dark.svg"><img src="logos/litellm/mark-light.svg" width="48" height="48" alt="LiteLLM"></picture></a><br><sub>LiteLLM</sub></td>
 <td align="center" width="140"><a href="logos/manifest"><img src="logos/manifest/mark-light.svg" width="48" height="48" alt="Manifest"></a><br><sub>Manifest</sub></td>
-<td align="center" width="140"><a href="logos/martian"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/martian/mark-dark.svg"><img src="logos/martian/mark-light.svg" width="48" height="48" alt="Martian"></picture></a><br><sub>Martian</sub></td>
 </tr>
 <tr>
+<td align="center" width="140"><a href="logos/martian"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/martian/mark-dark.svg"><img src="logos/martian/mark-light.svg" width="48" height="48" alt="Martian"></picture></a><br><sub>Martian</sub></td>
 <td align="center" width="140"><a href="logos/notdiamond"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/notdiamond/mark-dark.svg"><img src="logos/notdiamond/mark-light.svg" width="48" height="48" alt="Not Diamond"></picture></a><br><sub>Not Diamond</sub></td>
 <td align="center" width="140"><a href="logos/openrouter"><img src="logos/openrouter/mark-light.svg" width="48" height="48" alt="OpenRouter"></a><br><sub>OpenRouter</sub></td>
+<td align="center" width="140"><a href="logos/opper"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/opper/lockup-dark.svg"><img src="logos/opper/lockup-light.svg" width="48" height="48" alt="Opper"></picture></a><br><sub>Opper</sub></td>
 <td align="center" width="140"><a href="logos/poe"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/poe/mark-dark.svg"><img src="logos/poe/mark-light.svg" width="48" height="48" alt="Poe"></picture></a><br><sub>Poe</sub></td>
 <td align="center" width="140"><a href="logos/steadyrouter"><img src="logos/steadyrouter/mark-light.svg" width="48" height="48" alt="SteadyRouter"></a><br><sub>SteadyRouter</sub></td>
+</tr>
+<tr>
 <td align="center" width="140"><a href="logos/truefoundry"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/truefoundry/mark-dark.svg"><img src="logos/truefoundry/mark-light.svg" width="48" height="48" alt="TrueFoundry"></picture></a><br><sub>TrueFoundry</sub></td>
 <td align="center" width="140"><a href="logos/vercel"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/vercel/mark-dark.svg"><img src="logos/vercel/mark-light.svg" width="48" height="48" alt="Vercel"></picture></a><br><sub>Vercel</sub></td>
+<td align="center" width="140"><a href="logos/weflayr"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/weflayr/lockup-dark.svg"><img src="logos/weflayr/lockup-light.svg" width="48" height="48" alt="Weflayr"></picture></a><br><sub>Weflayr</sub></td>
 </tr>
 </table>
 
