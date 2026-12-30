@@ -70,3 +70,38 @@ export const lookup = async (brand) => {
   }
   return out;
 };
+
+// Brandfetch is the last resort, asked only for a brand that nothing else has: its free plan
+// allows 100 requests a month. BRANDFETCH_API_KEY turns it on, BRANDFETCH_MAX caps the requests
+// of one run (3 when unset). It answers by domain and can return another company: the name it
+// gives must be the brand's.
+let brandfetchAsked = 0;
+const letters = (text) => (text ?? '').toLowerCase().replace(/\(.*?\)/g, '').replace(/[^a-z0-9]/g, '');
+export const brandfetch = async (brand) => {
+  const key = process.env.BRANDFETCH_API_KEY;
+  const max = Number(process.env.BRANDFETCH_MAX ?? 3);
+  if (!key || brandfetchAsked >= max) return [];
+  let domain;
+  try { domain = new globalThis.URL(brand.website).hostname.replace(/^www\./, ''); } catch (e) { return []; }
+  brandfetchAsked++;
+  try {
+    const res = await fetch(`https://api.brandfetch.io/v2/brands/${domain}`, { headers: { Authorization: `Bearer ${key}` }, signal: AbortSignal.timeout(20000) });
+    if (!res.ok) return [];
+    const data = await res.json();
+    const theirs = letters(data.name);
+    const ours = letters(brand.name);
+    if (!theirs || !(theirs.includes(ours) || ours.includes(theirs) || theirs === letters(brand.slug))) return [];
+    const out = [];
+    // The full logo first, then the symbol. Brandfetch calls a logo by its own colour: a "dark"
+    // logo is the one for a light page.
+    for (const type of ['logo', 'symbol']) {
+      for (const theme of ['dark', 'light']) {
+        const svg = (data.logos ?? []).find((l) => l.type === type && l.theme === theme)?.formats.find((f) => f.format === 'svg');
+        if (!svg) continue;
+        const markup = await get(svg.src);
+        if (isSvg(markup)) out.push({ library: 'Brandfetch', page: `https://brandfetch.com/${domain}`, licence: null, markup: clean(markup), page_kind: theme === 'dark' ? 'light' : 'dark' });
+      }
+    }
+    return out;
+  } catch (e) { return []; }
+};

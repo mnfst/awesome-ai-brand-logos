@@ -14,7 +14,7 @@ import { chromium } from 'playwright';
 import { optimize } from 'svgo';
 import { PNG } from 'pngjs';
 import { findLogo, cutLogo, adaptLogo } from './acquire/in-page.js';
-import { lookup } from './acquire/libraries.mjs';
+import { lookup, brandfetch } from './acquire/libraries.mjs';
 
 const root = new URL('../', import.meta.url);
 const args = process.argv.slice(2);
@@ -148,16 +148,24 @@ const acquire = async (browser, bench, brand) => {
 
   // What the website did not give is looked for in the logo libraries.
   const fromLibraries = [];
-  if (!picked.mark || !picked.lockup) {
-    for (const candidate of await lookup(brand)) {
+  const take = async (candidates) => {
+    for (const candidate of candidates) {
       const cut = await bench.evaluate(cutLogo, [{ markup: candidate.markup, box: { x: 0, y: 0, w: 400, h: 400 } }]).catch(() => null);
       if (!cut?.ok) continue;
       const shape = cut.shapes.lockup ? 'lockup' : 'mark';
+      // A library that holds the logo of each kind of page gives both.
+      if (picked[shape]?.library === candidate.library && candidate.page_kind && !picked[shape][candidate.page_kind]) {
+        picked[shape][candidate.page_kind] = cut.shapes[shape];
+        continue;
+      }
       if (picked[shape]) continue;
       picked[shape] = { light: null, dark: null, any: cut.shapes[shape], origin: 'library', library: candidate.library, licence: candidate.licence, source: () => candidate.page };
+      if (candidate.page_kind) picked[shape][candidate.page_kind] = cut.shapes[shape];
       fromLibraries.push({ shape, library: candidate.library, page: candidate.page, licence: candidate.licence });
     }
-  }
+  };
+  if (!picked.mark || !picked.lockup) await take(await lookup(brand));
+  if (Object.keys(picked).length === 0) await take(await brandfetch(brand));
   if (Object.keys(picked).length === 0) return { ok: false, reason: `${refusal ?? 'The website shows no logo'}. No logo library has it either` };
 
   const files = {};
