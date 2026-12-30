@@ -7,6 +7,10 @@ const SKIES = {
   light: { sky: ['#2f5fd0', '#4f8df0', '#7fc3ff', '#b9e6ff', '#ffeec2', '#ffc98a'], sun: ['#fffbe0', '#ffd866'], far: ['#86bfae', '#5f9f98'], near: ['#46a874', '#2f7f5c'], ground: ['#2f7f5c', '#1f5a44'], cloud: ['#ffffff', '#cfe9ff'], stars: false },
   dark: { sky: ['#0e0728', '#1f1150', '#3b2184', '#6f37a6', '#b84a9c', '#f07f86', '#ffc46b'], sun: ['#fff0b8', '#ff8f6b'], far: ['#5a2d82', '#40206a'], near: ['#2a1552', '#1b0e45'], ground: ['#2a1552', '#120a2e'], cloud: ['#8f5fc4', '#6a3fa3'], stars: true },
 };
+const CHARS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+const WORDS = { lab: 'LAB', provider: 'PROVIDER', gateway: 'GATEWAY', model: 'MODEL', agent: 'AGENT', app: 'APP' };
+// The scores a new cabinet ships with, so the table is never empty.
+const HOUSE = [{ n: 'CPU', s: 12, t: 30 }, { n: 'BOT', s: 9, t: 30 }, { n: 'PIX', s: 7, t: 30 }, { n: 'ZZZ', s: 4, t: 30 }, { n: 'AAA', s: 2, t: 30 }];
 const SECONDS = 30; // how long one game lasts
 let running = null;
 let sheet = null;
@@ -103,6 +107,35 @@ function sprite() {
   return (sheet = canvas.toDataURL());
 }
 
+// The big arcade letters of the end screen, drawn cell by cell: yellow with a red foot, a pale corner and a dark edge.
+const GLYPHS = {
+  G: '.####.|##..##|##....|##.###|##..##|##..##|.####.', A: '.####.|##..##|##..##|######|##..##|##..##|##..##', M: '##..##|######|######|##..##|##..##|##..##|##..##',
+  E: '######|##....|##....|#####.|##....|##....|######', O: '.####.|##..##|##..##|##..##|##..##|##..##|.####.', V: '##..##|##..##|##..##|##..##|##..##|.####.|..##..',
+  R: '#####.|##..##|##..##|#####.|####..|##.##.|##..##', T: '######|######|..##..|..##..|..##..|..##..|..##..', I: '######|..##..|..##..|..##..|..##..|..##..|######',
+  S: '.#####|##....|##....|.####.|....##|....##|#####.', U: '##..##|##..##|##..##|##..##|##..##|##..##|.####.', P: '#####.|##..##|##..##|#####.|##....|##....|##....', ' ': '......|......|......|......|......|......|......',
+};
+function banner(lines) {
+  const cols = Math.max(...lines.map((l) => l.length * 7 - 1)) + 2;
+  const rows = lines.length * 9 + 1;
+  const on = new Set();
+  lines.forEach((line, n) => [...line].forEach((letter, i) => GLYPHS[letter].split('|').forEach((row, y) => [...row].forEach((c, x) => {
+    if (c === '#') on.add(`${1 + Math.floor((cols - 2 - (line.length * 7 - 1)) / 2) + i * 7 + x},${1 + n * 9 + y}`);
+  }))));
+  const canvas = document.createElement('canvas');
+  canvas.width = cols;
+  canvas.height = rows;
+  const ctx = canvas.getContext('2d');
+  const has = (x, y) => on.has(`${x},${y}`);
+  for (let y = 0; y < rows; y++) for (let x = 0; x < cols; x++) {
+    const row = (y - 1) % 9;
+    if (has(x, y)) ctx.fillStyle = row >= 5 ? '#e8503a' : !has(x - 1, y) && !has(x, y - 1) ? '#ffe9a8' : '#f5b83d';
+    else if ([-1, 0, 1].some((dx) => [-1, 0, 1, -2].some((dy) => has(x + dx, y + dy)))) ctx.fillStyle = '#2b2b33';
+    else continue;
+    ctx.fillRect(x, y, 1, 1);
+  }
+  return canvas.toDataURL();
+}
+
 export function start({ brands, base }) {
   if (running) return;
   const pool = brands.filter((b) => b.light.mark);
@@ -185,24 +218,68 @@ export function start({ brands, base }) {
       el.addEventListener('animationend', () => el.remove());
     }
   }
+  // The end screen of an arcade cabinet: a three-letter name, then the five best scores kept in this browser.
   function end() {
     cancelAnimationFrame(state.raf);
     state.held = [];
-    guy.className = 'guy is-hurt';
-    let best = 0;
-    try { best = Math.max(state.score, Number(localStorage.getItem('best') ?? 0)); localStorage.setItem('best', best); } catch { best = state.score; }
+    state.over = true;
+    guy.className = state.lives > 0 ? 'guy is-idle' : 'guy is-hurt';
+    const entry = { n: '', s: state.score, t: Math.min(SECONDS, Math.round(state.time)) };
+    let board = HOUSE;
+    try { board = JSON.parse(localStorage.getItem('scores')) ?? HOUSE; } catch { /* a private window: the house scores */ }
+    const rank = board.filter((e) => e.s >= entry.s).length;
+    const letters = [...'AAA'];
+    try { [...(localStorage.getItem('name') ?? '')].slice(0, 3).forEach((c, i) => { if (CHARS.includes(c)) letters[i] = c; }); } catch { /* keep AAA */ }
+    let at = 0;
+    state.naming = entry.s > 0 && rank < 5;
     const box = document.createElement('div');
     box.className = 'game-end';
-    box.innerHTML = `<h2>${state.lives > 0 ? 'TIME IS UP' : 'GAME OVER'}</h2><p>You caught <b>${state.score}</b> logo${state.score === 1 ? '' : 's'}</p><p>Best: ${best}</p>
-      <div class="row"><button class="btn btn-main" data-do="again">Play again</button><button class="btn" data-do="share">Copy my score</button><button class="btn btn-ghost" data-do="quit">Back to the logos</button></div>`;
+    box.innerHTML = `<h2 class="arcade"><img alt="${state.lives > 0 ? 'Time is up' : 'Game over'}" src="${banner(state.lives > 0 ? ['TIME', 'IS UP'] : ['GAME', 'OVER'])}"></h2>
+      <p class="end-score">${entry.s} ${WORDS[state.cat]} LOGO${entry.s === 1 ? '' : 'S'} IN ${entry.t} SECONDS</p>
+      <div class="end-name" ${state.naming ? '' : 'hidden'}><p>NEW HIGH SCORE! ENTER YOUR NAME</p>
+        <div class="letters">${[0, 1, 2].map((i) => `<span class="letter" data-i="${i}"><button type="button" data-step="1" aria-label="Next letter">▲</button><b></b><button type="button" data-step="-1" aria-label="Previous letter">▼</button></span>`).join('')}<button class="btn btn-main" type="button" data-do="name">OK</button></div>
+        <p class="end-keys">↑ ↓ LETTER &nbsp; ← → MOVE &nbsp; ENTER OK</p></div>
+      <div class="end-board" ${state.naming ? 'hidden' : ''}><ol class="board"></ol>
+        <div class="row"><button class="btn btn-main" data-do="again">PLAY AGAIN</button><button class="btn" data-do="share">COPY MY SCORE</button><button class="btn btn-ghost" data-do="quit">BACK TO THE LOGOS</button></div></div>`;
     root.append(box);
-    box.querySelector('[data-do=again]').focus();
+    const drawName = () => box.querySelectorAll('.letter').forEach((el, i) => { el.querySelector('b').textContent = letters[i]; el.classList.toggle('is-at', i === at); });
+    const drawBoard = () => {
+      box.querySelector('.board').innerHTML = `<li class="board-head"><span>RANK</span><span>NAME</span><span>LOGOS</span><span>TIME</span></li>` + board.slice(0, 5).map((e, i) => `<li class="${e === entry ? 'is-me' : ''}"><span>${['1ST', '2ND', '3RD', '4TH', '5TH'][i]}</span><span>${e.n}</span><span>${e.s}</span><span>${e.t}S</span></li>`).join('');
+      box.querySelector('.end-name').hidden = true;
+      box.querySelector('.end-board').hidden = false;
+      box.querySelector('[data-do=again]').focus();
+    };
+    const save = () => {
+      entry.n = letters.join('');
+      board = [...board.slice(0, rank), entry, ...board.slice(rank)].slice(0, 5);
+      try { localStorage.setItem('scores', JSON.stringify(board)); localStorage.setItem('name', entry.n); } catch { /* not kept */ }
+      state.naming = false;
+      drawBoard();
+    };
+    const step = (by) => { letters[at] = CHARS[(CHARS.indexOf(letters[at]) + by + CHARS.length) % CHARS.length]; drawName(); };
+    state.endKey = (event) => {
+      if (!state.naming) return;
+      const key = event.key;
+      if (key === 'Enter') save();
+      else if (key === 'ArrowUp') step(1);
+      else if (key === 'ArrowDown') step(-1);
+      else if (key === 'ArrowLeft' || key === 'Backspace') { at = Math.max(0, at - 1); drawName(); }
+      else if (key === 'ArrowRight') { at = Math.min(2, at + 1); drawName(); }
+      else if (key.length === 1 && CHARS.includes(key.toUpperCase())) { letters[at] = key.toUpperCase(); at = Math.min(2, at + 1); drawName(); }
+      else return;
+      event.preventDefault();
+    };
+    if (state.naming) drawName(); else drawBoard();
     box.addEventListener('click', async (event) => {
-      const what = event.target.dataset.do;
+      const button = event.target.closest('button');
+      if (!button) return;
+      if (button.dataset.step) { at = Number(button.parentElement.dataset.i); step(Number(button.dataset.step)); }
+      const what = button.dataset.do;
+      if (what === 'name') save();
       if (what === 'quit') stop();
       if (what === 'again') { stop(); start({ brands, base }); }
       if (what === 'share') {
-        try { await navigator.clipboard.writeText(`I caught ${state.score} AI logos in the hidden game of Awesome AI Brand Logos. Find the way in: ${location.origin}`); event.target.textContent = 'Copied'; } catch { event.target.textContent = 'Could not copy'; }
+        try { await navigator.clipboard.writeText(`I caught ${state.score} AI logos in ${entry.t} seconds in the hidden game of Awesome AI Brand Logos. Find the way in: ${location.origin}`); button.textContent = 'COPIED'; } catch { button.textContent = 'COULD NOT COPY'; }
       }
     });
   }
@@ -279,7 +356,8 @@ export function start({ brands, base }) {
   const onKey = (event) => {
     if (event.key === 'Escape') return stop();
     const dir = { ArrowLeft: -1, ArrowRight: 1, KeyA: -1, KeyD: 1 }[event.code];
-    if (dir === undefined || root.querySelector('.game-end')) return;
+    if (state.over) return state.endKey(event);
+    if (dir === undefined) return;
     event.preventDefault();
     if (!event.repeat) press(dir, event.type === 'keydown');
   };

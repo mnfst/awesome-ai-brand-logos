@@ -413,7 +413,8 @@ for (const heart of $$('.heart')) {
       fall.style.top = `${top}px`;
       fall.style.transform = `scale(${1 - 0.5 * k}) rotate(${k * 20}deg)`;
       if (k < 1) return requestAnimationFrame(frame);
-      const hit = Math.abs(target.left + target.width / 2 - centre) <= target.width / 2 - 8;
+      // Forgiving on purpose: a heart that lands on the tile or just beside it counts.
+      const hit = Math.abs(target.left + target.width / 2 - centre) <= target.width / 2 + 28;
       if (hit) {
         fall.remove();
         slot.classList.add('is-hit');
