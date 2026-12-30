@@ -12,7 +12,7 @@ on:
         description: How many brands to try
         default: '15'
       mode:
-        description: new (brands without a logo, then brands due for another try) or retry (only those)
+        description: new (brands without a logo, then brands due for another try), retry (only those) or again (every brand refused before, whatever the date)
         default: new
 
 permissions:
@@ -45,7 +45,7 @@ jobs:
         id: queue
         run: |
           case "$LIMIT" in ''|*[!0-9]*) LIMIT=15 ;; esac
-          case "$MODE" in new|retry) ;; *) MODE=new ;; esac
+          case "$MODE" in new|retry|again) ;; *) MODE=new ;; esac
           curl -fsS --retry 3 --max-time 180 "$QUEUE_URL?limit=$LIMIT&mode=$MODE" -o "$RUNNER_TEMP/answer.json"
           jq '.brands' "$RUNNER_TEMP/answer.json" > "$RUNNER_TEMP/queue.json"
           echo "count=$(jq length "$RUNNER_TEMP/queue.json")" >> "$GITHUB_OUTPUT"
