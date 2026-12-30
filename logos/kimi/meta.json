@@ -20,36 +20,11 @@
     }
   ],
   "files": {
-    "mark-black.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (kimi.svg)"
-    },
-    "mark-dark.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (kimi-color.svg)",
-      "adapted": "Black parts repainted white for a dark page"
-    },
-    "mark-light.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (kimi-color.svg)"
-    },
-    "mark-white.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (kimi.svg)"
-    },
-    "wordmark-dark.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (kimi-text.svg)"
-    },
-    "wordmark-light.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (kimi-text.svg)"
-    }
+    "mark-black.svg": {},
+    "mark-dark.svg": {},
+    "mark-light.svg": {},
+    "mark-white.svg": {},
+    "wordmark-dark.svg": {},
+    "wordmark-light.svg": {}
   }
 }

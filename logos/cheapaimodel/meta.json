@@ -11,16 +11,7 @@
       "since": "2026-12-30"
     }
   ],
-  "taken": {
-    "on": "2026-12-30",
-    "via": "site",
-    "from": "https://cheapaimodel.ai/",
-    "hash": "8015b7430d784676"
-  },
   "files": {
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "https://cheapaimodel.ai/"
-    }
+    "mark-light.svg": {}
   }
 }

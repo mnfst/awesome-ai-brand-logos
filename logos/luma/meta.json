@@ -13,39 +13,12 @@
     }
   ],
   "files": {
-    "lockup-dark.svg": {
-      "origin": "official",
-      "source": "https://lumalabs.ai/"
-    },
-    "lockup-light.svg": {
-      "origin": "official",
-      "source": "https://lumalabs.ai/",
-      "adapted": "Repainted for a light page from the logo the site shows on a dark page"
-    },
-    "mark-black.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (luma.svg)"
-    },
-    "mark-light.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (luma-color.svg)"
-    },
-    "mark-white.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (luma.svg)"
-    },
-    "wordmark-dark.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (luma-text.svg)"
-    },
-    "wordmark-light.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (luma-text.svg)"
-    }
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {},
+    "mark-black.svg": {},
+    "mark-light.svg": {},
+    "mark-white.svg": {},
+    "wordmark-dark.svg": {},
+    "wordmark-light.svg": {}
   }
 }

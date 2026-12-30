@@ -11,20 +11,8 @@
       "since": "2026-12-30"
     }
   ],
-  "taken": {
-    "on": "2026-12-30",
-    "from": "https://nokeep.ai/",
-    "hash": "3c40ce099364cb5b"
-  },
   "files": {
-    "mark-dark.svg": {
-      "origin": "official",
-      "source": "https://nokeep.ai/favicon.svg"
-    },
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "https://nokeep.ai/favicon.svg",
-      "adapted": "Repainted for a light page from the logo the site shows on a dark page"
-    }
+    "mark-dark.svg": {},
+    "mark-light.svg": {}
   }
 }

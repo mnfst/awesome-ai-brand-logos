@@ -11,21 +11,8 @@
       "since": "2026-12-30"
     }
   ],
-  "taken": {
-    "on": "2026-12-30",
-    "via": "site",
-    "from": "https://brightdata.com/",
-    "hash": "05edeb7e444c06ce"
-  },
   "files": {
-    "lockup-dark.svg": {
-      "origin": "official",
-      "source": "https://brightdata.com/"
-    },
-    "lockup-light.svg": {
-      "origin": "official",
-      "source": "https://brightdata.com/",
-      "adapted": "Repainted for a light page from the logo the site shows on a dark page"
-    }
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {}
   }
 }

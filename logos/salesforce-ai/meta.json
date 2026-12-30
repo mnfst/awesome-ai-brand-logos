@@ -11,17 +11,7 @@
       "since": "2026-12-30"
     }
   ],
-  "taken": {
-    "on": "2026-12-30",
-    "via": "library",
-    "from": "https://thesvg.org/icon/salesforce",
-    "hash": "67ffe2f3715f145d"
-  },
   "files": {
-    "mark-light.svg": {
-      "origin": "library",
-      "source": "https://thesvg.org/icon/salesforce",
-      "library": "thesvg.org"
-    }
+    "mark-light.svg": {}
   }
 }

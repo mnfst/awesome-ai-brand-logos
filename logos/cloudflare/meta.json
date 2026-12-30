@@ -15,40 +15,12 @@
     }
   ],
   "files": {
-    "lockup-dark.svg": {
-      "origin": "official",
-      "source": "Given by hand: Cloudflare_Logo.svg, the stacked logo of Cloudflare, also shown on https://brandfetch.com/cloudflare.com",
-      "adapted": "The white plate behind the cloud is removed, so the page shows through. The name is painted white for a dark page"
-    },
-    "lockup-light.svg": {
-      "origin": "official",
-      "source": "Given by hand: Cloudflare_Logo.svg, the stacked logo of Cloudflare, also shown on https://brandfetch.com/cloudflare.com",
-      "adapted": "The white plate behind the cloud is removed, so the page shows through"
-    },
-    "mark-black.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (cloudflare.svg)"
-    },
-    "mark-light.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (cloudflare-color.svg)"
-    },
-    "mark-white.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (cloudflare.svg)"
-    },
-    "wordmark-dark.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (cloudflare-text.svg)"
-    },
-    "wordmark-light.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (cloudflare-text.svg)"
-    }
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {},
+    "mark-black.svg": {},
+    "mark-light.svg": {},
+    "mark-white.svg": {},
+    "wordmark-dark.svg": {},
+    "wordmark-light.svg": {}
   }
 }

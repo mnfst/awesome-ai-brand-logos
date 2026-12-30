@@ -11,16 +11,7 @@
       "since": "2026-12-30"
     }
   ],
-  "taken": {
-    "on": "2026-12-30",
-    "via": "site",
-    "from": "https://www.coralbricks.ai/",
-    "hash": "f617fbcd20b4880c"
-  },
   "files": {
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "https://www.coralbricks.ai/logo-ring.svg"
-    }
+    "mark-light.svg": {}
   }
 }

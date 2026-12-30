@@ -11,25 +11,9 @@
       "since": "2026-12-30"
     }
   ],
-  "taken": {
-    "on": "2026-12-30",
-    "via": "site",
-    "from": "https://openbmb.cn/",
-    "hash": "526d35acc0ccc9ed"
-  },
   "files": {
-    "lockup-dark.svg": {
-      "origin": "official",
-      "source": "https://openbmb.cn/obs/openbmb/public/images/logo.svg",
-      "adapted": "Repainted for a dark page from the logo the site shows on a light page"
-    },
-    "lockup-light.svg": {
-      "origin": "official",
-      "source": "https://openbmb.cn/obs/openbmb/public/images/logo.svg"
-    },
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "https://openbmb.cn/favicon.svg"
-    }
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {},
+    "mark-light.svg": {}
   }
 }

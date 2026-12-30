@@ -64,16 +64,13 @@ const lines = [
   '',
   'A brand filed under two categories counts as ready in both, so the Ready column adds up to more than the total.',
   '',
-  'Not tried yet: the brand is in the queue. Logo wanted: its logo could not be taken and an issue says why. Pull request open: its logo waits for a merge.',
+  'Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo here yet and an issue says which files are needed. Pull request open: its logo waits for a merge.',
 ];
 for (const r of rows) {
   lines.push('', `## ${r.title}`, '', `${r.ready.length} ready, ${r.wait.length} waiting.`);
   if (r.wait.length === 0) continue;
-  lines.push('', '| Brand | State | Issue | Reason |', '| --- | --- | --- | --- |');
-  for (const b of r.wait) {
-    const reason = b.status === 'NO_LOGO' ? (b.blocker ?? '').replaceAll('|', '/').replace(/\s+/g, ' ') : '';
-    lines.push(`| ${site(b)} | ${STATE[b.status]} | ${issueLink(b.issue)} | ${reason} |`);
-  }
+  lines.push('', '| Brand | State | Issue |', '| --- | --- | --- |');
+  for (const b of r.wait) lines.push(`| ${site(b)} | ${STATE[b.status]} | ${issueLink(b.issue)} |`);
 }
 await writeFile(new URL('COVERAGE.md', root), `${lines.join('\n')}\n`);
 // The same list for the website, which shows these brands as locked tiles.

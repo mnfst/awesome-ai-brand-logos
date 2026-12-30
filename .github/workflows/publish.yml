@@ -9,6 +9,9 @@ on:
     paths:
       - 'logos/**'
       - 'scripts/build-*.mjs'
+  # Once a day, so that COVERAGE.md follows the brands that wait for a logo.
+  schedule:
+    - cron: '30 8 * * *'
   workflow_dispatch:
 
 permissions:
@@ -68,7 +71,7 @@ jobs:
       - name: Close the issues of brands that now have a logo
         env:
           GH_TOKEN: ${{ github.token }}
-        run: node scripts/ci/issues.mjs --close
+        run: node scripts/ci/close-issues.mjs
       - name: Tell the registry which brands are live
         env:
           REPORT_URL: ${{ secrets.LOGOS_REPORT_URL }}

@@ -18,30 +18,9 @@
     }
   ],
   "files": {
-    "lockup-dark.svg": {
-      "origin": "official",
-      "source": "Given by hand: the LangChain brand assets kit (LangGraph_OSS Lockup_light.svg)",
-      "adapted": "The name is painted white, as in the dark PNG of the kit, which has no dark SVG"
-    },
-    "lockup-light.svg": {
-      "origin": "official",
-      "source": "Given by hand: the LangChain brand assets kit (LangGraph_OSS Lockup_light.svg)"
-    },
-    "mark-dark.svg": {
-      "origin": "official",
-      "source": "Given by hand: the LangChain brand assets kit (LangGraph_OSS Lockup_light.svg)",
-      "adapted": "The square symbol without its navy plate, which does not stand out on a dark page"
-    },
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "Given by hand: the LangChain brand assets kit (LangGraph_OSS Lockup_light.svg)",
-      "adapted": "The square symbol alone, as it stands in the full logo"
-    }
-  },
-  "taken": {
-    "on": "2026-12-30",
-    "via": "press",
-    "from": "https://www.langchain.com",
-    "hash": "c91aea8b3859cff0"
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {},
+    "mark-dark.svg": {},
+    "mark-light.svg": {}
   }
 }

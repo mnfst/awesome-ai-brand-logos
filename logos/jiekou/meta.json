@@ -11,20 +11,8 @@
       "since": "2026-12-30"
     }
   ],
-  "taken": {
-    "on": "2026-12-30",
-    "via": "site",
-    "from": "https://docs.jiekou.ai/docs/home",
-    "hash": "42d7a4379017d805"
-  },
   "files": {
-    "lockup-dark.svg": {
-      "origin": "official",
-      "source": "https://mintcdn.com/jiekou/Mf1wGBLqNABiRgF8/logo/dark.svg?fit=max&auto=format&n=Mf1wGBLqNABiRgF8&q=85&s=b81968885d04f4c09c4058bad9c364e1"
-    },
-    "lockup-light.svg": {
-      "origin": "official",
-      "source": "https://mintcdn.com/jiekou/Mf1wGBLqNABiRgF8/logo/light.svg?fit=max&auto=format&n=Mf1wGBLqNABiRgF8&q=85&s=81df34bfa762625ad3a4e18f59a81a0e"
-    }
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {}
   }
 }

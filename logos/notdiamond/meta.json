@@ -13,21 +13,9 @@
     }
   ],
   "files": {
-    "lockup-dark.svg": {
-      "origin": "official",
-      "source": "https://notdiamond.ai/images/logo.svg"
-    },
-    "lockup-light.svg": {
-      "origin": "official",
-      "source": "https://notdiamond.ai/images/logo.svg"
-    },
-    "mark-dark.svg": {
-      "origin": "official",
-      "source": "https://notdiamond.ai/images/logo.svg"
-    },
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "https://notdiamond.ai/images/logo.svg"
-    }
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {},
+    "mark-dark.svg": {},
+    "mark-light.svg": {}
   }
 }

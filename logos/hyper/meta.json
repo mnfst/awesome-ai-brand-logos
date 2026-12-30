@@ -11,20 +11,8 @@
       "since": "2026-12-29"
     }
   ],
-  "taken": {
-    "on": "2026-12-29",
-    "from": "https://hyper.charm.land/",
-    "hash": "108ca8aa69260cf4"
-  },
   "files": {
-    "lockup-dark.svg": {
-      "origin": "official",
-      "source": "https://hyper.charm.land/"
-    },
-    "lockup-light.svg": {
-      "origin": "official",
-      "source": "https://hyper.charm.land/",
-      "adapted": "Repainted for a light page from the logo the site shows on a dark page"
-    }
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {}
   }
 }

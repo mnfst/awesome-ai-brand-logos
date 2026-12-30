@@ -11,22 +11,8 @@
       "since": "2026-12-30"
     }
   ],
-  "taken": {
-    "on": "2026-12-30",
-    "via": "press",
-    "from": "https://trustedrouter.com/media-kit",
-    "hash": "1fb4e1c9a004eb99"
-  },
   "files": {
-    "mark-dark.svg": {
-      "origin": "official",
-      "source": "https://trustedrouter.com/static/media-kit/trustedrouter-media-kit.zip (trustedrouter-dark.svg)",
-      "library": "press page"
-    },
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "https://trustedrouter.com/static/media-kit/trustedrouter-media-kit.zip (trustedrouter-light.svg)",
-      "library": "press page"
-    }
+    "mark-dark.svg": {},
+    "mark-light.svg": {}
   }
 }

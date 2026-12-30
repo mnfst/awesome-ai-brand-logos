@@ -11,21 +11,8 @@
       "since": "2026-12-30"
     }
   ],
-  "taken": {
-    "on": "2026-12-30",
-    "via": "site",
-    "from": "https://inferact.ai/",
-    "hash": "bd4fd990c8fa4529"
-  },
   "files": {
-    "mark-dark.svg": {
-      "origin": "official",
-      "source": "https://inferact.ai/",
-      "adapted": "Repainted for a dark page from the logo the site shows on a light page"
-    },
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "https://inferact.ai/"
-    }
+    "mark-dark.svg": {},
+    "mark-light.svg": {}
   }
 }

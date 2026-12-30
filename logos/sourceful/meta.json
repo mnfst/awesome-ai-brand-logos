@@ -11,21 +11,8 @@
       "since": "2026-12-30"
     }
   ],
-  "taken": {
-    "on": "2026-12-30",
-    "via": "site",
-    "from": "https://www.sourceful.com/",
-    "hash": "a3e05e77a8c3439c"
-  },
   "files": {
-    "lockup-dark.svg": {
-      "origin": "official",
-      "source": "https://www.sourceful.com/",
-      "adapted": "Repainted for a dark page from the logo the site shows on a light page"
-    },
-    "lockup-light.svg": {
-      "origin": "official",
-      "source": "https://www.sourceful.com/"
-    }
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {}
   }
 }

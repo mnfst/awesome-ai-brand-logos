@@ -13,15 +13,7 @@
     }
   ],
   "files": {
-    "mark-dark.svg": {
-      "origin": "simple-icons",
-      "source": "https://github.com/simple-icons/simple-icons (koyeb.svg)",
-      "license": "CC0-1.0"
-    },
-    "mark-light.svg": {
-      "origin": "simple-icons",
-      "source": "https://github.com/simple-icons/simple-icons (koyeb.svg)",
-      "license": "CC0-1.0"
-    }
+    "mark-dark.svg": {},
+    "mark-light.svg": {}
   }
 }

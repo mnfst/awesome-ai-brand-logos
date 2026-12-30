@@ -11,29 +11,10 @@
       "since": "2026-12-30"
     }
   ],
-  "taken": {
-    "on": "2026-12-30",
-    "via": "site",
-    "from": "https://docs.zeldoc.ai/",
-    "hash": "81ba7f8aa42adeb0"
-  },
   "files": {
-    "lockup-dark.svg": {
-      "origin": "official",
-      "source": "https://docs.zeldoc.ai/img/logo-light.svg"
-    },
-    "lockup-light.svg": {
-      "origin": "official",
-      "source": "https://docs.zeldoc.ai/img/logo-dark.svg"
-    },
-    "mark-dark.svg": {
-      "origin": "official",
-      "source": "Given by hand: zeldoc.svg, the symbol of the Zeldoc logo",
-      "adapted": "Painted white for a dark page, as the full logo is"
-    },
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "Given by hand: zeldoc.svg, the symbol of the Zeldoc logo"
-    }
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {},
+    "mark-dark.svg": {},
+    "mark-light.svg": {}
   }
 }

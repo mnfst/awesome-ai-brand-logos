@@ -11,16 +11,7 @@
       "since": "2026-12-30"
     }
   ],
-  "taken": {
-    "on": "2026-12-30",
-    "via": "site",
-    "from": "https://docs.runanywhere.ai/",
-    "hash": "1e70f215420d5dcb"
-  },
   "files": {
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "https://mintcdn.com/runanywhere/suKXeVfMdD9DOb-9/logo/mark.svg?fit=max&auto=format&n=suKXeVfMdD9DOb-9&q=85&s=0d71d113ea75918af951b07510e75dd1"
-    }
+    "mark-light.svg": {}
   }
 }

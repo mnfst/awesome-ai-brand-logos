@@ -11,20 +11,8 @@
       "since": "2026-12-29"
     }
   ],
-  "taken": {
-    "on": "2026-12-29",
-    "from": "https://logits.com/",
-    "hash": "a7173e08e12742e6"
-  },
   "files": {
-    "mark-dark.svg": {
-      "origin": "official",
-      "source": "https://logits.com/",
-      "adapted": "Repainted for a dark page from the logo the site shows on a light page"
-    },
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "https://logits.com/"
-    }
+    "mark-dark.svg": {},
+    "mark-light.svg": {}
   }
 }

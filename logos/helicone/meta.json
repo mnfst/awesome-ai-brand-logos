@@ -13,17 +13,8 @@
     }
   ],
   "files": {
-    "lockup-dark.svg": {
-      "origin": "official",
-      "source": "https://www.helicone.ai/static/logo-text.svg"
-    },
-    "lockup-light.svg": {
-      "origin": "official",
-      "source": "https://www.helicone.ai/static/logo-text.svg"
-    },
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "https://www.helicone.ai/static/logo-text.svg"
-    }
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {},
+    "mark-light.svg": {}
   }
 }

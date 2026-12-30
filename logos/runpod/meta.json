@@ -13,21 +13,9 @@
     }
   ],
   "files": {
-    "lockup-dark.svg": {
-      "origin": "official",
-      "source": "https://www.runpod.io"
-    },
-    "lockup-light.svg": {
-      "origin": "official",
-      "source": "https://www.runpod.io"
-    },
-    "mark-dark.svg": {
-      "origin": "official",
-      "source": "https://www.runpod.io"
-    },
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "https://www.runpod.io"
-    }
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {},
+    "mark-dark.svg": {},
+    "mark-light.svg": {}
   }
 }
