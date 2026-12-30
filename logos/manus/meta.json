@@ -13,6 +13,16 @@
     }
   ],
   "files": {
+    "lockup-dark.svg": {
+      "origin": "official",
+      "source": "https://files.manuscdn.com/assets/image/brand/Manus%20Brand%20Assets.zip (Manus-Logo-Black.svg)",
+      "library": "press page"
+    },
+    "lockup-light.svg": {
+      "origin": "official",
+      "source": "https://files.manuscdn.com/assets/image/brand/Manus%20Brand%20Assets.zip (Manus-Logo-Black.svg)",
+      "library": "press page"
+    },
     "mark-dark.svg": {
       "origin": "lobe-icons",
       "license": "MIT",
