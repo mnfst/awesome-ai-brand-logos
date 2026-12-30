@@ -8,7 +8,8 @@ const SKIES = {
   dark: { sky: ['#0e0728', '#1f1150', '#3b2184', '#6f37a6', '#b84a9c', '#f07f86', '#ffc46b'], sun: ['#fff0b8', '#ff8f6b'], far: ['#5a2d82', '#40206a'], near: ['#2a1552', '#1b0e45'], ground: ['#2a1552', '#120a2e'], cloud: ['#8f5fc4', '#6a3fa3'], stars: true },
 };
 const CHARS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
-const WORDS = { lab: 'LAB', provider: 'PROVIDER', gateway: 'GATEWAY', model: 'MODEL', agent: 'AGENT', app: 'APP' };
+// What one game asks for. Models and labs go together: a model often carries the logo of its lab.
+const ORDERS = [{ ids: ['model', 'lab'], label: 'MODEL / LAB' }, { ids: ['provider'], label: 'PROVIDER' }, { ids: ['gateway'], label: 'GATEWAY' }, { ids: ['agent'], label: 'AGENT' }, { ids: ['app'], label: 'APP' }];
 const SECONDS = 30; // how long one game lasts
 let running = null;
 let sheet = null;
@@ -137,7 +138,7 @@ function banner(lines) {
 export function start({ brands, base }) {
   if (running) return;
   const pool = brands.filter((b) => b.light.mark);
-  const cats = CATEGORIES.map((c) => c.id).filter((id) => pool.filter((b) => b.categories.includes(id)).length >= 8);
+  const wanted = (brand) => brand.categories.some((id) => state.cat.ids.includes(id));
   const root = document.createElement('div');
   root.className = 'game';
   root.setAttribute('role', 'application');
@@ -170,8 +171,8 @@ export function start({ brands, base }) {
   const state = { score: 0, lives: 3, cat: null, x: innerWidth / 2, v: 0, dir: 0, face: 1, panic: 0, hurt: 0, sweatIn: 0, pose: '', held: [], decks: [[], []], drops: [], last: 0, spawnIn: 0.2, intro: 3.6, time: 0, raf: 0 };
   const pick = (list) => list[Math.floor(Math.random() * list.length)];
   function newOrder() {
-    state.cat = pick(cats.filter((id) => id !== state.cat));
-    order.innerHTML = `CATCH <u>ONLY</u> THE <b>${state.cat.toUpperCase()}</b> LOGOS`;
+    state.cat = pick(ORDERS);
+    order.innerHTML = `<span>CATCH ONLY</span><b>${state.cat.label}</b><span>LOGOS</span>`;
     order.classList.remove('is-new');
     void order.offsetWidth;
     order.classList.add('is-new');
@@ -180,7 +181,7 @@ export function start({ brands, base }) {
     const right = Math.random() < 0.5;
     // Two shuffled decks, the right logos and the wrong ones: a logo comes back only once its whole deck has been dealt.
     const deck = state.decks[right ? 0 : 1];
-    if (!deck.length) deck.push(...pool.filter((b) => b.categories.includes(state.cat) === right).sort(() => Math.random() - 0.5));
+    if (!deck.length) deck.push(...pool.filter((b) => wanted(b) === right).sort(() => Math.random() - 0.5));
     const brand = deck.pop();
     const el = document.createElement('div');
     el.className = 'drop';
@@ -233,7 +234,7 @@ export function start({ brands, base }) {
     const box = document.createElement('div');
     box.className = 'game-end';
     box.innerHTML = `<h2 class="arcade"><img alt="${state.lives > 0 ? 'Time is up' : 'Game over'}" src="${banner(state.lives > 0 ? ['TIME', 'IS UP'] : ['GAME', 'OVER'])}"></h2>
-      <p class="end-score">${entry.s} ${WORDS[state.cat]} LOGO${entry.s === 1 ? '' : 'S'} IN ${entry.t} SECONDS</p>
+      <p class="end-score">${entry.s} ${state.cat.label} LOGO${entry.s === 1 ? '' : 'S'} IN ${entry.t} SECONDS</p>
       <div class="end-name" ${state.naming ? '' : 'hidden'}><p>NEW HIGH SCORE! ENTER YOUR NAME</p>
         <div class="letters">${[0, 1, 2].map((i) => `<span class="letter" data-i="${i}"><button type="button" data-step="1" aria-label="Next letter">▲</button><b></b><button type="button" data-step="-1" aria-label="Previous letter">▼</button></span>`).join('')}<button class="btn btn-main" type="button" data-do="name">OK</button></div>
         <p class="end-keys">↑ ↓ LETTER &nbsp; ← → MOVE &nbsp; ENTER OK</p></div>
@@ -331,7 +332,7 @@ export function start({ brands, base }) {
       if (!drop.done && drop.y + 72 >= rim + 2 * u && drop.y + 72 < rim + 12 * u && Math.abs(centre - state.x) < 13 * u + 22) {
         drop.done = true;
         drop.el.remove();
-        if (drop.brand.categories.includes(state.cat)) {
+        if (wanted(drop.brand)) {
           scoreEl.textContent = ++state.score;
           float('+1', centre, rim - 20, '#fff');
         } else {
