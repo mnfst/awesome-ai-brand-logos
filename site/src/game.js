@@ -148,7 +148,7 @@ export function start({ brands, base }) {
   root.innerHTML = `<canvas class="game-bg"></canvas>
     <div class="game-bar"><span>SCORE <b class="g-score">0</b></span><b class="g-time">${SECONDS}</b><span class="game-lives">${'<img src="/assets/heart.png" alt="">'.repeat(3)}</span></div>
     <div class="game-order"></div><b class="game-count"></b><p class="game-hint">← → MOVE &nbsp; ↑ JUMP &nbsp; ↓ SLIDE</p><button class="game-quit" type="button">ESC TO QUIT</button>
-    <div class="player"><div class="guy"></div></div>
+    <div class="player"><div class="guy"></div></div><div class="player twin" hidden><div class="guy"></div></div>
     <button class="pad pad-l" type="button" aria-label="Left">◀</button><button class="pad pad-r" type="button" aria-label="Right">▶</button><button class="pad pad-u" type="button" aria-label="Jump">▲</button>`;
   document.body.append(root);
   document.documentElement.style.overflow = 'hidden';
@@ -160,7 +160,9 @@ export function start({ brands, base }) {
   const countEl = root.querySelector('.game-count');
   const lifeEls = [...root.querySelectorAll('.game-lives img')];
   const bg = root.querySelector('.game-bg');
-  guy.style.backgroundImage = `url(${sprite()})`;
+  const twin = root.querySelector('.twin');
+  const twinGuy = twin.querySelector('.guy');
+  guy.style.backgroundImage = twinGuy.style.backgroundImage = `url(${sprite()})`;
 
   let u = 4;
   const layout = () => {
@@ -170,7 +172,7 @@ export function start({ brands, base }) {
   };
   layout();
 
-  const state = { score: 0, lives: 3, cat: null, x: innerWidth / 2, v: 0, y: 0, vy: 0, slide: 0, duck: false, jump: false, edge: 0, dir: 0, face: 1, panic: 0, hurt: 0, sweatIn: 0, pose: '', held: [], decks: [[], []], drops: [], last: 0, spawnIn: 0.2, intro: 3.6, time: 0, raf: 0 };
+  const state = { score: 0, lives: 3, cat: null, x: innerWidth / 2, v: 0, y: 0, vy: 0, slide: 0, duck: false, jump: false, dir: 0, face: 1, panic: 0, hurt: 0, sweatIn: 0, pose: '', held: [], decks: [[], []], drops: [], last: 0, spawnIn: 0.2, intro: 3.6, time: 0, raf: 0 };
   const pick = (list) => list[Math.floor(Math.random() * list.length)];
   function newOrder() {
     state.cat = pick(ORDERS);
@@ -320,24 +322,8 @@ export function start({ brands, base }) {
     const goal = want * top * (state.duck && state.y === 0 ? 0.55 : 1);
     state.v += Math.max(-grip * dt, Math.min(grip * dt, goal - state.v));
     state.x += state.v * dt;
-    // Running into a side of the screen brings him out of the other side. He is always whole and always on screen:
-    // he shrinks to nothing at one edge while he pops out at the other, in the same instant, and keeps his speed.
-    if (state.x < half || state.x > innerWidth - half) {
-      const side = state.x < half ? -1 : 1;
-      state.x = side < 0 ? half : innerWidth - half;
-      state.edge = want === side || (state.slide > 0 && Math.sign(state.v) === side) ? state.edge + dt : 0;
-      if ((Math.abs(state.v) > 260 && Math.sign(state.v) === side) || state.edge > 0.15) {
-        const ghost = player.cloneNode(true);
-        ghost.classList.add('ghost');
-        root.append(ghost);
-        ghost.addEventListener('animationend', () => ghost.remove());
-        state.x = side < 0 ? innerWidth - half : half;
-        state.edge = 0;
-        player.classList.remove('is-warp');
-        void player.offsetWidth;
-        player.classList.add('is-warp');
-      } else state.v = 0;
-    } else state.edge = 0;
+    // The screen wraps: what leaves by one side comes in by the other. A second copy of him draws the part that is across.
+    state.x = ((state.x % innerWidth) + innerWidth) % innerWidth;
     // A jump takes him to about twice his own height. Letting go of the key early cuts it short.
     if (state.jump && state.y === 0 && state.slide <= 0) { state.vy = 300 * u; sweat(2, -state.face); }
     state.jump = false;
@@ -355,9 +341,14 @@ export function start({ brands, base }) {
     const low = state.y === 0 && (state.slide > 0 || state.duck);
     if ((want !== 0 || state.slide > 0) && (state.sweatIn -= dt) <= 0) { sweat(1, -state.face); state.sweatIn = 0.4; }
     const pose = state.hurt > 0 ? 'is-hurt' : state.y > 0 ? 'is-jump' : low ? 'is-slide' : state.panic > 0 ? 'is-panic' : want !== 0 || Math.abs(state.v) > 60 ? 'is-run' : 'is-idle';
-    if (pose !== state.pose) guy.className = `guy ${state.pose = pose}`;
-    guy.style.transform = `scaleX(${state.face})`;
-    player.style.transform = `translate(${Math.round((state.x - half) / u) * u}px, ${-Math.round(state.y / u) * u}px)`;
+    if (pose !== state.pose) guy.className = twinGuy.className = `guy ${state.pose = pose}`;
+    guy.style.transform = twinGuy.style.transform = `scaleX(${state.face})`;
+    const at = Math.round((state.x - half) / u) * u;
+    const rise = -Math.round(state.y / u) * u;
+    player.style.transform = `translate(${at}px, ${rise}px)`;
+    const across = at < 0 ? innerWidth : at + 2 * half > innerWidth ? -innerWidth : 0;
+    twin.hidden = !across;
+    if (across) twin.style.transform = `translate(${at + across}px, ${rise}px)`;
 
     if (state.intro <= 0 && (state.spawnIn -= dt) <= 0) { spawn(); state.spawnIn = Math.max(0.4, 0.9 - state.time * 0.017); }
     const rim = innerHeight - 32 - 31 * u - state.y + (low ? 5 * u : 0);
@@ -365,7 +356,7 @@ export function start({ brands, base }) {
       drop.y += drop.speed * dt;
       drop.el.style.transform = `translate(${Math.round(drop.x / 2) * 2}px, ${Math.round(drop.y / 2) * 2}px)`;
       const centre = drop.x + 36;
-      if (!drop.done && drop.y + 72 >= rim + 2 * u && drop.y + 72 < rim + 12 * u && Math.abs(centre - state.x) < 13 * u + 22) {
+      if (!drop.done && drop.y + 72 >= rim + 2 * u && drop.y + 72 < rim + 12 * u && Math.min(Math.abs(centre - state.x), innerWidth - Math.abs(centre - state.x)) < 13 * u + 22) {
         drop.done = true;
         drop.el.remove();
         if (wanted(drop.brand)) {

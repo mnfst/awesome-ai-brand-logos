@@ -318,10 +318,7 @@ code, pre { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; }
 .guy.is-idle { animation: guy-idle .9s steps(2) infinite; }
 .guy.is-run { animation: guy-run .34s steps(4) infinite; }
 .guy.is-panic { animation: guy-panic .13s steps(3) infinite; }
-.player.is-warp { animation: warp-in .16s steps(4); }
-.player.ghost { animation: warp-out .16s steps(4) forwards; pointer-events: none; }
-@keyframes warp-in { from { scale: .15 1.15; opacity: .5; } }
-@keyframes warp-out { to { scale: .15 1.15; opacity: 0; } }
+.player[hidden] { display: none; }
 .guy.is-jump { background-position-x: calc(-256 * var(--u)); }
 .guy.is-slide { background-position-x: calc(-320 * var(--u)); }
 .guy.is-hurt { background-position-x: calc(-288 * var(--u)); animation: twinkle .16s steps(2) 3; }
