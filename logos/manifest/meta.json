@@ -24,18 +24,6 @@
     "mark-light.svg": {
       "origin": "official",
       "source": "Manifest brand kit"
-    },
-    "wordmark-dark.svg": {
-      "origin": "official",
-      "source": "https://manifest.build/assets-manifest.zip (assets-manifest/logotype/logotype-dark.svg)",
-      "library": "press page",
-      "adapted": "Repainted for a dark page from the logo the library holds"
-    },
-    "wordmark-light.svg": {
-      "origin": "official",
-      "source": "https://manifest.build/assets-manifest.zip (assets-manifest/logotype/logotype-dark.svg)",
-      "library": "press page",
-      "adapted": "Repainted for a light page from the logo the library holds"
     }
   }
 }
