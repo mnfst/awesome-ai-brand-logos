@@ -3371,6 +3371,39 @@
     ]
   },
   {
+    "slug": "evroc",
+    "name": "evroc",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://docs.evroc.com",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "wordmark": "wordmark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg",
+      "wordmark": "wordmark-dark.svg",
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
+      "mark-dark.svg",
+      "mark-light.svg",
+      "wordmark-dark.svg",
+      "wordmark-light.svg"
+    ]
+  },
+  {
     "slug": "exa",
     "name": "Exa",
     "category": "provider",
@@ -6709,6 +6742,30 @@
     ]
   },
   {
+    "slug": "mixlayer",
+    "name": "Mixlayer",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://docs.mixlayer.com",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg"
+    },
+    "files": [
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "modal",
     "name": "Modal",
     "category": "provider",
@@ -8160,6 +8217,39 @@
     ]
   },
   {
+    "slug": "primalabs",
+    "name": "PrimaLabs",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://docs.primalabs.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "wordmark": "wordmark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg",
+      "wordmark": "wordmark-dark.svg",
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
+      "mark-dark.svg",
+      "mark-light.svg",
+      "wordmark-dark.svg",
+      "wordmark-light.svg"
+    ]
+  },
+  {
     "slug": "prunaai",
     "name": "Pruna AI",
     "category": "lab",
@@ -9241,6 +9331,30 @@
     ]
   },
   {
+    "slug": "steadyrouter",
+    "name": "SteadyRouter",
+    "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
+    "website": "https://www.steadyrouter.com",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg"
+    },
+    "files": [
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "stepfun",
     "name": "Stepfun (阶跃星辰)",
     "category": "lab",
@@ -9726,6 +9840,31 @@
       "mark-white.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "tokenwatt",
+    "name": "TokenWatt",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://www.tokenwatt.io",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg"
+    },
+    "files": [
+      "mark-dark.svg",
+      "mark-light.svg"
     ]
   },
   {
