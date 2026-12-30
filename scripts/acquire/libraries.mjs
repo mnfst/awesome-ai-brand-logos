@@ -19,13 +19,20 @@ const get = async (url, as = 'text') => {
 const isSvg = (text) => typeof text === 'string' && /<svg[\s>]/i.test(text) && text.length < 600_000 && !/prefers-color-scheme/i.test(text);
 const clean = (text) => text.slice(text.search(/<svg[\s>]/i));
 
+// A website on one of these hosts is a page of the host, not the brand's own site: its header,
+// its press page and its domain belong to the host (a project on GitHub showed GitHub's logo).
+const HOSTS = /(^|\.)(github\.com|github\.io|gitlab\.com|huggingface\.co|npmjs\.com|pypi\.org|sourceforge\.net|notion\.site|vercel\.app|netlify\.app|pages\.dev|readthedocs\.io|gitbook\.io|medium\.com|substack\.com|x\.com|twitter\.com|linkedin\.com|apps\.apple\.com|play\.google\.com|chromewebstore\.google\.com|marketplace\.visualstudio\.com)$/i;
+export const hostedElsewhere = (website) => {
+  try { return HOSTS.test(new globalThis.URL(website).hostname); } catch (e) { return false; }
+};
+
 // The names a library may file the brand under: its slug, its name, the first label of its domain.
 const keys = (brand) => {
   const name = brand.name.replace(/\(.*?\)/g, '').trim();
   const out = new Set([brand.slug, name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''), name.toLowerCase().replace(/[^a-z0-9]/g, '')]);
   try {
     const host = new globalThis.URL(brand.website).hostname.replace(/^www\./, '').split('.');
-    if (host.length >= 2) out.add(host[host.length - 2]);
+    if (host.length >= 2 && !hostedElsewhere(brand.website)) out.add(host[host.length - 2]);
   } catch (e) { /* no website: the slug and the name are enough */ }
   return [...out].filter((k) => k && k.length > 1);
 };
@@ -140,6 +147,7 @@ export const brandfetch = async (brand) => {
   const key = process.env.BRANDFETCH_API_KEY;
   const max = Number(process.env.BRANDFETCH_MAX ?? 3);
   if (!key || brandfetchAsked >= max) return [];
+  if (hostedElsewhere(brand.website)) return [];
   let domain;
   try { domain = new globalThis.URL(brand.website).hostname.replace(/^www\./, ''); } catch (e) { return []; }
   const ours = letters(brand.name);

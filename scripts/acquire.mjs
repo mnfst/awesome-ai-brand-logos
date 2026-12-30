@@ -14,7 +14,7 @@ import { chromium } from 'playwright';
 import { optimize } from 'svgo';
 import { PNG } from 'pngjs';
 import { findLogo, cutLogo, adaptLogo } from './acquire/in-page.js';
-import { lookup, brandfetch } from './acquire/libraries.mjs';
+import { lookup, brandfetch, hostedElsewhere } from './acquire/libraries.mjs';
 import { press } from './acquire/press.mjs';
 
 const root = new URL('../', import.meta.url);
@@ -144,6 +144,12 @@ const acquire = async (browser, bench, brand) => {
   const shots = [];
   let refusal = null;
   if (!/^https?:\/\//.test(brand.website ?? '')) refusal = 'The registry has no website for this brand';
+  else if (hostedElsewhere(brand.website)) {
+    // A project that lives on GitHub keeps its logo in its own organisation.
+    const org = brand.website.match(/^https?:\/\/(?:www\.)?github\.com\/([A-Za-z0-9-]+)\/[^/]/)?.[1];
+    if (org && !brand.github) brand = { ...brand, github: org };
+    refusal = `The website on file is a page of ${new URL(brand.website).hostname}, not the brand's own site`;
+  }
   else for (const scheme of ['light', 'dark']) {
     try {
       const shot = await capture(browser, bench, brand, scheme);
@@ -187,7 +193,7 @@ const acquire = async (browser, bench, brand) => {
     }
   };
   // The logo the brand hands out on its press or brand page comes before the one of the header.
-  await take(await press(browser, brand));
+  if (!hostedElsewhere(brand.website)) await take(await press(browser, brand));
   if (main) {
     const shape = main.shapes.lockup ? 'lockup' : 'mark';
     // The name is written as page text: only the symbol exists as a drawing.
