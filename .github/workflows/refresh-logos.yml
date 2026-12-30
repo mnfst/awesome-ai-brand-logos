@@ -49,6 +49,9 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Look at the websites again
         if: steps.queue.outputs.count != '0'
+        env:
+          # Reads the logo files of the brand's own GitHub organisation.
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           node scripts/refresh.mjs --queue "$RUNNER_TEMP/queue.json" --report "$RUNNER_TEMP/report.json"
           node scripts/ci/gate.mjs "$RUNNER_TEMP/report.json"

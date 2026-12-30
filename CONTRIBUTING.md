@@ -16,7 +16,7 @@ scripts/                         seed, import and build
 ## Where a logo comes from
 
 A logo comes from the brand's own website when it can be taken there as clean SVG, and from a
-logo library otherwise: [Lobe Icons](https://github.com/lobehub/lobe-icons),
+logo library otherwise: the brand's own GitHub organisation, [Lobe Icons](https://github.com/lobehub/lobe-icons),
 [Wikimedia Commons](https://commons.wikimedia.org), [thesvg.org](https://thesvg.org) or
 [dashboardicons.com](https://dashboardicons.com). [Brandfetch](https://brandfetch.com) is asked last, for a
 brand none of them has.
