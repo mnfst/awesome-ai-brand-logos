@@ -83,13 +83,23 @@ export const brandfetch = async (brand) => {
   if (!key || brandfetchAsked >= max) return [];
   let domain;
   try { domain = new globalThis.URL(brand.website).hostname.replace(/^www\./, ''); } catch (e) { return []; }
+  const ours = letters(brand.name);
+  // Brandfetch can file the brand under another domain than its website: its search by name,
+  // which costs nothing, says which one. BRANDFETCH_CLIENT_ID turns the search on.
+  const client = process.env.BRANDFETCH_CLIENT_ID;
+  if (client) {
+    try {
+      const hits = await get(`https://api.brandfetch.io/v2/search/${encodeURIComponent(brand.name.replace(/\(.*?\)/g, '').trim())}?c=${client}`, 'json');
+      const hit = (hits ?? []).find((h) => letters(h.name) === ours && h.domain);
+      if (hit) domain = hit.domain;
+    } catch (e) { /* the website's domain is tried */ }
+  }
   brandfetchAsked++;
   try {
     const res = await fetch(`https://api.brandfetch.io/v2/brands/${domain}`, { headers: { Authorization: `Bearer ${key}` }, signal: AbortSignal.timeout(20000) });
     if (!res.ok) return [];
     const data = await res.json();
     const theirs = letters(data.name);
-    const ours = letters(brand.name);
     if (!theirs || !(theirs.includes(ours) || ours.includes(theirs) || theirs === letters(brand.slug))) return [];
     const out = [];
     // The full logo first, then the symbol. Brandfetch calls a logo by its own colour: a "dark"

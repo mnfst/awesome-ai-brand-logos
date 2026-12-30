@@ -59,6 +59,7 @@ jobs:
         env:
           # Last resort for a brand nothing else has. The free plan allows 100 requests a month.
           BRANDFETCH_API_KEY: ${{ secrets.BRANDFETCH_API_KEY }}
+          BRANDFETCH_CLIENT_ID: ${{ secrets.BRANDFETCH_CLIENT_ID }}
           BRANDFETCH_MAX: '3'
         run: node scripts/acquire.mjs --queue "$RUNNER_TEMP/queue.json" --report "$RUNNER_TEMP/report.json"
       - name: Check the logos taken
