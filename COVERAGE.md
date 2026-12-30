@@ -2,17 +2,17 @@
 
 Which brands have a logo in this repository and which still wait for one. This file is rebuilt after every merge.
 
-**378 brands are ready to use. 328 wait for a logo, 2 of them with an open issue.**
+**378 brands are ready to use. 328 wait for a logo, 4 of them with an open issue.**
 
 | Category | Ready | Waiting | With an issue |
 | --- | ---: | ---: | ---: |
 | [Labs](#labs) | 61 | 32 | 1 |
 | [Providers](#providers) | 127 | 179 | 0 |
-| [Gateways](#gateways) | 21 | 58 | 0 |
+| [Gateways](#gateways) | 21 | 58 | 2 |
 | [Models](#models) | 75 | 14 | 0 |
 | [Agents](#agents) | 27 | 10 | 0 |
 | [Apps and tools](#apps-and-tools) | 95 | 35 | 1 |
-| **All brands** | **378** | **328** | **2** |
+| **All brands** | **378** | **328** | **4** |
 
 A brand filed under two categories counts as ready in both, so the Ready column adds up to more than the total.
 
@@ -280,9 +280,9 @@ Not tried yet: the brand is in the queue. Logo wanted: its logo could not be tak
 | [NanoGPT](https://docs.nano-gpt.com) | Not tried yet |  |  |
 | [OrcaRouter](https://docs.orcarouter.ai) | Not tried yet |  |  |
 | [Phase Router](https://router.phase.xyz) | Not tried yet |  |  |
-| [Portkey](https://portkey.ai) | Not tried yet |  |  |
+| [Portkey](https://portkey.ai) | Logo wanted | [#14](https://github.com/mnfst/awesome-llm-provider-logos/issues/14) | The header logo is a bitmap image, not an SVG. No logo library has it either |
 | [Rayline](https://docs.rayline.ai) | Not tried yet |  |  |
-| [Requesty](https://requesty.ai) | Not tried yet |  |  |
+| [Requesty](https://requesty.ai) | Logo wanted | [#13](https://github.com/mnfst/awesome-llm-provider-logos/issues/13) | The header logo is a bitmap image, not an SVG. No logo library has it either |
 | [Respan](https://respan.ai) | Not tried yet |  |  |
 | [routing.run](https://app.routing.run) | Not tried yet |  |  |
 | [RuAPI](https://www.ruapi.ai) | Not tried yet |  |  |
