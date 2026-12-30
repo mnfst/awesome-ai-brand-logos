@@ -7,6 +7,7 @@ const SKIES = {
   light: { sky: ['#2f5fd0', '#4f8df0', '#7fc3ff', '#b9e6ff', '#ffeec2', '#ffc98a'], sun: ['#fffbe0', '#ffd866'], far: ['#86bfae', '#5f9f98'], near: ['#46a874', '#2f7f5c'], ground: ['#2f7f5c', '#1f5a44'], cloud: ['#ffffff', '#cfe9ff'], stars: false },
   dark: { sky: ['#0e0728', '#1f1150', '#3b2184', '#6f37a6', '#b84a9c', '#f07f86', '#ffc46b'], sun: ['#fff0b8', '#ff8f6b'], far: ['#5a2d82', '#40206a'], near: ['#2a1552', '#1b0e45'], ground: ['#2a1552', '#120a2e'], cloud: ['#8f5fc4', '#6a3fa3'], stars: true },
 };
+const SECONDS = 30; // how long one game lasts
 let running = null;
 let sheet = null;
 
@@ -111,8 +112,8 @@ export function start({ brands, base }) {
   root.setAttribute('role', 'application');
   root.setAttribute('aria-label', 'Catch the logos');
   root.innerHTML = `<canvas class="game-bg"></canvas>
-    <div class="game-bar"><span>SCORE <b class="g-score">0</b></span><button class="game-quit" type="button">ESC TO QUIT</button><span class="game-lives">${'<img src="/assets/heart.png" alt="">'.repeat(3)}</span></div>
-    <div class="game-order"></div><p class="game-hint">← → TO MOVE</p>
+    <div class="game-bar"><span>SCORE <b class="g-score">0</b></span><b class="g-time">${SECONDS}</b><span class="game-lives">${'<img src="/assets/heart.png" alt="">'.repeat(3)}</span></div>
+    <div class="game-order"></div><b class="game-count"></b><p class="game-hint">← → TO MOVE</p><button class="game-quit" type="button">ESC TO QUIT</button>
     <div class="player"><div class="guy"></div></div>
     <button class="pad pad-l" type="button" aria-label="Left">◀</button><button class="pad pad-r" type="button" aria-label="Right">▶</button>`;
   document.body.append(root);
@@ -121,6 +122,8 @@ export function start({ brands, base }) {
   const player = root.querySelector('.player');
   const guy = root.querySelector('.guy');
   const scoreEl = root.querySelector('.g-score');
+  const timeEl = root.querySelector('.g-time');
+  const countEl = root.querySelector('.game-count');
   const lifeEls = [...root.querySelectorAll('.game-lives img')];
   const bg = root.querySelector('.game-bg');
   guy.style.backgroundImage = `url(${sprite()})`;
@@ -133,7 +136,7 @@ export function start({ brands, base }) {
   };
   layout();
 
-  const state = { score: 0, lives: 3, cat: null, x: innerWidth / 2, v: 0, dir: 0, face: 1, panic: 0, hurt: 0, sweatIn: 0, pose: '', held: [], seen: [], drops: [], last: 0, spawnIn: 0.8, time: 0, raf: 0 };
+  const state = { score: 0, lives: 3, cat: null, x: innerWidth / 2, v: 0, dir: 0, face: 1, panic: 0, hurt: 0, sweatIn: 0, pose: '', held: [], seen: [], drops: [], last: 0, spawnIn: 0.2, intro: 3.6, time: 0, raf: 0 };
   const pick = (list) => list[Math.floor(Math.random() * list.length)];
   function newOrder() {
     state.cat = pick(cats.filter((id) => id !== state.cat));
@@ -163,7 +166,7 @@ export function start({ brands, base }) {
     };
     img.src = `${base}/${brand.slug}/${brand.light.mark}`;
     root.append(el);
-    state.drops.push({ el, brand, x: 16 + Math.random() * (innerWidth - 104), y: -80, speed: 140 + Math.min(250, state.time * 4.5) + Math.random() * 50 });
+    state.drops.push({ el, brand, x: 16 + Math.random() * (innerWidth - 104), y: -80, speed: 150 + state.time * 7 + Math.random() * 50 });
   }
   function float(text, x, y, colour) {
     const el = Object.assign(document.createElement('span'), { className: 'pts', textContent: text });
@@ -190,7 +193,7 @@ export function start({ brands, base }) {
     try { best = Math.max(state.score, Number(localStorage.getItem('best') ?? 0)); localStorage.setItem('best', best); } catch { best = state.score; }
     const box = document.createElement('div');
     box.className = 'game-end';
-    box.innerHTML = `<h2>GAME OVER</h2><p>You caught <b>${state.score}</b> logo${state.score === 1 ? '' : 's'}</p><p>Best: ${best}</p>
+    box.innerHTML = `<h2>${state.lives > 0 ? 'TIME IS UP' : 'GAME OVER'}</h2><p>You caught <b>${state.score}</b> logo${state.score === 1 ? '' : 's'}</p><p>Best: ${best}</p>
       <div class="row"><button class="btn btn-main" data-do="again">Play again</button><button class="btn" data-do="share">Copy my score</button><button class="btn btn-ghost" data-do="quit">Back to the logos</button></div>`;
     root.append(box);
     box.querySelector('[data-do=again]').focus();
@@ -206,13 +209,26 @@ export function start({ brands, base }) {
   function tick(now) {
     const dt = Math.min(0.05, (now - (state.last || now)) / 1000);
     state.last = now;
-    state.time += dt;
+    // Before the game the order sits in the middle of the screen over a 3, 2, 1 count, so there is time to read it.
+    if (state.intro > 0) {
+      state.intro -= dt;
+      const count = state.intro > 0.6 ? String(Math.ceil(state.intro - 0.6)) : 'GO!';
+      if (count !== state.count) {
+        countEl.textContent = state.count = count;
+        countEl.classList.remove('is-new');
+        void countEl.offsetWidth;
+        countEl.classList.add('is-new');
+      }
+      if (state.intro <= 0) root.classList.add('is-on');
+    } else state.time += dt;
+    const left = Math.max(0, Math.ceil(SECONDS - state.time));
+    if (left !== state.left) { timeEl.textContent = state.left = left; timeEl.classList.toggle('is-low', left <= 5); }
     const half = 16 * u;
 
     // He panics when he sets off and each time he turns round: his feet slip before he gets going.
     const want = state.held.at(-1) ?? 0;
     if (want !== state.dir) {
-      if (want !== 0) { state.panic = 0.17; state.face = want; sweat(3, -want); root.classList.add('has-moved'); }
+      if (want !== 0) { state.panic = 0.17; state.face = want; sweat(3, -want); }
       state.dir = want;
     }
     state.panic = Math.max(0, state.panic - dt);
@@ -228,7 +244,7 @@ export function start({ brands, base }) {
     guy.style.transform = `scaleX(${state.face})`;
     player.style.transform = `translateX(${Math.round((state.x - half) / u) * u}px)`;
 
-    if ((state.spawnIn -= dt) <= 0) { spawn(); state.spawnIn = Math.max(0.42, 1 - state.time * 0.011); }
+    if (state.intro <= 0 && (state.spawnIn -= dt) <= 0) { spawn(); state.spawnIn = Math.max(0.4, 0.9 - state.time * 0.017); }
     const rim = innerHeight - 32 - 31 * u;
     for (const drop of state.drops) {
       drop.y += drop.speed * dt;
@@ -252,7 +268,7 @@ export function start({ brands, base }) {
       } else if (drop.y > innerHeight) { drop.done = true; drop.el.remove(); }
     }
     state.drops = state.drops.filter((d) => !d.done);
-    if (state.lives <= 0) return end();
+    if (state.lives <= 0 || state.time >= SECONDS) return end();
     state.raf = requestAnimationFrame(tick);
   }
 
