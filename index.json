@@ -996,6 +996,34 @@
     ]
   },
   {
+    "slug": "augure",
+    "name": "Augure",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://augureai.ca",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "automatic",
     "name": "Automatic1111 (SD Webui)",
     "category": "app",
@@ -3026,6 +3054,30 @@
     ]
   },
   {
+    "slug": "dinference",
+    "name": "DInference",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://dinference.com",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg"
+    },
+    "files": [
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "doc2x",
     "name": "Doc2X",
     "category": "app",
@@ -4201,13 +4253,17 @@
     },
     "light": {
       "mark": "mark-light.svg",
-      "wordmark": "wordmark-light.svg"
+      "wordmark": "wordmark-light.svg",
+      "lockup": "lockup-light.svg"
     },
     "dark": {
       "mark": "mark-light.svg",
-      "wordmark": "wordmark-dark.svg"
+      "wordmark": "wordmark-dark.svg",
+      "lockup": "lockup-dark.svg"
     },
     "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
       "mark-black.svg",
       "mark-light.svg",
       "mark-white.svg",
@@ -4914,6 +4970,59 @@
       "mark-white.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "inco",
+    "name": "Inco",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://platform.inco.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
+    "slug": "inferact-vllm",
+    "name": "Inferact vLLM",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://inferact.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg"
+    },
+    "files": [
+      "mark-dark.svg",
+      "mark-light.svg"
     ]
   },
   {
@@ -5891,6 +6000,35 @@
     ]
   },
   {
+    "slug": "llamacpp",
+    "name": "llama.cpp",
+    "category": "app",
+    "categories": [
+      "app"
+    ],
+    "website": "https://github.com/ggml-org/llama.cpp",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg",
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
+      "mark-dark.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "llamaindex",
     "name": "LlamaIndex",
     "category": "app",
@@ -6257,13 +6395,17 @@
     },
     "light": {
       "mark": "mark-light.svg",
-      "wordmark": "wordmark-light.svg"
+      "wordmark": "wordmark-light.svg",
+      "lockup": "lockup-light.svg"
     },
     "dark": {
       "mark": "mark-light.svg",
-      "wordmark": "wordmark-dark.svg"
+      "wordmark": "wordmark-dark.svg",
+      "lockup": "lockup-dark.svg"
     },
     "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
       "mark-black.svg",
       "mark-light.svg",
       "mark-white.svg",
@@ -6373,13 +6515,17 @@
     },
     "light": {
       "mark": "mark-light.svg",
-      "wordmark": "wordmark-light.svg"
+      "wordmark": "wordmark-light.svg",
+      "lockup": "lockup-light.svg"
     },
     "dark": {
       "mark": "mark-dark.svg",
-      "wordmark": "wordmark-dark.svg"
+      "wordmark": "wordmark-dark.svg",
+      "lockup": "lockup-dark.svg"
     },
     "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
       "mark-dark.svg",
       "mark-light.svg",
       "wordmark-dark.svg",
@@ -10062,6 +10208,31 @@
     ]
   },
   {
+    "slug": "trustedrouter",
+    "name": "TrustedRouter",
+    "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
+    "website": "https://trustedrouter.com",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg"
+    },
+    "files": [
+      "mark-dark.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "turix",
     "name": "TuriX",
     "category": "app",
@@ -11145,6 +11316,31 @@
       "mark-light.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "zeldoc",
+    "name": "Zeldoc",
+    "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
+    "website": "https://docs.zeldoc.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
     ]
   },
   {

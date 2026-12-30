@@ -2,17 +2,17 @@
 
 Which brands have a logo in this repository and which still wait for one. This file is rebuilt after every merge.
 
-**378 brands are ready to use. 328 wait for a logo, 30 of them with an open issue.**
+**385 brands are ready to use. 321 wait for a logo, 30 of them with an open issue.**
 
 | Category | Ready | Waiting | With an issue |
 | --- | ---: | ---: | ---: |
 | [Labs](#labs) | 61 | 32 | 5 |
-| [Providers](#providers) | 127 | 179 | 14 |
-| [Gateways](#gateways) | 21 | 58 | 4 |
+| [Providers](#providers) | 131 | 175 | 14 |
+| [Gateways](#gateways) | 23 | 56 | 4 |
 | [Models](#models) | 75 | 14 | 0 |
 | [Agents](#agents) | 27 | 10 | 3 |
-| [Apps and tools](#apps-and-tools) | 95 | 35 | 4 |
-| **All brands** | **378** | **328** | **30** |
+| [Apps and tools](#apps-and-tools) | 96 | 34 | 4 |
+| **All brands** | **385** | **321** | **30** |
 
 A brand filed under two categories counts as ready in both, so the Ready column adds up to more than the total.
 
@@ -36,17 +36,17 @@ Not tried yet: the brand is in the queue. Logo wanted: its logo could not be tak
 | Gradient AI | Not tried yet |  |  |
 | [Higgsfield](https://higgsfield.ai) | Not tried yet |  |  |
 | inclusionAI | Not tried yet |  |  |
-| [Krutrim](https://olakrutrim.com) | Logo wanted | [#28](https://github.com/mnfst/awesome-ai-brand-logos/issues/28) | The header logo is a bitmap image, not an SVG. No logo library has it either |
+| [Krutrim](https://olakrutrim.com) | Logo wanted | [#28](https://github.com/mnfst/awesome-llm-provider-logos/issues/28) | The header logo is a bitmap image, not an SVG. No logo library has it either |
 | [LightOn](https://www.lighton.ai) | Not tried yet |  |  |
 | [LucidQuery](https://lucidquery.com) | Not tried yet |  |  |
 | [MBZUAI](https://mbzuai.ac.ae) | Not tried yet |  |  |
 | [MindLab](https://www.mindlab.im) | Not tried yet |  |  |
-| [NeoSmith](https://neosmith.ai) | Logo wanted | [#9](https://github.com/mnfst/awesome-ai-brand-logos/issues/9) | The header logo is a bitmap image, not an SVG. No logo library has it either |
-| [Nomic AI](https://www.nomic.ai) | Logo wanted | [#31](https://github.com/mnfst/awesome-ai-brand-logos/issues/31) | No logo found in the header. No logo library has it either |
+| [NeoSmith](https://neosmith.ai) | Logo wanted | [#9](https://github.com/mnfst/awesome-llm-provider-logos/issues/9) | The header logo is a bitmap image, not an SVG. No logo library has it either |
+| [Nomic AI](https://www.nomic.ai) | Logo wanted | [#31](https://github.com/mnfst/awesome-llm-provider-logos/issues/31) | No logo found in the header. No logo library has it either |
 | [OpenBMB](https://www.openbmb.cn) | Pull request open |  |  |
 | [PlayHT](https://play.ht) | Not tried yet |  |  |
 | [Preferred Networks](https://www.preferred.jp) | Not tried yet |  |  |
-| [Recursive](https://recursive.com) | Logo wanted | [#17](https://github.com/mnfst/awesome-ai-brand-logos/issues/17) | No logo found in the header. No logo library has it either |
+| [Recursive](https://recursive.com) | Logo wanted | [#17](https://github.com/mnfst/awesome-llm-provider-logos/issues/17) | No logo found in the header. No logo library has it either |
 | [Respeecher](https://www.respeecher.com) | Not tried yet |  |  |
 | [rinna](https://rinna.co.jp) | Not tried yet |  |  |
 | [River](https://river.ai) | Not tried yet |  |  |
@@ -54,16 +54,16 @@ Not tried yet: the brand is in the queue. Logo wanted: its logo could not be tak
 | [Sarvam AI](https://docs.sarvam.ai) | Not tried yet |  |  |
 | [Shanghai AI Lab](https://www.shlab.org.cn) | Not tried yet |  |  |
 | [SK Telecom AI](https://www.sktelecom.com) | Not tried yet |  |  |
-| [Thinking Machines](https://tinker-docs.thinkingmachines.ai) | Logo wanted | [#25](https://github.com/mnfst/awesome-ai-brand-logos/issues/25) | No logo found in the header. No logo library has it either |
+| [Thinking Machines](https://tinker-docs.thinkingmachines.ai) | Logo wanted | [#25](https://github.com/mnfst/awesome-llm-provider-logos/issues/25) | No logo found in the header. No logo library has it either |
 | Writer | Not tried yet |  |  |
 
 ## Providers
 
-127 ready, 179 waiting.
+131 ready, 175 waiting.
 
 | Brand | State | Issue | Reason |
 | --- | --- | --- | --- |
-| [50X](https://ai.50x.energy) | Logo wanted | [#22](https://github.com/mnfst/awesome-ai-brand-logos/issues/22) | The header logo is a bitmap image, not an SVG. No logo library has it either |
+| [50X](https://ai.50x.energy) | Logo wanted | [#22](https://github.com/mnfst/awesome-llm-provider-logos/issues/22) | The header logo is a bitmap image, not an SVG. No logo library has it either |
 | [5dive](https://5dive.ai) | Not tried yet |  |  |
 | [AbliteratedLLM](https://abliteratedllm.dev) | Not tried yet |  |  |
 | [abliteration.ai](https://docs.abliteration.ai) | Not tried yet |  |  |
@@ -78,7 +78,6 @@ Not tried yet: the brand is in the queue. Logo wanted: its logo could not be tak
 | [AMD Token Factory (China)](https://developer.amd.com.cn) | Pull request open |  |  |
 | [Ant Digital](https://maas-global.oss-ap-southeast-1.aliyuncs.com) | Not tried yet |  |  |
 | [Atom-Infinite](https://www.atominfinite.ai) | Not tried yet |  |  |
-| [Augure](https://augureai.ca) | Pull request open |  |  |
 | [Autarcho](https://autarcho.com) | Not tried yet |  |  |
 | [Avian](https://avian.io) | Not tried yet |  |  |
 | [Bailing](https://developer.ant-ling.com) | Not tried yet |  |  |
@@ -94,7 +93,7 @@ Not tried yet: the brand is in the queue. Logo wanted: its logo could not be tak
 | [Clarifai](https://www.clarifai.com) | Not tried yet |  |  |
 | [Claudinio](https://claudin.io) | Not tried yet |  |  |
 | [CloudFerro Sherlock](https://docs.cloudferro.com) | Not tried yet |  |  |
-| [Cloudsway](https://www.cloudsway.ai) | Logo wanted | [#32](https://github.com/mnfst/awesome-ai-brand-logos/issues/32) | The header shows the name as page text and no square symbol. No logo library has it either |
+| [Cloudsway](https://www.cloudsway.ai) | Logo wanted | [#32](https://github.com/mnfst/awesome-llm-provider-logos/issues/32) | The header shows the name as page text and no square symbol. No logo library has it either |
 | [Confidential AI](https://confidential.ai) | Not tried yet |  |  |
 | [CoralBricks](https://www.coralbricks.ai) | Pull request open |  |  |
 | [CoreWeave](https://docs.coreweave.com) | Not tried yet |  |  |
@@ -105,8 +104,7 @@ Not tried yet: the brand is in the queue. Logo wanted: its logo could not be tak
 | [DaoXE](https://daoxe.com) | Not tried yet |  |  |
 | [Darkbloom](https://www.darkbloom.dev) | Not tried yet |  |  |
 | [Deepgram](https://deepgram.com) | Pull request open |  |  |
-| [DekaLLM](https://www.cloudeka.id) | Logo wanted | [#38](https://github.com/mnfst/awesome-ai-brand-logos/issues/38) | No logo found in the header. No logo library has it either |
-| [DInference](https://dinference.com) | Pull request open |  |  |
+| [DekaLLM](https://www.cloudeka.id) | Logo wanted | [#38](https://github.com/mnfst/awesome-llm-provider-logos/issues/38) | No logo found in the header. No logo library has it either |
 | [Doubleword](https://docs.doubleword.ai) | Not tried yet |  |  |
 | [EBCloud](https://docs.ebtech.com) | Not tried yet |  |  |
 | [engy](https://engy.ai) | Not tried yet |  |  |
@@ -124,13 +122,11 @@ Not tried yet: the brand is in the queue. Logo wanted: its logo could not be tak
 | [HPC-AI](https://www.hpc-ai.com) | Not tried yet |  |  |
 | [Huawei Ascend](https://huawei.com/ascend) | Not tried yet |  |  |
 | [HUMAIN](https://platform.node.humain.com) | Not tried yet |  |  |
-| [Inco](https://platform.inco.ai) | Pull request open |  |  |
-| [Inferact vLLM](https://inferact.ai) | Pull request open |  |  |
-| [Inference APIs](https://inferenceapis.com) | Logo wanted | [#41](https://github.com/mnfst/awesome-ai-brand-logos/issues/41) | The header logo is a bitmap image, not an SVG. No logo library has it either |
+| [Inference APIs](https://inferenceapis.com) | Logo wanted | [#41](https://github.com/mnfst/awesome-llm-provider-logos/issues/41) | The header logo is a bitmap image, not an SVG. No logo library has it either |
 | [Inference Cooperative](https://inference.coop) | Not tried yet |  |  |
 | Inference.net | Not tried yet |  |  |
 | [Inferris](https://inferris.ai) | Not tried yet |  |  |
-| [InferX](https://model.inferx.net) | Logo wanted | [#21](https://github.com/mnfst/awesome-ai-brand-logos/issues/21) | No logo found in the header. No logo library has it either |
+| [InferX](https://model.inferx.net) | Logo wanted | [#21](https://github.com/mnfst/awesome-llm-provider-logos/issues/21) | No logo found in the header. No logo library has it either |
 | [Infomaniak](https://www.infomaniak.com) | Not tried yet |  |  |
 | [Inworld](https://inworld.ai) | Not tried yet |  |  |
 | [Ionstream](https://ionstream.ai) | Pull request open |  |  |
@@ -166,10 +162,10 @@ Not tried yet: the brand is in the queue. Logo wanted: its logo could not be tak
 | [Moneo](https://moneo.one) | Not tried yet |  |  |
 | Motif Technologies | Not tried yet |  |  |
 | [Munito AI (EU)](https://docs.munito.ai) | Pull request open |  |  |
-| [NaN](https://nan.builders) | Logo wanted | [#39](https://github.com/mnfst/awesome-ai-brand-logos/issues/39) | No logo found in the header. No logo library has it either |
+| [NaN](https://nan.builders) | Logo wanted | [#39](https://github.com/mnfst/awesome-llm-provider-logos/issues/39) | No logo found in the header. No logo library has it either |
 | [NEAR AI Cloud](https://docs.near.ai) | Pull request open |  |  |
 | [Neon](https://neon.com) | Not tried yet |  |  |
-| [Nex AGI](https://api.nex-agi.cn) | Logo wanted | [#24](https://github.com/mnfst/awesome-ai-brand-logos/issues/24) | The header logo is a bitmap image, not an SVG. No logo library has it either |
+| [Nex AGI](https://api.nex-agi.cn) | Logo wanted | [#24](https://github.com/mnfst/awesome-llm-provider-logos/issues/24) | The header logo is a bitmap image, not an SVG. No logo library has it either |
 | [Nscale](https://www.nscale.com) | Not tried yet |  |  |
 | [Oathbreaker AI](https://oathbreaker.ai) | Not tried yet |  |  |
 | [OCI Generative AI](https://docs.oracle.com) | Pull request open |  |  |
@@ -185,7 +181,7 @@ Not tried yet: the brand is in the queue. Logo wanted: its logo could not be tak
 | [Particle AI](https://particle.ai) | Not tried yet |  |  |
 | [Pearl Research](https://pearlresearch.ai) | Not tried yet |  |  |
 | [Pendra](https://pendra.ai) | Not tried yet |  |  |
-| [PersonaStack](https://personastack.ai) | Logo wanted | [#27](https://github.com/mnfst/awesome-ai-brand-logos/issues/27) | The header logo is a bitmap image, not an SVG. No logo library has it either |
+| [PersonaStack](https://personastack.ai) | Logo wanted | [#27](https://github.com/mnfst/awesome-llm-provider-logos/issues/27) | The header logo is a bitmap image, not an SVG. No logo library has it either |
 | [Pingtouge](https://pingtouge.com) | Logo wanted |  | Site unreachable: page.goto: Timeout 35000ms exceeded.. No logo library has it either |
 | pinstripes | Not tried yet |  |  |
 | [Pioneer](https://agent.fastino.ai) | Not tried yet |  |  |
@@ -201,7 +197,7 @@ Not tried yet: the brand is in the queue. Logo wanted: its logo could not be tak
 | [QiHang](https://www.qhaigc.net) | Pull request open |  |  |
 | Quiver | Not tried yet |  |  |
 | RadixArk | Not tried yet |  |  |
-| [Refuseless](https://docs.refuseless.com) | Logo wanted | [#40](https://github.com/mnfst/awesome-ai-brand-logos/issues/40) | The logo writes its name with a font instead of outlines. No logo library has it either |
+| [Refuseless](https://docs.refuseless.com) | Logo wanted | [#40](https://github.com/mnfst/awesome-llm-provider-logos/issues/40) | The logo writes its name with a font instead of outlines. No logo library has it either |
 | [Regolo AI](https://docs.regolo.ai) | Not tried yet |  |  |
 | resetdata | Not tried yet |  |  |
 | [Respira](https://respira.press) | Not tried yet |  |  |
@@ -213,7 +209,7 @@ Not tried yet: the brand is in the queue. Logo wanted: its logo could not be tak
 | [SAP AI Core](https://help.sap.com) | Not tried yet |  |  |
 | [SCNet Token Plan](https://www.scnet.cn) | Not tried yet |  |  |
 | scx | Not tried yet |  |  |
-| [SCX.ai](https://platform.scx.ai) | Logo wanted | [#19](https://github.com/mnfst/awesome-ai-brand-logos/issues/19) | No logo found in the header. No logo library has it either |
+| [SCX.ai](https://platform.scx.ai) | Logo wanted | [#19](https://github.com/mnfst/awesome-llm-provider-logos/issues/19) | No logo found in the header. No logo library has it either |
 | [STACKIT](https://docs.stackit.cloud) | Not tried yet |  |  |
 | [Standard Compute](https://docs.standardcompute.com) | Not tried yet |  |  |
 | [Subconscious](https://docs.subconscious.dev) | Not tried yet |  |  |
@@ -227,17 +223,17 @@ Not tried yet: the brand is in the queue. Logo wanted: its logo could not be tak
 | [Tenstorrent](https://console.tenstorrent.com) | Not tried yet |  |  |
 | [Tinfoil](https://docs.tinfoil.sh) | Not tried yet |  |  |
 | TNG | Not tried yet |  |  |
-| [ToAPIs](https://docs.toapis.com) | Logo wanted | [#23](https://github.com/mnfst/awesome-ai-brand-logos/issues/23) | The logo writes its name with a font instead of outlines. No logo library has it either |
-| [TokenGo](https://www.tokengo.com) | Logo wanted | [#42](https://github.com/mnfst/awesome-ai-brand-logos/issues/42) | No logo found in the header. No logo library has it either |
+| [ToAPIs](https://docs.toapis.com) | Logo wanted | [#23](https://github.com/mnfst/awesome-llm-provider-logos/issues/23) | The logo writes its name with a font instead of outlines. No logo library has it either |
+| [TokenGo](https://www.tokengo.com) | Logo wanted | [#42](https://github.com/mnfst/awesome-llm-provider-logos/issues/42) | No logo found in the header. No logo library has it either |
 | [TrustedTokens](https://trustedtokens.eu) | Not tried yet |  |  |
 | [UncensuredAI](https://uncensuredai.com) | Not tried yet |  |  |
-| [Unrestricted](https://unrestricted.sh) | Logo wanted | [#26](https://github.com/mnfst/awesome-ai-brand-logos/issues/26) | No logo found in the header. No logo library has it either |
+| [Unrestricted](https://unrestricted.sh) | Logo wanted | [#26](https://github.com/mnfst/awesome-llm-provider-logos/issues/26) | No logo found in the header. No logo library has it either |
 | [Vancine](https://vancine.com) | Not tried yet |  |  |
 | [Verda](https://docs.verda.com) | Logo wanted |  | Site unreachable: <input>:9:104: Unbound namespace prefix: "xlink" |
 | [Vispark](https://lab.vispark.in) | Not tried yet |  |  |
 | [Vivgrid](https://docs.vivgrid.com) | Not tried yet |  |  |
 | [Vultr](https://api.vultrinference.com) | Not tried yet |  |  |
-| [Wallaby](https://wallabytoken.com) | Logo wanted | [#29](https://github.com/mnfst/awesome-ai-brand-logos/issues/29) | No logo found in the header. No logo library has it either |
+| [Wallaby](https://wallabytoken.com) | Logo wanted | [#29](https://github.com/mnfst/awesome-llm-provider-logos/issues/29) | No logo found in the header. No logo library has it either |
 | [Watt Cloud](https://www.watt-cloud.com) | Not tried yet |  |  |
 | [Zenifra](https://docs.zenifra.com) | Not tried yet |  |  |
 | [ZeroGPU](https://docs.zerogpu.ai) | Not tried yet |  |  |
@@ -245,7 +241,7 @@ Not tried yet: the brand is in the queue. Logo wanted: its logo could not be tak
 
 ## Gateways
 
-21 ready, 58 waiting.
+23 ready, 56 waiting.
 
 | Brand | State | Issue | Reason |
 | --- | --- | --- | --- |
@@ -256,7 +252,7 @@ Not tried yet: the brand is in the queue. Logo wanted: its logo could not be tak
 | [AnyAPI](https://docs.anyapi.ai) | Not tried yet |  |  |
 | [APIKO](https://apiko.app) | Not tried yet |  |  |
 | [Auriko](https://docs.auriko.ai) | Pull request open |  |  |
-| [Bumo Router](https://bumo.ai) | Logo wanted | [#36](https://github.com/mnfst/awesome-ai-brand-logos/issues/36) | No logo found in the header. No logo library has it either |
+| [Bumo Router](https://bumo.ai) | Logo wanted | [#36](https://github.com/mnfst/awesome-llm-provider-logos/issues/36) | No logo found in the header. No logo library has it either |
 | [cheapaimodel](https://cheapaimodel.ai) | Pull request open |  |  |
 | [Cloudflare AI Gateway](https://developers.cloudflare.com) | Pull request open |  |  |
 | [Concentrate](https://concentrate.ai) | Not tried yet |  |  |
@@ -280,12 +276,12 @@ Not tried yet: the brand is in the queue. Logo wanted: its logo could not be tak
 | [NanoGPT](https://docs.nano-gpt.com) | Not tried yet |  |  |
 | [OrcaRouter](https://docs.orcarouter.ai) | Not tried yet |  |  |
 | [Phase Router](https://router.phase.xyz) | Not tried yet |  |  |
-| [Portkey](https://portkey.ai) | Logo wanted | [#14](https://github.com/mnfst/awesome-ai-brand-logos/issues/14) | The header logo is a bitmap image, not an SVG. No logo library has it either |
+| [Portkey](https://portkey.ai) | Logo wanted | [#14](https://github.com/mnfst/awesome-llm-provider-logos/issues/14) | The header logo is a bitmap image, not an SVG. No logo library has it either |
 | [Rayline](https://docs.rayline.ai) | Pull request open |  |  |
-| [Requesty](https://requesty.ai) | Logo wanted | [#13](https://github.com/mnfst/awesome-ai-brand-logos/issues/13) | The header logo is a bitmap image, not an SVG. No logo library has it either |
+| [Requesty](https://requesty.ai) | Logo wanted | [#13](https://github.com/mnfst/awesome-llm-provider-logos/issues/13) | The header logo is a bitmap image, not an SVG. No logo library has it either |
 | [Respan](https://respan.ai) | Not tried yet |  |  |
 | [routing.run](https://app.routing.run) | Not tried yet |  |  |
-| [RuAPI](https://www.ruapi.ai) | Logo wanted | [#20](https://github.com/mnfst/awesome-ai-brand-logos/issues/20) | The header logo is a bitmap image, not an SVG. No logo library has it either |
+| [RuAPI](https://www.ruapi.ai) | Logo wanted | [#20](https://github.com/mnfst/awesome-llm-provider-logos/issues/20) | The header logo is a bitmap image, not an SVG. No logo library has it either |
 | [SAGG](https://api.privatedeskai.com) | Not tried yet |  |  |
 | [SaladCloud AI Gateway](https://docs.salad.com) | Not tried yet |  |  |
 | [SandBase](https://www.sandbase.ai) | Not tried yet |  |  |
@@ -301,12 +297,10 @@ Not tried yet: the brand is in the queue. Logo wanted: its logo could not be tak
 | [Tokenify](https://www.tokenify.dev) | Not tried yet |  |  |
 | [TokenLab](https://tokenlab.sh) | Not tried yet |  |  |
 | [TokenRouter](https://www.tokenrouter.com) | Not tried yet |  |  |
-| [TrustedRouter](https://trustedrouter.com) | Pull request open |  |  |
 | [UnoRouter](https://unorouter.com) | Not tried yet |  |  |
 | [UplinkSwitch](https://uplinkswitch.ai) | Not tried yet |  |  |
 | [Wally](https://docs.runanywhere.ai) | Pull request open |  |  |
 | [xxapi](https://docs.xxapi.ai) | Not tried yet |  |  |
-| [Zeldoc](https://docs.zeldoc.ai) | Pull request open |  |  |
 
 ## Models
 
@@ -335,20 +329,20 @@ Not tried yet: the brand is in the queue. Logo wanted: its logo could not be tak
 
 | Brand | State | Issue | Reason |
 | --- | --- | --- | --- |
-| [CloudCode.ONE](https://cloudcode.one) | Logo wanted | [#34](https://github.com/mnfst/awesome-ai-brand-logos/issues/34) | The logo writes its name with a font instead of outlines. No logo library has it either |
+| [CloudCode.ONE](https://cloudcode.one) | Logo wanted | [#34](https://github.com/mnfst/awesome-llm-provider-logos/issues/34) | The logo writes its name with a font instead of outlines. No logo library has it either |
 | Cosine | Not tried yet |  |  |
 | [Factory](https://factory.com) | Not tried yet |  |  |
 | [FrogBot](https://docs.frogbot.ai) | Not tried yet |  |  |
 | [Kimchi Inference](https://docs.kimchi.dev) | Not tried yet |  |  |
-| [Oh My Pi](https://omp.sh) | Logo wanted | [#16](https://github.com/mnfst/awesome-ai-brand-logos/issues/16) | Taken but refused by the check: mark-light.svg: cannot be read on a light page |
+| [Oh My Pi](https://omp.sh) | Logo wanted | [#16](https://github.com/mnfst/awesome-llm-provider-logos/issues/16) | Taken but refused by the check: mark-light.svg: cannot be read on a light page |
 | [Perplexity Agent](https://docs.perplexity.ai) | Not tried yet |  |  |
 | [superbot](https://superbot.gg) | Not tried yet |  |  |
-| [Tabnine](https://www.tabnine.com) | Logo wanted | [#33](https://github.com/mnfst/awesome-ai-brand-logos/issues/33) | The header logo is a bitmap image, not an SVG. No logo library has it either |
+| [Tabnine](https://www.tabnine.com) | Logo wanted | [#33](https://github.com/mnfst/awesome-llm-provider-logos/issues/33) | The header logo is a bitmap image, not an SVG. No logo library has it either |
 | [Umans AI](https://app.umans.ai) | Not tried yet |  |  |
 
 ## Apps and tools
 
-95 ready, 35 waiting.
+96 ready, 34 waiting.
 
 | Brand | State | Issue | Reason |
 | --- | --- | --- | --- |
@@ -357,10 +351,10 @@ Not tried yet: the brand is in the queue. Logo wanted: its logo could not be tak
 | [ainetcafe](https://ainetcafe.com) | Not tried yet |  |  |
 | [Apple Intelligence](https://www.apple.com/apple-intelligence) | Not tried yet |  |  |
 | [Artificial Analysis](https://artificialanalysis.ai) | Pull request open |  |  |
-| [Atomic Chat](https://atomic.chat) | Logo wanted | [#37](https://github.com/mnfst/awesome-ai-brand-logos/issues/37) | The header logo is a bitmap image, not an SVG. No logo library has it either |
+| [Atomic Chat](https://atomic.chat) | Logo wanted | [#37](https://github.com/mnfst/awesome-llm-provider-logos/issues/37) | The header logo is a bitmap image, not an SVG. No logo library has it either |
 | [Atria](https://atria-asi.ai) | Pull request open |  |  |
 | [AxonHub](https://github.com/looplj/axonhub) | Pull request open |  |  |
-| [Bee by HEOSSI](https://bee.heossi.com) | Logo wanted | [#30](https://github.com/mnfst/awesome-ai-brand-logos/issues/30) | The header logo is a bitmap image, not an SVG. No logo library has it either |
+| [Bee by HEOSSI](https://bee.heossi.com) | Logo wanted | [#30](https://github.com/mnfst/awesome-llm-provider-logos/issues/30) | The header logo is a bitmap image, not an SVG. No logo library has it either |
 | [Canva AI](https://www.canva.com/ai) | Not tried yet |  |  |
 | [Character.AI](https://character.ai) | Pull request open |  |  |
 | ChatGPT | Not tried yet |  |  |
@@ -374,15 +368,14 @@ Not tried yet: the brand is in the queue. Logo wanted: its logo could not be tak
 | [Image 2](https://image2.to) | Not tried yet |  |  |
 | [Joyland](https://joyland.ai) | Not tried yet |  |  |
 | [klokintegration.se](https://klokintegration.se) | Pull request open |  |  |
-| [llama.cpp](https://github.com/ggml-org/llama.cpp) | Pull request open |  |  |
 | [MeiGen](https://meigen.com) | Not tried yet |  |  |
 | [Neuralwatt](https://portal.neuralwatt.com) | Pull request open |  |  |
-| [Obscurify.ai](https://obscurify.ai) | Logo wanted | [#8](https://github.com/mnfst/awesome-ai-brand-logos/issues/8) | No logo found in the header. No logo library has it either |
+| [Obscurify.ai](https://obscurify.ai) | Logo wanted | [#8](https://github.com/mnfst/awesome-llm-provider-logos/issues/8) | No logo found in the header. No logo library has it either |
 | [OpenReason](https://openreason.app) | Not tried yet |  |  |
 | [Parallel](https://parallel.ai) | Not tried yet |  |  |
 | [QVAC](https://docs.qvac.tether.io) | Not tried yet |  |  |
 | [RikkaHub](https://rikka-ai.com) | Not tried yet |  |  |
-| [Sider](https://sider.ai) | Logo wanted | [#18](https://github.com/mnfst/awesome-ai-brand-logos/issues/18) | No logo found in the header. No logo library has it either |
+| [Sider](https://sider.ai) | Logo wanted | [#18](https://github.com/mnfst/awesome-llm-provider-logos/issues/18) | No logo found in the header. No logo library has it either |
 | [Sourceful](https://www.sourceful.com) | Pull request open |  |  |
 | [Speechify](https://speechify.com) | Not tried yet |  |  |
 | [WukongAI](https://wukongai.com) | Not tried yet |  |  |
