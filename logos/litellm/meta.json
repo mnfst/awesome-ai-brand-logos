@@ -1,0 +1,32 @@
+{
+  "slug": "litellm",
+  "name": "LiteLLM",
+  "category": "gateway",
+  "website": "https://litellm.ai",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "library",
+    "from": "https://github.com/BerriAI/litellm-docs/blob/18abc848f0dbbbe587b505232de0f9100ba3b9bf/static/img/brand/litellm-monogram-blue.svg",
+    "hash": "0033ab9608c9df50"
+  },
+  "files": {
+    "mark-dark.svg": {
+      "origin": "official",
+      "source": "https://github.com/BerriAI/litellm-docs/blob/18abc848f0dbbbe587b505232de0f9100ba3b9bf/static/img/brand/litellm-monogram-blue.svg",
+      "library": "GitHub of LiteLLM"
+    },
+    "mark-light.svg": {
+      "origin": "official",
+      "source": "https://github.com/BerriAI/litellm-docs/blob/18abc848f0dbbbe587b505232de0f9100ba3b9bf/static/img/brand/litellm-monogram-blue.svg",
+      "library": "GitHub of LiteLLM"
+    }
+  }
+}
