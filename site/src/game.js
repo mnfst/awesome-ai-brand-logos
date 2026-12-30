@@ -133,11 +133,10 @@ export function start({ brands, base }) {
   };
   layout();
 
-  const state = { score: 0, lives: 3, cat: null, x: innerWidth / 2, v: 0, dir: 0, face: 1, panic: 0, hurt: 0, sweatIn: 0, pose: '', held: [], drops: [], last: 0, spawnIn: 0.8, orderIn: 0, time: 0, raf: 0 };
+  const state = { score: 0, lives: 3, cat: null, x: innerWidth / 2, v: 0, dir: 0, face: 1, panic: 0, hurt: 0, sweatIn: 0, pose: '', held: [], seen: [], drops: [], last: 0, spawnIn: 0.8, time: 0, raf: 0 };
   const pick = (list) => list[Math.floor(Math.random() * list.length)];
   function newOrder() {
     state.cat = pick(cats.filter((id) => id !== state.cat));
-    state.orderIn = 13;
     order.innerHTML = `CATCH <u>ONLY</u> THE <b>${state.cat.toUpperCase()}</b> LOGOS`;
     order.classList.remove('is-new');
     void order.offsetWidth;
@@ -145,7 +144,10 @@ export function start({ brands, base }) {
   }
   function spawn() {
     const right = Math.random() < 0.5;
-    const brand = pick(pool.filter((b) => b.categories.includes(state.cat) === right));
+    // Four times out of ten a logo already seen in this game comes back, so the player learns it.
+    const again = state.seen.filter((b) => b.categories.includes(state.cat) === right);
+    const brand = again.length >= 3 && Math.random() < 0.4 ? pick(again) : pick(pool.filter((b) => b.categories.includes(state.cat) === right));
+    if (!state.seen.includes(brand)) state.seen.push(brand);
     const el = document.createElement('div');
     el.className = 'drop';
     const face = document.createElement('canvas');
@@ -226,7 +228,6 @@ export function start({ brands, base }) {
     guy.style.transform = `scaleX(${state.face})`;
     player.style.transform = `translateX(${Math.round((state.x - half) / u) * u}px)`;
 
-    if ((state.orderIn -= dt) <= 0) newOrder();
     if ((state.spawnIn -= dt) <= 0) { spawn(); state.spawnIn = Math.max(0.42, 1 - state.time * 0.011); }
     const rim = innerHeight - 32 - 31 * u;
     for (const drop of state.drops) {
