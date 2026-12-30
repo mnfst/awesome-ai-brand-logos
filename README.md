@@ -393,7 +393,7 @@ The services that route requests to providers.
 </tr>
 <tr>
 <td align="center" width="140"><a href="logos/weflayr"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/weflayr/mark-dark.svg"><img src="logos/weflayr/mark-light.svg" width="48" height="48" alt="Weflayr"></picture></a><br><sub>Weflayr</sub></td>
-<td align="center" width="140"><a href="logos/zeldoc"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/zeldoc/lockup-dark.svg"><img src="logos/zeldoc/lockup-light.svg" width="48" height="48" alt="Zeldoc"></picture></a><br><sub>Zeldoc</sub></td>
+<td align="center" width="140"><a href="logos/zeldoc"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/zeldoc/mark-dark.svg"><img src="logos/zeldoc/mark-light.svg" width="48" height="48" alt="Zeldoc"></picture></a><br><sub>Zeldoc</sub></td>
 </tr>
 </table>
 

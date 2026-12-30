@@ -12300,18 +12300,22 @@
     "aliases": [],
     "version": 1,
     "default": {
-      "light": "lockup-light.svg",
-      "dark": "lockup-dark.svg"
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
     },
     "light": {
+      "mark": "mark-light.svg",
       "lockup": "lockup-light.svg"
     },
     "dark": {
+      "mark": "mark-dark.svg",
       "lockup": "lockup-dark.svg"
     },
     "files": [
       "lockup-dark.svg",
-      "lockup-light.svg"
+      "lockup-light.svg",
+      "mark-dark.svg",
+      "mark-light.svg"
     ]
   },
   {
