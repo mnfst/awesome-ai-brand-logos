@@ -1,11 +1,11 @@
 {
-  "name": "awesome-llm-provider-logos",
+  "name": "awesome-ai-brand-logos",
   "version": "0.0.0",
   "private": true,
-  "description": "Logos of LLM providers, labs, models, gateways and agents, as SVG, for light and dark pages.",
+  "description": "Logos of AI brands: labs, models, providers, gateways, agents and apps, as SVG and PNG, for light and dark pages.",
   "license": "MIT",
   "type": "module",
-  "repository": "github:mnfst/awesome-llm-provider-logos",
+  "repository": "github:mnfst/awesome-ai-brand-logos",
   "engines": {
     "node": ">=22"
   },

@@ -11,7 +11,7 @@ const flag = (name) => {
   return i === -1 ? null : (args[i + 1] ?? '');
 };
 const report = JSON.parse(await readFile(args[0], 'utf8'));
-const repo = process.env.GITHUB_REPOSITORY ?? 'mnfst/awesome-llm-provider-logos';
+const repo = process.env.GITHUB_REPOSITORY ?? 'mnfst/awesome-ai-brand-logos';
 const sha = flag('sha') ?? 'main';
 const out = flag('out') ?? '.';
 const update = args.includes('--update');

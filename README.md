@@ -1,6 +1,6 @@
-# Awesome LLM Provider Logos
+# Awesome AI Brand Logos
 
-The logos of LLM providers, labs, models, gateways and agents, as SVG files, each in the
+The logos of AI brands (labs, models, providers, gateways, agents and apps) as SVG files, each in the
 version for a light page and the version for a dark page. By [Manifest](https://manifest.build).
 
 ## Use a logo
@@ -8,7 +8,7 @@ version for a light page and the version for a dark page. By [Manifest](https://
 Every file has a URL, served by jsDelivr straight from this repository.
 
 ```
-https://cdn.jsdelivr.net/gh/mnfst/awesome-llm-provider-logos@1/logos/openai/mark-dark.svg
+https://cdn.jsdelivr.net/gh/mnfst/awesome-ai-brand-logos@1/logos/openai/mark-dark.svg
 ```
 
 The path is `logos/<brand>/<shape>-<page>.svg`.
