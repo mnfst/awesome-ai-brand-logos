@@ -1,0 +1,35 @@
+{
+  "slug": "augure",
+  "name": "Augure",
+  "category": "provider",
+  "website": "https://augureai.ca",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "site",
+    "from": "https://augureai.ca/",
+    "hash": "b2dc8163675e0d15"
+  },
+  "files": {
+    "lockup-dark.svg": {
+      "origin": "official",
+      "source": "https://augureai.ca/brand/augure-wordmark-cream.svg"
+    },
+    "lockup-light.svg": {
+      "origin": "official",
+      "source": "https://augureai.ca/brand/augure-wordmark-cream.svg",
+      "adapted": "Repainted for a light page from the logo the site shows on a dark page"
+    },
+    "mark-light.svg": {
+      "origin": "official",
+      "source": "https://augureai.ca/icon.svg?2efc1cc0db39f8f8"
+    }
+  }
+}

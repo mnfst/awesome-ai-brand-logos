@@ -1,0 +1,30 @@
+{
+  "slug": "zeldoc",
+  "name": "Zeldoc",
+  "category": "gateway",
+  "website": "https://docs.zeldoc.ai",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "site",
+    "from": "https://docs.zeldoc.ai/",
+    "hash": "81ba7f8aa42adeb0"
+  },
+  "files": {
+    "lockup-dark.svg": {
+      "origin": "official",
+      "source": "https://docs.zeldoc.ai/img/logo-light.svg"
+    },
+    "lockup-light.svg": {
+      "origin": "official",
+      "source": "https://docs.zeldoc.ai/img/logo-dark.svg"
+    }
+  }
+}
