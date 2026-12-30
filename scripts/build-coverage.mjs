@@ -76,4 +76,7 @@ for (const r of rows) {
   }
 }
 await writeFile(new URL('COVERAGE.md', root), `${lines.join('\n')}\n`);
+// The same list for the website, which shows these brands as locked tiles.
+const wanted = waiting.map((b) => ({ slug: b.slug, name: b.name, category: b.category, website: b.website ?? null, state: STATE[b.status], issue: b.issue ?? null }));
+await writeFile(new URL('waiting.json', root), `${JSON.stringify(wanted, null, 2)}\n`);
 console.log(`COVERAGE.md: ${index.length} ready, ${waiting.length} waiting`);

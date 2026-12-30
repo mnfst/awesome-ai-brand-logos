@@ -46,7 +46,7 @@ jobs:
           node scripts/build-index.mjs
           node scripts/build-readme.mjs
           node scripts/build-coverage.mjs
-          git add COVERAGE.md
+          git add COVERAGE.md waiting.json
           if ! git diff --quiet HEAD; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

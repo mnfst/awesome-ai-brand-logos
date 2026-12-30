@@ -16,9 +16,13 @@
     "build:readme": "node scripts/build-readme.mjs",
     "build:png": "node scripts/build-png.mjs",
     "acquire": "node scripts/acquire.mjs",
-    "check": "node scripts/check.mjs"
+    "check": "node scripts/check.mjs",
+    "site:build": "node site/build.mjs",
+    "site:serve": "node site/serve.mjs"
   },
   "devDependencies": {
+    "@fontsource-variable/dm-sans": "^6.0.2",
+    "@fontsource/jersey-15": "^6.0.1",
     "fflate": "^0.8.4",
     "playwright": "^1.66.1",
     "pngjs": "^7.0.0",
