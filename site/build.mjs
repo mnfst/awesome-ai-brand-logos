@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Builds the website into site/dist from index.json, waiting.json and logos/.
+// Builds the website into site/dist from index.json and logos/.
 //
 //   node site/build.mjs                 builds site/dist
 //   SITE_URL=https://example.com node site/build.mjs   also writes canonical links and sitemap.xml
@@ -20,7 +20,6 @@ const NAME = 'Awesome AI Brand Logos';
 
 const read = async (url) => JSON.parse(await readFile(url, 'utf8'));
 const index = await read(new URL('index.json', root));
-const waiting = await read(new URL('waiting.json', root)).catch(() => []);
 
 // What the panel needs beyond index.json: where each file comes from, and its licence.
 const brands = [];
@@ -39,7 +38,6 @@ brands.sort(byName);
 const bySlug = new Map(brands.map((b) => [b.slug, b]));
 const reserved = new Set([...CATEGORIES.map((c) => c.path), 'api', 'about', 'assets', 'logos', '404']);
 for (const b of brands) if (reserved.has(b.slug)) throw new Error(`The brand "${b.slug}" has the name of a page of the site`);
-const wanted = waiting.filter((b) => !bySlug.has(b.slug) && categoryOf(b.category)).sort(byName);
 
 await rm(dist, { recursive: true, force: true });
 await mkdir(new URL('assets/', dist), { recursive: true });
@@ -106,7 +104,7 @@ ${body}
 <footer class="foot">
   ${sky()}
   <div class="foot-in">
-    <p><strong>${brands.length} brands</strong> ready to use, ${wanted.length} more on the way. Free and open source.</p>
+    <p><strong>${brands.length} brands</strong> ready to use. Free and open source.</p>
     <p>Every logo belongs to its owner and is shown here to identify the brand. <a href="/about/">Read more</a></p>
     <p class="foot-links"><a href="/">All logos</a> ${CATEGORIES.map((c) => `<a href="/${c.path}/">${c.title}</a>`).join(' ')} <a href="/api/">API</a> <a href="https://github.com/${REPO}" rel="noopener">GitHub</a> <a href="https://manifest.build" rel="noopener">By Manifest</a> <a class="foot-heart" href="#play" hidden aria-label="Play the hidden game"><img src="/assets/heart.png" alt="" width="18" height="16"></a></p>
   </div>
@@ -126,9 +124,10 @@ const write = async (path, html) => {
   await writeFile(file, html);
 };
 
-// The grid: every brand that has a logo, then the locked tiles of the brands that wait.
+// The grid: every brand that has a logo, then one tile to suggest a brand that is missing.
 const tile = (b) => `<a class="tile" href="/${b.slug}/" data-s="${b.slug}"><span class="tile-face"><img loading="lazy" decoding="async" alt="${esc(short(b.name))} logo" src="${BASE}/${b.slug}/${b.default.light}"></span><span class="tile-name">${esc(short(b.name))}</span></a>`;
-const locked = (b) => `<a class="tile tile-locked" href="${esc(b.issue ?? issueUrl(`Logo wanted: ${b.name}`, `Brand: ${b.name}\nWebsite: ${b.website ?? ''}\n\nWhere the official logo is:\n`))}" rel="noopener" data-w="${b.slug}" title="${esc(b.state)}"><span class="tile-face">${ICON.lock}<em>Logo wanted</em></span><span class="tile-name">${esc(short(b.name))}</span></a>`;
+const ASK = issueUrl('Logo wanted: ', 'Website of the brand:\n\nWhere the official logo is:\n');
+const suggest = `<a class="tile tile-add" id="suggest" href="${esc(ASK)}" rel="noopener"><span class="tile-face"><svg viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v3h3v1H4v3H3V4H0V3h3z"/></svg></span><span class="tile-name">Suggest a logo</span></a>`;
 
 const FLOAT = ['huggingface', 'lovable', 'githubcopilot', 'mistral', 'ollama', 'anthropic'].filter((s) => bySlug.has(s)).slice(0, 4);
 const hero = (h1, lead) => `<section class="hero">
@@ -158,7 +157,6 @@ function listPage(category) {
     ${CATEGORIES.map((c) => `<a class="tab${cat?.id === c.id ? ' is-on' : ''}" href="/${c.path}/" data-cat="${c.id}">${c.title} <span>${count(c.id)}</span></a>`).join('')}
   </nav>`;
   const shown = cat ? brands.filter((b) => b.categories.includes(cat.id)) : brands;
-  const shownWanted = cat ? wanted.filter((b) => b.category === cat.id) : wanted;
   const h1 = cat ? `${cat.title}: AI brand logos` : NAME;
   const lead = cat
     ? `The logos of ${shown.length} AI ${cat.title.toLowerCase()}, as SVG and PNG, for light and dark pages.`
@@ -172,7 +170,6 @@ function listPage(category) {
       <label class="check"><input type="checkbox" data-shape="wordmark"> <span>Name</span></label>
       <label class="check"><input type="checkbox" data-shape="lockup"> <span>Full logo</span></label>
       <label class="check"><input type="checkbox" data-dark> <span>Has a dark version</span></label>
-      <label class="check"><input type="checkbox" data-wanted checked> <span>Show wanted</span></label>
     </div>
     <div class="actions">
       <span class="result" id="result" aria-live="polite">${shown.length} logos</span>
@@ -183,7 +180,7 @@ function listPage(category) {
   <div class="related" id="related" hidden></div>
   <div class="grid" id="grid">
     ${brands.map((b) => (cat && !b.categories.includes(cat.id) ? tile(b).replace('class="tile"', 'class="tile" hidden') : tile(b))).join('\n    ')}
-    ${wanted.map((b) => (cat && b.category !== cat.id ? locked(b).replace('class="tile tile-locked"', 'class="tile tile-locked" hidden') : locked(b))).join('\n    ')}
+    ${suggest}
   </div>
   <div class="empty" id="empty" hidden>
     <p class="empty-title">No logo here yet</p>
@@ -215,7 +212,7 @@ function listPage(category) {
     description: lead,
     body,
     bodyClass: 'home',
-    data: { page: 'list', cat: cat?.id ?? '', wanted: shownWanted.length },
+    data: { page: 'list', cat: cat?.id ?? '' },
   });
 }
 
@@ -265,7 +262,7 @@ await doc('/api/', 'Use the logos from code', 'How to load any AI brand logo fro
 
 await doc('/about/', 'About', 'What Awesome AI Brand Logos is, who makes it and who owns the logos.', `
 <h1>About</h1>
-<p>${NAME} is a free, open source collection of the logos of AI brands: labs, models, providers, gateways, agents and apps. It holds ${brands.length} brands today, and ${wanted.length} more wait for their logo.</p>
+<p>${NAME} is a free, open source collection of the logos of AI brands: labs, models, providers, gateways, agents and apps. It holds ${brands.length} brands today.</p>
 <p>The files live in the GitHub repository <a href="https://github.com/${REPO}" rel="noopener">${REPO}</a>. A set of scripts looks for new brands and new logos every day.</p>
 <h2>Who makes it</h2>
 <p>The team of <a href="https://manifest.build" rel="noopener">Manifest</a>, an open source LLM gateway, makes and maintains it.</p>
@@ -275,7 +272,7 @@ await doc('/about/', 'About', 'What Awesome AI Brand Logos is, who makes it and 
 <h2>A logo is wrong, or you own one</h2>
 <p>Each brand page has a link "Report a wrong logo". If you own a brand and want a file changed or removed, <a href="${issueUrl('Change or remove a logo: ')}" rel="noopener">open an issue</a> and we act on it.</p>
 <h2>A logo is missing</h2>
-<p>The locked tiles are brands we know and have no file for. Click one to see its request, or <a href="${issueUrl('Logo wanted: ')}" rel="noopener">ask for a new one</a>.</p>`);
+<p>A brand is missing? <a href="${esc(ASK)}" rel="noopener">Suggest a logo</a> and it joins the queue.</p>`);
 
 await write('/404.html', page({
   path: '/404.html', title: `Game over | ${NAME}`, description: 'This page does not exist.', bodyClass: 'doc over', data: { page: 'doc' }, noindex: true,
@@ -284,7 +281,7 @@ await write('/404.html', page({
 
 // The data the page script reads.
 const slim = brands.map((b) => ({ slug: b.slug, name: b.name, categories: b.categories, maker: b.maker, website: b.website, aliases: b.aliases, default: b.default, light: b.light, dark: b.dark, files: b.files, former: b.former, origin: b.origin, licence: b.licence }));
-await writeFile(new URL('assets/brands.json', dist), JSON.stringify({ base: BASE, brands: slim, wanted: wanted.map((b) => ({ slug: b.slug, name: b.name, category: b.category })) }));
+await writeFile(new URL('assets/brands.json', dist), JSON.stringify({ base: BASE, brands: slim }));
 
 for (const file of ['styles.css', 'app.js', 'game.js', 'shared.mjs']) await cp(new URL(file, src), new URL(`assets/${file}`, dist));
 for (const file of await readdir(new URL('art/', src))) await cp(new URL(`art/${file}`, src), new URL(`assets/${file}`, dist));
@@ -304,4 +301,4 @@ await rm(old, { recursive: true, force: true });
 await rename(live, old).catch(() => {});
 await rename(dist, live);
 await rm(old, { recursive: true, force: true });
-console.log(`site/dist: ${brands.length} brand pages, ${wanted.length} locked tiles${SITE_URL ? `, sitemap for ${SITE_URL}` : ''}`);
+console.log(`site/dist: ${brands.length} brand pages${SITE_URL ? `, sitemap for ${SITE_URL}` : ''}`);

@@ -167,24 +167,20 @@ function scoreKey(q, key) {
 if (page === 'list') {
   const input = $('#q');
   const tiles = new Map($$('.tile[data-s]', grid).map((el) => [el.dataset.s, el]));
-  const lockedTiles = new Map($$('.tile[data-w]', grid).map((el) => [el.dataset.w, el]));
-  const state = { q: '', cat: document.body.dataset.cat, shapes: new Set(), dark: false, wanted: true };
+  const state = { q: '', cat: document.body.dataset.cat, shapes: new Set(), dark: false };
   const params = new URLSearchParams(location.search);
   state.q = params.get('q') ?? '';
   for (const s of (params.get('shape') ?? '').split(',').filter(Boolean)) state.shapes.add(s);
   state.dark = params.get('dark') === '1';
-  state.wanted = params.get('wanted') !== '0';
   input.value = state.q;
   for (const box of $$('[data-shape]')) box.checked = state.shapes.has(box.dataset.shape);
   $('[data-dark]').checked = state.dark;
-  $('[data-wanted]').checked = state.wanted;
 
   const listUrl = () => {
     const out = new URLSearchParams();
     if (state.q) out.set('q', state.q);
     if (state.shapes.size) out.set('shape', [...state.shapes].join(','));
     if (state.dark) out.set('dark', '1');
-    if (!state.wanted) out.set('wanted', '0');
     const path = state.cat ? `/${categoryOf(state.cat).path}/` : '/';
     return path + (out.size ? `?${out}` : '');
   };
@@ -223,18 +219,10 @@ if (page === 'list') {
     }
     visible.sort((a, b) => (scores.get(b.slug) ?? 0) - (scores.get(a.slug) ?? 0));
     visible.forEach((b, n) => { tiles.get(b.slug).style.order = q ? n : ''; });
-    let lockedCount = 0;
-    const plain = !state.shapes.size && !state.dark && state.wanted;
-    for (const w of data.wanted) {
-      const ok = plain && (!state.cat || w.category === state.cat) && (!q || norm(w.name).includes(q) || norm(w.slug).includes(q));
-      const el = lockedTiles.get(w.slug);
-      el.hidden = !ok;
-      el.style.order = q ? 9999 : '';
-      if (ok) lockedCount++;
-    }
-    $('#result').textContent = `${visible.length} logo${visible.length === 1 ? '' : 's'}${lockedCount ? `, ${lockedCount} wanted` : ''}`;
+    $('#result').textContent = `${visible.length} logo${visible.length === 1 ? '' : 's'}`;
+    document.getElementById('suggest').hidden = !visible.length;
     $('#zip-filter').hidden = !visible.length;
-    const none = !visible.length && !lockedCount;
+    const none = !visible.length;
     $('#empty').hidden = !none;
     if (none) {
       $('#empty-q').textContent = state.q || 'these filters';
@@ -268,7 +256,6 @@ if (page === 'list') {
   $('.search').addEventListener('submit', (event) => { event.preventDefault(); $('.tile:not([hidden])', grid)?.focus(); });
   for (const box of $$('[data-shape]')) box.addEventListener('change', () => { state.shapes[box.checked ? 'add' : 'delete'](box.dataset.shape); apply(); });
   $('[data-dark]').addEventListener('change', (event) => { state.dark = event.target.checked; apply(); });
-  $('[data-wanted]').addEventListener('change', (event) => { state.wanted = event.target.checked; apply(); });
   for (const tab of $$('.tab')) {
     tab.addEventListener('click', (event) => {
       if (event.metaKey || event.ctrlKey || event.shiftKey) return;
