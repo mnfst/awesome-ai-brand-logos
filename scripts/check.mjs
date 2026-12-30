@@ -67,6 +67,7 @@ for (const slug of wanted) {
   if (meta.slug !== slug) problems.push(`${slug}: meta.json says slug "${meta.slug}"`);
   if (typeof meta.name !== 'string' || !meta.name.trim()) problems.push(`${slug}: meta.json has no name`);
   if (!CATEGORIES.includes(meta.category)) problems.push(`${slug}: unknown category "${meta.category}"`);
+  for (const extra of meta.categories ?? []) if (!CATEGORIES.includes(extra)) problems.push(`${slug}: unknown category "${extra}" in categories`);
   if (meta.website !== null && !/^https?:\/\/[^\s]+$/.test(meta.website ?? '')) problems.push(`${slug}: website is not a link`);
   if (!Array.isArray(meta.aliases)) problems.push(`${slug}: aliases is not a list`);
   if (!Number.isInteger(meta.version) || meta.version < 1) problems.push(`${slug}: version is not a whole number`);

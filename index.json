@@ -3,6 +3,9 @@
     "slug": "ace",
     "name": "ACE",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://github.com/ace-step/ACE-Step",
     "aliases": [],
     "version": 1,
@@ -29,6 +32,9 @@
     "slug": "adobefirefly",
     "name": "Firefly (Adobe)",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://firefly.adobe.com",
     "aliases": [],
     "version": 1,
@@ -56,6 +62,9 @@
     "slug": "agentvoice",
     "name": "AgentVoice",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://agentvoice.com",
     "aliases": [],
     "version": 1,
@@ -83,6 +92,9 @@
     "slug": "agnesai",
     "name": "Agnes AI",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://agnes-ai.com",
     "aliases": [],
     "version": 1,
@@ -109,6 +121,9 @@
     "slug": "agui",
     "name": "AG-UI",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://ag-ui.com",
     "aliases": [],
     "version": 1,
@@ -135,6 +150,9 @@
     "slug": "ai2",
     "name": "Ai2",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://allenai.org/",
     "aliases": [],
     "version": 1,
@@ -162,6 +180,9 @@
     "slug": "ai21",
     "name": "Ai21Labs (Jamba)",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://huggingface.co/ai21labs",
     "aliases": [],
     "version": 1,
@@ -193,6 +214,9 @@
     "slug": "ai302",
     "name": "302.AI",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://302.ai/",
     "aliases": [],
     "version": 1,
@@ -220,6 +244,9 @@
     "slug": "ai360",
     "name": "Ai360 (360智脑)",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://ai.360.com/",
     "aliases": [],
     "version": 1,
@@ -247,6 +274,9 @@
     "slug": "aihubmix",
     "name": "AiHubMix (推理时代)",
     "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
     "website": "https://aihubmix.com",
     "aliases": [],
     "version": 1,
@@ -274,6 +304,9 @@
     "slug": "aimass",
     "name": "AiMass (紫东太初)",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://ai-maas.wair.ac.cn",
     "aliases": [],
     "version": 1,
@@ -301,6 +334,9 @@
     "slug": "aimlapi",
     "name": "AI/ML API",
     "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
     "website": "https://aimlapi.com",
     "aliases": [],
     "version": 1,
@@ -327,6 +363,9 @@
     "slug": "aionlabs",
     "name": "AionLabs",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://aionlabs.ai",
     "aliases": [],
     "version": 1,
@@ -354,6 +393,9 @@
     "slug": "airjelly",
     "name": "AirJelly",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://airjelly.ai",
     "aliases": [],
     "version": 1,
@@ -381,6 +423,9 @@
     "slug": "aistudio",
     "name": "AI Studio (Google)",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://aistudio.google.com",
     "aliases": [],
     "version": 1,
@@ -408,6 +453,9 @@
     "slug": "akashchat",
     "name": "AkashChat",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://chatapi.akash.network",
     "aliases": [],
     "version": 1,
@@ -435,6 +483,9 @@
     "slug": "alephalpha",
     "name": "AlephAlpha",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://aleph-alpha.com",
     "aliases": [],
     "version": 1,
@@ -461,6 +512,9 @@
     "slug": "alibaba",
     "name": "Alibaba",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://alibaba.com",
     "aliases": [],
     "version": 1,
@@ -493,6 +547,9 @@
     "slug": "alibabacloud",
     "name": "AlibabaCloud (阿里云)",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://aliyun.com",
     "aliases": [],
     "version": 1,
@@ -520,6 +577,9 @@
     "slug": "amdradeoncloud",
     "name": "AMD Radeon Cloud",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://developer.amd.com.cn/radeon",
     "aliases": [],
     "version": 1,
@@ -547,6 +607,9 @@
     "slug": "amp",
     "name": "Amp",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://ampcode.com",
     "aliases": [],
     "version": 1,
@@ -574,6 +637,9 @@
     "slug": "anspire",
     "name": "Anspire",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://anspire.ai",
     "aliases": [],
     "version": 1,
@@ -601,6 +667,9 @@
     "slug": "antgroup",
     "name": "AntGroup",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://antgroup.com",
     "aliases": [],
     "version": 1,
@@ -633,6 +702,9 @@
     "slug": "anthropic",
     "name": "Anthropic",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://anthropic.com",
     "aliases": [],
     "version": 1,
@@ -659,6 +731,9 @@
     "slug": "antigravity",
     "name": "Antigravity (Google)",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://antigravity.google",
     "aliases": [],
     "version": 1,
@@ -686,6 +761,9 @@
     "slug": "anyscale",
     "name": "Anyscale",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://anyscale.com",
     "aliases": [],
     "version": 1,
@@ -713,6 +791,9 @@
     "slug": "apertis",
     "name": "Apertis",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://apertis.ai",
     "aliases": [],
     "version": 1,
@@ -740,6 +821,9 @@
     "slug": "apple",
     "name": "Apple",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://apple.com",
     "aliases": [],
     "version": 1,
@@ -766,6 +850,9 @@
     "slug": "arcee",
     "name": "Arcee",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://arcee.ai/",
     "aliases": [],
     "version": 1,
@@ -793,6 +880,9 @@
     "slug": "askverdict",
     "name": "AskVerdict",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://askverdict.ai",
     "aliases": [],
     "version": 1,
@@ -820,6 +910,9 @@
     "slug": "assemblyai",
     "name": "AssemblyAI",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://assemblyai.com",
     "aliases": [],
     "version": 1,
@@ -847,6 +940,9 @@
     "slug": "atlascloud",
     "name": "AtlasCloud",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://atlascloud.ai",
     "aliases": [],
     "version": 1,
@@ -873,6 +969,9 @@
     "slug": "automatic",
     "name": "Automatic1111 (SD Webui)",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
     "aliases": [],
     "version": 1,
@@ -900,6 +999,9 @@
     "slug": "aws",
     "name": "AWS",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://aws.amazon.com",
     "aliases": [],
     "version": 1,
@@ -934,6 +1036,9 @@
     "slug": "aya",
     "name": "Aya (Cohere)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://cohere.com/research/aya",
     "aliases": [],
     "version": 1,
@@ -961,6 +1066,9 @@
     "slug": "azure",
     "name": "Microsoft Azure",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://azure.microsoft.com",
     "aliases": [],
     "version": 1,
@@ -988,6 +1096,9 @@
     "slug": "azureai",
     "name": "AzureAI",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://ai.azure.com",
     "aliases": [],
     "version": 1,
@@ -1015,6 +1126,9 @@
     "slug": "baai",
     "name": "BAAI (智源研究院)",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://baai.ac.cn",
     "aliases": [],
     "version": 1,
@@ -1041,6 +1155,9 @@
     "slug": "baichuan",
     "name": "Baichuan (百川)",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://baichuan-ai.com",
     "aliases": [],
     "version": 1,
@@ -1068,6 +1185,9 @@
     "slug": "baidu",
     "name": "Baidu",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://baidu.com",
     "aliases": [],
     "version": 1,
@@ -1100,6 +1220,9 @@
     "slug": "baiducloud",
     "name": "BaiduCloud (百度智能云)",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://cloud.baidu.com",
     "aliases": [],
     "version": 1,
@@ -1127,6 +1250,9 @@
     "slug": "bailian",
     "name": "Bailian (阿里云百炼)",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://bailian.console.aliyun.com",
     "aliases": [],
     "version": 1,
@@ -1154,6 +1280,9 @@
     "slug": "baseten",
     "name": "Baseten",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://baseten.co",
     "aliases": [],
     "version": 1,
@@ -1180,6 +1309,9 @@
     "slug": "bedrock",
     "name": "Bedrock (AWS)",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://aws.amazon.com/bedrock",
     "aliases": [],
     "version": 1,
@@ -1207,6 +1339,9 @@
     "slug": "bfl",
     "name": "Black Forest Labs (bfl)",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://bfl.ai",
     "aliases": [],
     "version": 1,
@@ -1233,6 +1368,9 @@
     "slug": "bilibili",
     "name": "Bilibili (哔哩哔哩)",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://github.com/bilibili",
     "aliases": [],
     "version": 1,
@@ -1260,6 +1398,9 @@
     "slug": "bilibiliindex",
     "name": "Bilibili Index (Index Team)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://huggingface.co/IndexTeam",
     "aliases": [],
     "version": 1,
@@ -1286,6 +1427,9 @@
     "slug": "bocha",
     "name": "Bocha (博查)",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://open.bochaai.com",
     "aliases": [],
     "version": 1,
@@ -1313,6 +1457,9 @@
     "slug": "bothub",
     "name": "Bothub",
     "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
     "website": "https://bothub.ru",
     "aliases": [],
     "version": 1,
@@ -1335,6 +1482,9 @@
     "slug": "brave",
     "name": "Brave",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://brave.com",
     "aliases": [],
     "version": 1,
@@ -1362,6 +1512,9 @@
     "slug": "briaai",
     "name": "BRIA AI",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://bria.ai",
     "aliases": [],
     "version": 1,
@@ -1389,6 +1542,9 @@
     "slug": "browserless",
     "name": "Browserless",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://browserless.js.org",
     "aliases": [],
     "version": 1,
@@ -1415,6 +1571,9 @@
     "slug": "burncloud",
     "name": "BurnCloud",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://ai.burncloud.com",
     "aliases": [],
     "version": 1,
@@ -1442,6 +1601,9 @@
     "slug": "bytedance",
     "name": "ByteDance",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://bytedance.com",
     "aliases": [],
     "version": 1,
@@ -1474,6 +1636,9 @@
     "slug": "byteplus",
     "name": "BytePlus",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://byteplus.com",
     "aliases": [],
     "version": 1,
@@ -1495,6 +1660,9 @@
     "slug": "celestoai",
     "name": "CelestoAI",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://celesto.ai",
     "aliases": [],
     "version": 1,
@@ -1522,6 +1690,9 @@
     "slug": "centml",
     "name": "CentML",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://centml.ai",
     "aliases": [],
     "version": 1,
@@ -1554,6 +1725,9 @@
     "slug": "cerebras",
     "name": "Cerebras",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://cerebras.ai",
     "aliases": [],
     "version": 1,
@@ -1586,6 +1760,9 @@
     "slug": "chatglm",
     "name": "ChatGLM (智谱)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://github.com/THUDM/ChatGLM-6B",
     "aliases": [],
     "version": 1,
@@ -1613,6 +1790,9 @@
     "slug": "cheaperinference",
     "name": "Cheaper Inference",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://cheaperinference.com",
     "aliases": [],
     "version": 1,
@@ -1639,6 +1819,9 @@
     "slug": "cherrystudio",
     "name": "Cherry Studio",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://cherry-ai.com",
     "aliases": [],
     "version": 1,
@@ -1666,6 +1849,9 @@
     "slug": "chutes",
     "name": "Chutes",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://chutes.ai",
     "aliases": [],
     "version": 1,
@@ -1692,6 +1878,9 @@
     "slug": "civitai",
     "name": "Civitai",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://civitai.com",
     "aliases": [],
     "version": 1,
@@ -1721,6 +1910,9 @@
     "slug": "claude",
     "name": "Claude",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://claude.ai",
     "aliases": [],
     "version": 1,
@@ -1748,6 +1940,9 @@
     "slug": "claudecode",
     "name": "Claude Code",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://code.claude.com",
     "aliases": [],
     "version": 1,
@@ -1775,6 +1970,9 @@
     "slug": "cline",
     "name": "Cline",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://cline.bot",
     "aliases": [],
     "version": 1,
@@ -1801,6 +1999,9 @@
     "slug": "clipdrop",
     "name": "Clipdrop",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://clipdrop.co",
     "aliases": [],
     "version": 1,
@@ -1827,6 +2028,9 @@
     "slug": "cloudflare",
     "name": "Cloudflare",
     "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
     "website": "https://cloudflare.com",
     "aliases": [],
     "version": 1,
@@ -1854,6 +2058,9 @@
     "slug": "codebuddy",
     "name": "CodeBuddy",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://codebuddy.ai",
     "aliases": [],
     "version": 1,
@@ -1881,6 +2088,9 @@
     "slug": "codeflicker",
     "name": "CodeFlicker",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://codeflicker.ai",
     "aliases": [],
     "version": 1,
@@ -1908,6 +2118,9 @@
     "slug": "codegeex",
     "name": "CodeGeeX",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://codegeex.cn/",
     "aliases": [],
     "version": 1,
@@ -1935,6 +2148,9 @@
     "slug": "codex",
     "name": "Codex (OpenAI)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://openai.com/codex",
     "aliases": [],
     "version": 1,
@@ -1962,6 +2178,9 @@
     "slug": "cogvideo",
     "name": "CogVideo",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://github.com/THUDM/CogVideo",
     "aliases": [],
     "version": 1,
@@ -1989,6 +2208,9 @@
     "slug": "cogview",
     "name": "CogView",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://github.com/THUDM/CogView3",
     "aliases": [],
     "version": 1,
@@ -2016,6 +2238,9 @@
     "slug": "cohere",
     "name": "Cohere",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://cohere.com",
     "aliases": [],
     "version": 1,
@@ -2043,6 +2268,9 @@
     "slug": "cometapi",
     "name": "Comet API",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://cometapi.com/",
     "aliases": [],
     "version": 1,
@@ -2070,6 +2298,9 @@
     "slug": "comfyui",
     "name": "ComfyUI",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://comfy.org",
     "aliases": [],
     "version": 1,
@@ -2098,6 +2329,9 @@
     "slug": "commanda",
     "name": "CommandA (Cohere)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://cohere.com/blog/command",
     "aliases": [],
     "version": 1,
@@ -2125,6 +2359,9 @@
     "slug": "commandcode",
     "name": "Command Code",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://commandcode.ai",
     "aliases": [],
     "version": 1,
@@ -2151,6 +2388,9 @@
     "slug": "copilot",
     "name": "Microsoft Copilot",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://copilot.microsoft.com",
     "aliases": [],
     "version": 1,
@@ -2178,6 +2418,9 @@
     "slug": "copilotkit",
     "name": "CopilotKit",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://copilotkit.ai",
     "aliases": [],
     "version": 1,
@@ -2205,6 +2448,9 @@
     "slug": "coqui",
     "name": "Coqui",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://github.com/coqui-ai/TTS",
     "aliases": [],
     "version": 1,
@@ -2232,6 +2478,9 @@
     "slug": "coze",
     "name": "Coze",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://coze.com",
     "aliases": [],
     "version": 1,
@@ -2258,6 +2507,9 @@
     "slug": "crewai",
     "name": "CrewAI",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://crewai.com",
     "aliases": [],
     "version": 1,
@@ -2290,6 +2542,9 @@
     "slug": "crusoe",
     "name": "Crusoe",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://crusoe.ai",
     "aliases": [],
     "version": 1,
@@ -2317,6 +2572,9 @@
     "slug": "cursor",
     "name": "Cursor",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://cursor.com",
     "aliases": [],
     "version": 1,
@@ -2344,6 +2602,9 @@
     "slug": "dalle",
     "name": "DALL·E (OpenAI)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://openai.com/dall-e-3",
     "aliases": [],
     "version": 1,
@@ -2371,6 +2632,9 @@
     "slug": "databricks",
     "name": "Databricks",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://databricks.com",
     "aliases": [],
     "version": 1,
@@ -2394,6 +2658,9 @@
     "slug": "dbrx",
     "name": "DBRX (Databricks)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://databricks.com",
     "aliases": [],
     "version": 1,
@@ -2427,6 +2694,9 @@
     "slug": "decart",
     "name": "Decart",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://decart.ai",
     "aliases": [],
     "version": 1,
@@ -2454,6 +2724,9 @@
     "slug": "deepai",
     "name": "DeepAI",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://deepai.org",
     "aliases": [],
     "version": 1,
@@ -2480,6 +2753,9 @@
     "slug": "deepcogito",
     "name": "Deep Cogito",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://deepcogito.com",
     "aliases": [],
     "version": 1,
@@ -2507,6 +2783,9 @@
     "slug": "deepinfra",
     "name": "DeepInfra",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://deepinfra.com",
     "aliases": [],
     "version": 1,
@@ -2534,6 +2813,9 @@
     "slug": "deepl",
     "name": "DeepL",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://deepl.com",
     "aliases": [],
     "version": 1,
@@ -2562,6 +2844,9 @@
     "slug": "deepmind",
     "name": "DeepMind (Google)",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://deepmind.google",
     "aliases": [],
     "version": 1,
@@ -2589,6 +2874,9 @@
     "slug": "deepseek",
     "name": "DeepSeek",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://deepseek.com",
     "aliases": [],
     "version": 1,
@@ -2616,6 +2904,9 @@
     "slug": "devin",
     "name": "Devin",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://devin.ai",
     "aliases": [],
     "version": 1,
@@ -2643,6 +2934,9 @@
     "slug": "dify",
     "name": "Dify",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://dify.ai",
     "aliases": [],
     "version": 1,
@@ -2672,6 +2966,9 @@
     "slug": "digitalocean",
     "name": "DigitalOcean",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://digitalocean.com",
     "aliases": [],
     "version": 1,
@@ -2698,6 +2995,9 @@
     "slug": "doc2x",
     "name": "Doc2X",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://doc2x.noedgeai.com",
     "aliases": [],
     "version": 1,
@@ -2725,6 +3025,9 @@
     "slug": "dolphin",
     "name": "Dolphin (dphnAI)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://dphn.ai",
     "aliases": [],
     "version": 1,
@@ -2751,6 +3054,9 @@
     "slug": "dothoosh",
     "name": "DotHoosh",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://gateway.dothoosh.com",
     "aliases": [],
     "version": 1,
@@ -2779,6 +3085,9 @@
     "slug": "dotsstudio",
     "name": "Dots Studio",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://studio.dots.ai",
     "aliases": [],
     "version": 1,
@@ -2805,6 +3114,9 @@
     "slug": "doubao",
     "name": "Doubao (豆包)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://team.doubao.com",
     "aliases": [],
     "version": 1,
@@ -2832,6 +3144,9 @@
     "slug": "dreammachine",
     "name": "DreamMachine (Luma)",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://lumalabs.ai/dream-machine",
     "aliases": [],
     "version": 1,
@@ -2862,6 +3177,9 @@
     "slug": "edenai",
     "name": "Eden AI",
     "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
     "website": "https://edenai.co",
     "aliases": [],
     "version": 1,
@@ -2884,6 +3202,9 @@
     "slug": "elevenlabs",
     "name": "ElevenLabs",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://elevenlabs.io",
     "aliases": [],
     "version": 1,
@@ -2910,6 +3231,9 @@
     "slug": "elevenx",
     "name": "11x",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://11x.ai",
     "aliases": [],
     "version": 1,
@@ -2940,6 +3264,9 @@
     "slug": "elorian",
     "name": "Elorian",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://elorian.ai",
     "aliases": [],
     "version": 1,
@@ -2962,6 +3289,9 @@
     "slug": "empiriolabs",
     "name": "EmpirioLabs AI",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://empiriolabs.ai",
     "aliases": [],
     "version": 1,
@@ -2989,6 +3319,9 @@
     "slug": "essentialai",
     "name": "Essential AI",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://essential.ai",
     "aliases": [],
     "version": 1,
@@ -3016,6 +3349,9 @@
     "slug": "exa",
     "name": "Exa",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://exa.ai",
     "aliases": [],
     "version": 1,
@@ -3043,6 +3379,9 @@
     "slug": "fal",
     "name": "Fal",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://fal.ai",
     "aliases": [],
     "version": 1,
@@ -3070,6 +3409,9 @@
     "slug": "fastgpt",
     "name": "FastGPT",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://tryfastgpt.ai",
     "aliases": [],
     "version": 1,
@@ -3097,6 +3439,9 @@
     "slug": "featherless",
     "name": "Featherless.ai",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://featherless.ai",
     "aliases": [],
     "version": 1,
@@ -3124,6 +3469,9 @@
     "slug": "firecrawl",
     "name": "Firecrawl",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://firecrawl.dev",
     "aliases": [],
     "version": 1,
@@ -3151,6 +3499,9 @@
     "slug": "fireworks",
     "name": "Fireworks",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://fireworks.ai",
     "aliases": [],
     "version": 1,
@@ -3178,6 +3529,9 @@
     "slug": "fishaudio",
     "name": "FishAudio (Bert)",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://github.com/fishaudio",
     "aliases": [],
     "version": 1,
@@ -3204,6 +3558,9 @@
     "slug": "flexai",
     "name": "FlexAI",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://flex.ai",
     "aliases": [],
     "version": 1,
@@ -3230,6 +3587,9 @@
     "slug": "flora",
     "name": "Flora",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://florafauna.ai",
     "aliases": [],
     "version": 1,
@@ -3256,6 +3616,9 @@
     "slug": "flowith",
     "name": "Flowith",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://flowith.io",
     "aliases": [],
     "version": 1,
@@ -3282,6 +3645,9 @@
     "slug": "flux",
     "name": "Flux (black forest labs)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://blackforestlabs.ai",
     "aliases": [],
     "version": 1,
@@ -3308,6 +3674,9 @@
     "slug": "freemodel",
     "name": "FreeModel",
     "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
     "website": "https://freemodel.dev",
     "aliases": [],
     "version": 1,
@@ -3330,6 +3699,9 @@
     "slug": "friendli",
     "name": "Friendli",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://friendli.ai",
     "aliases": [],
     "version": 1,
@@ -3356,6 +3728,9 @@
     "slug": "gemini",
     "name": "Gemini (Google)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://deepmind.google/technologies/gemini",
     "aliases": [],
     "version": 1,
@@ -3388,6 +3763,9 @@
     "slug": "geminicli",
     "name": "Gemini CLI",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://geminicli.com",
     "aliases": [],
     "version": 1,
@@ -3416,6 +3794,9 @@
     "slug": "gemma",
     "name": "Gemma (Google)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://ai.google.dev/gemma",
     "aliases": [],
     "version": 1,
@@ -3443,6 +3824,9 @@
     "slug": "giteeai",
     "name": "GiteeAI",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://ai-assets.gitee.com/",
     "aliases": [],
     "version": 1,
@@ -3469,6 +3853,9 @@
     "slug": "github",
     "name": "Github",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://github.com",
     "aliases": [],
     "version": 1,
@@ -3495,6 +3882,9 @@
     "slug": "githubcopilot",
     "name": "Github Copilot",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://github.com/features/copilot",
     "aliases": [],
     "version": 1,
@@ -3521,6 +3911,9 @@
     "slug": "glama",
     "name": "Glama",
     "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
     "website": "https://glama.ai",
     "aliases": [],
     "version": 1,
@@ -3547,6 +3940,9 @@
     "slug": "glif",
     "name": "Glif",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://glif.app",
     "aliases": [],
     "version": 1,
@@ -3573,6 +3969,9 @@
     "slug": "glmv",
     "name": "GLM-V",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://huggingface.co/zai-org/GLM-4.1V-9B-Thinking",
     "aliases": [],
     "version": 1,
@@ -3600,6 +3999,9 @@
     "slug": "gmicloud",
     "name": "GMI Cloud",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://gmicloud.ai",
     "aliases": [],
     "version": 1,
@@ -3626,6 +4028,9 @@
     "slug": "google",
     "name": "Google",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://google.com",
     "aliases": [],
     "version": 1,
@@ -3654,6 +4059,9 @@
     "slug": "googlecloud",
     "name": "GoogleCloud",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://cloud.google.com",
     "aliases": [],
     "version": 1,
@@ -3682,6 +4090,9 @@
     "slug": "goose",
     "name": "Goose (codename)",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://block.github.io/goose",
     "aliases": [],
     "version": 1,
@@ -3708,6 +4119,9 @@
     "slug": "gradio",
     "name": "Gradio",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://gradio.app",
     "aliases": [],
     "version": 1,
@@ -3735,6 +4149,9 @@
     "slug": "greenpt",
     "name": "GreenPT",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://greenpt.ai",
     "aliases": [],
     "version": 1,
@@ -3762,6 +4179,9 @@
     "slug": "greptile",
     "name": "Greptile",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://greptile.com",
     "aliases": [],
     "version": 1,
@@ -3789,6 +4209,9 @@
     "slug": "grok",
     "name": "Grok (xAI)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://grok.x.ai",
     "aliases": [],
     "version": 1,
@@ -3815,6 +4238,9 @@
     "slug": "grokbot",
     "name": "Grok Bot",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://x.ai/bot",
     "aliases": [],
     "version": 1,
@@ -3841,6 +4267,9 @@
     "slug": "groq",
     "name": "Groq",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://wow.groq.com",
     "aliases": [],
     "version": 1,
@@ -3867,6 +4296,9 @@
     "slug": "hailuo",
     "name": "Hailuo (海螺)",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://hailuoai.video",
     "aliases": [],
     "version": 1,
@@ -3894,6 +4326,9 @@
     "slug": "haiper",
     "name": "Haiper",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://haiper.ai",
     "aliases": [],
     "version": 1,
@@ -3920,6 +4355,9 @@
     "slug": "happyhorse",
     "name": "HappyHorse",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://happyhorse.com",
     "aliases": [],
     "version": 1,
@@ -3946,6 +4384,9 @@
     "slug": "hedra",
     "name": "Hedra",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://hedra.com",
     "aliases": [],
     "version": 1,
@@ -3972,6 +4413,9 @@
     "slug": "helicone",
     "name": "Helicone",
     "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
     "website": "https://helicone.ai",
     "aliases": [],
     "version": 1,
@@ -3997,6 +4441,9 @@
     "slug": "hermesagent",
     "name": "Hermes Agent",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://hermes-agent.nousresearch.com",
     "aliases": [],
     "version": 1,
@@ -4023,6 +4470,9 @@
     "slug": "higress",
     "name": "Higress",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://higress.cn/",
     "aliases": [],
     "version": 1,
@@ -4050,6 +4500,9 @@
     "slug": "huawei",
     "name": "Huawei",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://huawei.com",
     "aliases": [],
     "version": 1,
@@ -4077,6 +4530,9 @@
     "slug": "huaweicloud",
     "name": "HuaweiCloud (华为云)",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://huaweicloud.com",
     "aliases": [],
     "version": 1,
@@ -4104,6 +4560,9 @@
     "slug": "huggingface",
     "name": "HuggingFace",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://huggingface.co",
     "aliases": [],
     "version": 1,
@@ -4131,6 +4590,9 @@
     "slug": "hunyuan",
     "name": "Hunyuan (腾讯混元)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://hunyuan.tencent.com",
     "aliases": [],
     "version": 1,
@@ -4158,6 +4620,9 @@
     "slug": "hyper",
     "name": "Charm Hyper",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://hyper.charm.land",
     "aliases": [],
     "version": 1,
@@ -4180,6 +4645,9 @@
     "slug": "hyperbolic",
     "name": "Hyperbolic",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://hyperbolic.xyz",
     "aliases": [],
     "version": 1,
@@ -4207,6 +4675,9 @@
     "slug": "ibm",
     "name": "IBM (Granite)",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://huggingface.co/ibm-granite",
     "aliases": [],
     "version": 1,
@@ -4233,6 +4704,9 @@
     "slug": "ideogram",
     "name": "Ideogram",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://ideogram.ai",
     "aliases": [],
     "version": 1,
@@ -4259,6 +4733,9 @@
     "slug": "iflytekcloud",
     "name": "IFlyTekCloud (讯飞开放平台)",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://xfyun.cn",
     "aliases": [],
     "version": 1,
@@ -4286,6 +4763,9 @@
     "slug": "inception",
     "name": "Inception Labs",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://inceptionlabs.ai",
     "aliases": [],
     "version": 1,
@@ -4312,6 +4792,9 @@
     "slug": "inceptron",
     "name": "Inceptron",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://inceptron.io",
     "aliases": [],
     "version": 1,
@@ -4339,6 +4822,9 @@
     "slug": "inference",
     "name": "Inference",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://inference.net",
     "aliases": [],
     "version": 1,
@@ -4365,6 +4851,9 @@
     "slug": "infermatic",
     "name": "Infermatic",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://infermatic.ai",
     "aliases": [],
     "version": 1,
@@ -4392,6 +4881,9 @@
     "slug": "infinigence",
     "name": "Infinigence (无问芯穹)",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://cloud.infini-ai.com",
     "aliases": [],
     "version": 1,
@@ -4419,6 +4911,9 @@
     "slug": "inflection",
     "name": "Inflection",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://inflection.ai",
     "aliases": [],
     "version": 1,
@@ -4445,6 +4940,9 @@
     "slug": "internlm",
     "name": "InternLM",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://internlm.intern-ai.org.cn",
     "aliases": [],
     "version": 1,
@@ -4472,6 +4970,9 @@
     "slug": "ionet",
     "name": "io.net",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://io.net",
     "aliases": [],
     "version": 1,
@@ -4498,6 +4999,9 @@
     "slug": "jimeng",
     "name": "Jimeng (即梦)",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://jimeng.jianying.com",
     "aliases": [],
     "version": 1,
@@ -4525,6 +5029,9 @@
     "slug": "jina",
     "name": "Jina AI",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://jina.ai",
     "aliases": [],
     "version": 1,
@@ -4552,6 +5059,9 @@
     "slug": "junie",
     "name": "Junie",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://jetbrains.com/junie",
     "aliases": [],
     "version": 1,
@@ -4579,6 +5089,9 @@
     "slug": "kagi",
     "name": "Kagi",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://kagi.com",
     "aliases": [],
     "version": 1,
@@ -4605,6 +5118,9 @@
     "slug": "kilocode",
     "name": "Kilo Code",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://kilo.ai",
     "aliases": [],
     "version": 1,
@@ -4630,7 +5146,11 @@
   {
     "slug": "kimi",
     "name": "Kimi",
-    "category": "app",
+    "category": "model",
+    "categories": [
+      "model",
+      "app"
+    ],
     "website": "https://kimi.moonshot.cn",
     "aliases": [],
     "version": 1,
@@ -4659,6 +5179,9 @@
     "slug": "kiro",
     "name": "Kiro",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://kiro.dev",
     "aliases": [],
     "version": 1,
@@ -4686,6 +5209,9 @@
     "slug": "kling",
     "name": "Kling (可灵)",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://klingai.com",
     "aliases": [],
     "version": 1,
@@ -4713,6 +5239,9 @@
     "slug": "kluster",
     "name": "Kluster",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://kluster.ai",
     "aliases": [],
     "version": 1,
@@ -4740,6 +5269,9 @@
     "slug": "kolors",
     "name": "Kolors (快手可图)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://kolors.kuaishou.com",
     "aliases": [],
     "version": 1,
@@ -4767,6 +5299,9 @@
     "slug": "kong",
     "name": "Kong",
     "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
     "website": "https://konghq.com",
     "aliases": [],
     "version": 1,
@@ -4791,6 +5326,9 @@
     "slug": "koyeb",
     "name": "Koyeb",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://koyeb.com",
     "aliases": [],
     "version": 1,
@@ -4813,6 +5351,9 @@
     "slug": "krea",
     "name": "Krea",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://krea.ai",
     "aliases": [],
     "version": 1,
@@ -4839,6 +5380,9 @@
     "slug": "kwaikat",
     "name": "KwaiKAT (KAT-Coder)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://streamlake.ai/product/kat-coder",
     "aliases": [],
     "version": 1,
@@ -4866,6 +5410,9 @@
     "slug": "kwaipilot",
     "name": "Kwaipilot",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://kwaipilot.ai",
     "aliases": [],
     "version": 1,
@@ -4893,6 +5440,9 @@
     "slug": "lambda",
     "name": "Lambda",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://lambdalabs.com",
     "aliases": [],
     "version": 1,
@@ -4919,6 +5469,9 @@
     "slug": "langchain",
     "name": "LangChain",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://langchain.com",
     "aliases": [],
     "version": 1,
@@ -4946,6 +5499,9 @@
     "slug": "langfuse",
     "name": "Langfuse",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://langfuse.com",
     "aliases": [],
     "version": 1,
@@ -4973,6 +5529,9 @@
     "slug": "langgraph",
     "name": "LangGraph (LangChain)",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://langchain.com/LangGraph",
     "aliases": [],
     "version": 1,
@@ -5001,6 +5560,9 @@
     "slug": "langsmith",
     "name": "LangSmith (LangChain)",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://langchain.com/langsmith",
     "aliases": [],
     "version": 1,
@@ -5029,6 +5591,9 @@
     "slug": "leptonai",
     "name": "LeptonAI",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://lepton.ai",
     "aliases": [],
     "version": 1,
@@ -5056,6 +5621,9 @@
     "slug": "lg",
     "name": "LG AI (KMMLU/EXAONE)",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://lgresearch.ai",
     "aliases": [],
     "version": 1,
@@ -5083,6 +5651,9 @@
     "slug": "lightricks",
     "name": "Lightricks",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://lightricks.com",
     "aliases": [],
     "version": 1,
@@ -5109,6 +5680,9 @@
     "slug": "ling",
     "name": "Ling (百灵)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://www.ant-ling.com",
     "aliases": [],
     "version": 1,
@@ -5136,6 +5710,9 @@
     "slug": "liquid",
     "name": "Liquid",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://liquid.ai",
     "aliases": [],
     "version": 1,
@@ -5162,6 +5739,9 @@
     "slug": "livekit",
     "name": "LiveKit",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://livekit.io",
     "aliases": [],
     "version": 1,
@@ -5189,6 +5769,9 @@
     "slug": "llamaindex",
     "name": "LlamaIndex",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://llamaindex.ai",
     "aliases": [],
     "version": 1,
@@ -5216,6 +5799,9 @@
     "slug": "llava",
     "name": "LLaVA",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://github.com/haotian-liu/LLaVA",
     "aliases": [],
     "version": 1,
@@ -5243,6 +5829,9 @@
     "slug": "llmapi",
     "name": "LLM API",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://llmapi.ai",
     "aliases": [],
     "version": 1,
@@ -5270,6 +5859,9 @@
     "slug": "llmgateway",
     "name": "LLM Gateway",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://llmgateway.io",
     "aliases": [],
     "version": 1,
@@ -5296,6 +5888,9 @@
     "slug": "lmstudio",
     "name": "LM Studio",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://lmstudio.ai",
     "aliases": [],
     "version": 1,
@@ -5322,6 +5917,9 @@
     "slug": "lobebase",
     "name": "LobeBase",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://lobebase.com",
     "aliases": [],
     "version": 1,
@@ -5349,6 +5947,9 @@
     "slug": "lobehub",
     "name": "LobeHub",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://lobehub.com",
     "aliases": [],
     "version": 1,
@@ -5376,6 +5977,9 @@
     "slug": "lobot",
     "name": "Lobot",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://lobot.im",
     "aliases": [],
     "version": 1,
@@ -5402,6 +6006,9 @@
     "slug": "logits",
     "name": "Logits",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://logits.com",
     "aliases": [],
     "version": 1,
@@ -5424,6 +6031,9 @@
     "slug": "longcat",
     "name": "LongCat",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://longcat.chat/",
     "aliases": [],
     "version": 1,
@@ -5451,6 +6061,9 @@
     "slug": "lovable",
     "name": "Lovable",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://lovable.dev",
     "aliases": [],
     "version": 1,
@@ -5478,6 +6091,9 @@
     "slug": "lovart",
     "name": "Lovart",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://lovart.ai",
     "aliases": [],
     "version": 1,
@@ -5504,6 +6120,9 @@
     "slug": "luma",
     "name": "Luma",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://lumalabs.ai",
     "aliases": [],
     "version": 1,
@@ -5531,6 +6150,9 @@
     "slug": "magic",
     "name": "Magic",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://magic.dev",
     "aliases": [],
     "version": 1,
@@ -5557,6 +6179,9 @@
     "slug": "magpie",
     "name": "Magpie",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://usemagpie.ai",
     "aliases": [],
     "version": 1,
@@ -5583,6 +6208,9 @@
     "slug": "manifest",
     "name": "Manifest",
     "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
     "website": "https://manifest.build",
     "aliases": [],
     "version": 1,
@@ -5608,6 +6236,9 @@
     "slug": "manus",
     "name": "Manus",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://manus.im",
     "aliases": [],
     "version": 1,
@@ -5634,6 +6265,9 @@
     "slug": "martian",
     "name": "Martian",
     "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
     "website": "https://withmartian.com",
     "aliases": [],
     "version": 1,
@@ -5660,6 +6294,9 @@
     "slug": "mastra",
     "name": "Mastra",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://mastra.ai",
     "aliases": [],
     "version": 1,
@@ -5686,6 +6323,9 @@
     "slug": "mcp",
     "name": "MCP (Model Context Protocol)",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://modelcontextprotocol.io",
     "aliases": [],
     "version": 1,
@@ -5716,6 +6356,9 @@
     "slug": "mcpso",
     "name": "MCP.so",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://mcp.so",
     "aliases": [],
     "version": 1,
@@ -5743,6 +6386,9 @@
     "slug": "menlo",
     "name": "MENLO (Lucy/Jan-nano)",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://menlo.ai",
     "aliases": [],
     "version": 1,
@@ -5770,6 +6416,9 @@
     "slug": "meshy",
     "name": "Meshy",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://meshy.ai",
     "aliases": [],
     "version": 1,
@@ -5797,6 +6446,9 @@
     "slug": "meta",
     "name": "Meta",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://llama.meta.com",
     "aliases": [],
     "version": 1,
@@ -5830,6 +6482,9 @@
     "slug": "metaai",
     "name": "MetaAI",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://meta.ai",
     "aliases": [],
     "version": 1,
@@ -5857,6 +6512,9 @@
     "slug": "metagpt",
     "name": "MetaGPT",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://github.com/FoundationAgents/MetaGPT",
     "aliases": [],
     "version": 1,
@@ -5883,6 +6541,9 @@
     "slug": "microsoft",
     "name": "Microsoft",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://microsoft.com",
     "aliases": [],
     "version": 1,
@@ -5910,6 +6571,9 @@
     "slug": "midjourney",
     "name": "Midjourney",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://midjourney.com",
     "aliases": [],
     "version": 1,
@@ -5936,6 +6600,9 @@
     "slug": "minimax",
     "name": "Minimax",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://api.minimax.chat",
     "aliases": [],
     "version": 1,
@@ -5963,6 +6630,9 @@
     "slug": "mistral",
     "name": "Mistral",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://mistral.ai",
     "aliases": [],
     "version": 1,
@@ -5990,6 +6660,9 @@
     "slug": "modal",
     "name": "Modal",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://modal.com",
     "aliases": [],
     "version": 1,
@@ -6013,6 +6686,9 @@
     "slug": "modelscope",
     "name": "ModelScope (魔搭)",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://modelscope.cn",
     "aliases": [],
     "version": 1,
@@ -6040,6 +6716,9 @@
     "slug": "monica",
     "name": "Monica",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://monica.im",
     "aliases": [],
     "version": 1,
@@ -6067,6 +6746,9 @@
     "slug": "moonshot",
     "name": "Moonshot (月之暗面)",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://moonshot.cn",
     "aliases": [],
     "version": 1,
@@ -6093,6 +6775,9 @@
     "slug": "morph",
     "name": "Morph",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://morphllm.com",
     "aliases": [],
     "version": 1,
@@ -6120,6 +6805,9 @@
     "slug": "moxt",
     "name": "Moxt",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://moxt.ai",
     "aliases": [],
     "version": 1,
@@ -6147,6 +6835,9 @@
     "slug": "muse",
     "name": "Muse (Meta)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://muse.ai",
     "aliases": [],
     "version": 1,
@@ -6174,6 +6865,9 @@
     "slug": "myshell",
     "name": "MyShell",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://myshell.ai",
     "aliases": [],
     "version": 1,
@@ -6201,6 +6895,9 @@
     "slug": "n8n",
     "name": "n8n",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://n8n.io",
     "aliases": [],
     "version": 1,
@@ -6228,6 +6925,9 @@
     "slug": "nanobanana",
     "name": "Nano Banana (Google)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://gemini.google/overview/image-generation",
     "aliases": [],
     "version": 1,
@@ -6255,6 +6955,9 @@
     "slug": "nebius",
     "name": "Nebius",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://nebius.com",
     "aliases": [],
     "version": 1,
@@ -6284,6 +6987,9 @@
     "slug": "newapi",
     "name": "New API",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://newapi.ai",
     "aliases": [],
     "version": 1,
@@ -6311,6 +7017,9 @@
     "slug": "nextbit",
     "name": "Nextbit",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://nextbit256.com",
     "aliases": [],
     "version": 1,
@@ -6338,6 +7047,9 @@
     "slug": "nodecode",
     "name": "Nodecode",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://nodecode.ai",
     "aliases": [],
     "version": 1,
@@ -6368,6 +7080,9 @@
     "slug": "notdiamond",
     "name": "Not Diamond",
     "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
     "website": "https://notdiamond.ai",
     "aliases": [],
     "version": 1,
@@ -6394,6 +7109,9 @@
     "slug": "notebooklm",
     "name": "NotebookLM",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://notebooklm.google",
     "aliases": [],
     "version": 1,
@@ -6420,6 +7138,9 @@
     "slug": "nousresearch",
     "name": "NousResearch (Hermes)",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://nousresearch.com",
     "aliases": [],
     "version": 1,
@@ -6446,6 +7167,9 @@
     "slug": "nova",
     "name": "Nova (AWS)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://nova.amazon.com/",
     "aliases": [],
     "version": 1,
@@ -6473,6 +7197,9 @@
     "slug": "novelai",
     "name": "NovelAI",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://novelai.net",
     "aliases": [],
     "version": 1,
@@ -6499,6 +7226,9 @@
     "slug": "novita",
     "name": "Novita",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://novita.ai/",
     "aliases": [],
     "version": 1,
@@ -6526,6 +7256,9 @@
     "slug": "nplcloud",
     "name": "NPLCloud",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://nlpcloud.com",
     "aliases": [],
     "version": 1,
@@ -6553,6 +7286,9 @@
     "slug": "nvidia",
     "name": "Nvidia (Nemotron)",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://nvidia.com/en-us/ai-on-rtx/chat-with-rtx-generative-ai/",
     "aliases": [],
     "version": 1,
@@ -6580,6 +7316,9 @@
     "slug": "ollama",
     "name": "Ollama",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://ollama.ai",
     "aliases": [],
     "version": 1,
@@ -6606,6 +7345,9 @@
     "slug": "omlx",
     "name": "oMLX",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://omlx.ai",
     "aliases": [],
     "version": 1,
@@ -6632,6 +7374,9 @@
     "slug": "openai",
     "name": "OpenAI (ChatGPT)",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://openai.com",
     "aliases": [],
     "version": 1,
@@ -6658,6 +7403,9 @@
     "slug": "openchat",
     "name": "OpenChat",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://huggingface.co/openchat",
     "aliases": [],
     "version": 1,
@@ -6685,6 +7433,9 @@
     "slug": "openclaw",
     "name": "OpenClaw (MoltBot/ClawdBot)",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://openclaw.dev",
     "aliases": [],
     "version": 1,
@@ -6712,6 +7463,9 @@
     "slug": "opencode",
     "name": "opencode",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://opencode.ai",
     "aliases": [],
     "version": 1,
@@ -6738,6 +7492,9 @@
     "slug": "openhands",
     "name": "OpenHands",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://openhands.dev",
     "aliases": [],
     "version": 1,
@@ -6765,6 +7522,9 @@
     "slug": "openhuman",
     "name": "OpenHuman",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://tinyhumans.ai/openhuman",
     "aliases": [],
     "version": 1,
@@ -6791,6 +7551,9 @@
     "slug": "openrouter",
     "name": "OpenRouter",
     "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
     "website": "https://openrouter.ai",
     "aliases": [],
     "version": 1,
@@ -6818,6 +7581,9 @@
     "slug": "openwebui",
     "name": "OpenWebUI",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://openwebui.com",
     "aliases": [],
     "version": 1,
@@ -6844,6 +7610,9 @@
     "slug": "ovhcloud",
     "name": "OVHcloud",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://ovhcloud.com",
     "aliases": [],
     "version": 1,
@@ -6867,6 +7636,9 @@
     "slug": "palm",
     "name": "PaLM (Google)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://ai.google/discover/palm2",
     "aliases": [],
     "version": 1,
@@ -6894,6 +7666,9 @@
     "slug": "parasail",
     "name": "Parasail",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://parasail.io/",
     "aliases": [],
     "version": 1,
@@ -6920,6 +7695,9 @@
     "slug": "perceptron",
     "name": "Perceptron",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://perceptron.inc",
     "aliases": [],
     "version": 1,
@@ -6946,6 +7724,9 @@
     "slug": "perplexity",
     "name": "Perplexity",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://perplexity.ai",
     "aliases": [],
     "version": 1,
@@ -6973,6 +7754,9 @@
     "slug": "phala",
     "name": "Phala",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://phala.com",
     "aliases": [],
     "version": 1,
@@ -7000,6 +7784,9 @@
     "slug": "phidata",
     "name": "Phidata",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://phidata.com",
     "aliases": [],
     "version": 1,
@@ -7027,6 +7814,9 @@
     "slug": "phind",
     "name": "Phind",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://phind.com",
     "aliases": [],
     "version": 1,
@@ -7053,6 +7843,9 @@
     "slug": "pi",
     "name": "Pi Agent",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://pi.dev",
     "aliases": [],
     "version": 1,
@@ -7079,6 +7872,9 @@
     "slug": "pika",
     "name": "Pika",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://pika.art",
     "aliases": [],
     "version": 1,
@@ -7105,6 +7901,9 @@
     "slug": "pixverse",
     "name": "PixVerse",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://app.pixverse.ai",
     "aliases": [],
     "version": 1,
@@ -7132,6 +7931,9 @@
     "slug": "player2",
     "name": "Player2",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://player2.game",
     "aliases": [],
     "version": 1,
@@ -7159,6 +7961,9 @@
     "slug": "poe",
     "name": "Poe",
     "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
     "website": "https://poe.com",
     "aliases": [],
     "version": 1,
@@ -7187,6 +7992,9 @@
     "slug": "pollinations",
     "name": "Pollinations",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://pollinations.ai",
     "aliases": [],
     "version": 1,
@@ -7213,6 +8021,9 @@
     "slug": "poolside",
     "name": "Poolside",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://poolside.ai",
     "aliases": [],
     "version": 1,
@@ -7240,6 +8051,9 @@
     "slug": "ppio",
     "name": "PPIO",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://ppinfra.com",
     "aliases": [],
     "version": 1,
@@ -7272,6 +8086,9 @@
     "slug": "prunaai",
     "name": "Pruna AI",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://pruna.ai",
     "aliases": [],
     "version": 1,
@@ -7299,6 +8116,9 @@
     "slug": "pydanticai",
     "name": "PydanticAI",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://ai.pydantic.dev",
     "aliases": [],
     "version": 1,
@@ -7326,6 +8146,9 @@
     "slug": "qingyan",
     "name": "Qingyan (智谱清言)",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://chatglm.cn",
     "aliases": [],
     "version": 1,
@@ -7353,6 +8176,9 @@
     "slug": "qiniu",
     "name": "Qiniu (七牛云)",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://qiniu.com",
     "aliases": [],
     "version": 1,
@@ -7380,6 +8206,9 @@
     "slug": "qoder",
     "name": "Qoder",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://qoder.com",
     "aliases": [],
     "version": 1,
@@ -7407,6 +8236,9 @@
     "slug": "qwen",
     "name": "Qwen (千问)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://huggingface.co/Qwen",
     "aliases": [],
     "version": 1,
@@ -7434,6 +8266,9 @@
     "slug": "recraft",
     "name": "Recraft",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://recraft.ai",
     "aliases": [],
     "version": 1,
@@ -7460,6 +8295,9 @@
     "slug": "reflection",
     "name": "Reflection",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://reflection.ai",
     "aliases": [],
     "version": 1,
@@ -7488,6 +8326,9 @@
     "slug": "reka",
     "name": "Reka",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://reka.ai",
     "aliases": [],
     "version": 1,
@@ -7514,6 +8355,9 @@
     "slug": "relace",
     "name": "Relace",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://relace.ai",
     "aliases": [],
     "version": 1,
@@ -7540,6 +8384,9 @@
     "slug": "replicate",
     "name": "Replicate",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://replicate.com",
     "aliases": [],
     "version": 1,
@@ -7570,6 +8417,9 @@
     "slug": "replit",
     "name": "Replit",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://replit.com",
     "aliases": [],
     "version": 1,
@@ -7597,6 +8447,9 @@
     "slug": "reve",
     "name": "Reve",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://app.reve.com",
     "aliases": [],
     "version": 1,
@@ -7623,6 +8476,9 @@
     "slug": "roocode",
     "name": "RooCode",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://roocode.com",
     "aliases": [],
     "version": 1,
@@ -7649,6 +8505,9 @@
     "slug": "runpod",
     "name": "RunPod",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://runpod.io",
     "aliases": [],
     "version": 1,
@@ -7675,6 +8534,9 @@
     "slug": "runway",
     "name": "Runway",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://runwayml.com",
     "aliases": [],
     "version": 1,
@@ -7701,6 +8563,9 @@
     "slug": "rwkv",
     "name": "RWKV",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://github.com/RWKV",
     "aliases": [],
     "version": 1,
@@ -7728,6 +8593,9 @@
     "slug": "sakana",
     "name": "Sakana",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://sakana.ai",
     "aliases": [],
     "version": 1,
@@ -7755,6 +8623,9 @@
     "slug": "sambanova",
     "name": "SambaNova",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://sambanova.ai",
     "aliases": [],
     "version": 1,
@@ -7782,6 +8653,9 @@
     "slug": "scaleway",
     "name": "Scaleway",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://scaleway.com",
     "aliases": [],
     "version": 1,
@@ -7805,6 +8679,9 @@
     "slug": "search1api",
     "name": "Search1API",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://search1api.com",
     "aliases": [],
     "version": 1,
@@ -7832,6 +8709,9 @@
     "slug": "searchapi",
     "name": "SearchApi",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://searchapi.io",
     "aliases": [],
     "version": 1,
@@ -7858,6 +8738,9 @@
     "slug": "searxng",
     "name": "SearXNG",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://searxng.org",
     "aliases": [],
     "version": 1,
@@ -7885,6 +8768,9 @@
     "slug": "sensenova",
     "name": "SenseNova (商汤)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://platform.sensenova.cn",
     "aliases": [],
     "version": 1,
@@ -7917,6 +8803,9 @@
     "slug": "siliconcloud",
     "name": "SiliconCloud (SiliconFlow)",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://siliconflow.com",
     "aliases": [],
     "version": 1,
@@ -7944,6 +8833,9 @@
     "slug": "sillytavern",
     "name": "SillyTavern",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://github.com/SillyTavern",
     "aliases": [],
     "version": 1,
@@ -7971,6 +8863,9 @@
     "slug": "skywork",
     "name": "Skywork (天工)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://skywork.ai",
     "aliases": [],
     "version": 1,
@@ -7998,6 +8893,9 @@
     "slug": "slock",
     "name": "Slock",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://slock.ai",
     "aliases": [],
     "version": 1,
@@ -8024,6 +8922,9 @@
     "slug": "smithery",
     "name": "Smithery",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://smithery.ai",
     "aliases": [],
     "version": 1,
@@ -8051,6 +8952,9 @@
     "slug": "snowflake",
     "name": "Snowflake",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://snowflake.com",
     "aliases": [],
     "version": 1,
@@ -8078,6 +8982,9 @@
     "slug": "sophnet",
     "name": "SophNet",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://sophnet.com",
     "aliases": [],
     "version": 1,
@@ -8105,6 +9012,9 @@
     "slug": "sora",
     "name": "Sora (OpenAI)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://platform.openai.com/docs/models/sora-2",
     "aliases": [],
     "version": 1,
@@ -8132,6 +9042,9 @@
     "slug": "spark",
     "name": "Spark (讯飞星火)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://xinghuo.xfyun.cn",
     "aliases": [],
     "version": 1,
@@ -8159,6 +9072,9 @@
     "slug": "speedai",
     "name": "SpeedAI",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://speedai.com",
     "aliases": [],
     "version": 1,
@@ -8186,6 +9102,9 @@
     "slug": "stability",
     "name": "Stability (StableDiffusion)",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://deepmind.google/technologies/gemini",
     "aliases": [],
     "version": 1,
@@ -8218,6 +9137,9 @@
     "slug": "statecloud",
     "name": "StateCloud (天翼云)",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://ctyun.cn/act/xirang/deepseek",
     "aliases": [],
     "version": 1,
@@ -8245,6 +9167,9 @@
     "slug": "stepfun",
     "name": "Stepfun (阶跃星辰)",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://stepfun.com",
     "aliases": [],
     "version": 1,
@@ -8272,6 +9197,9 @@
     "slug": "straico",
     "name": "Straico",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://straico.com",
     "aliases": [],
     "version": 1,
@@ -8299,6 +9227,9 @@
     "slug": "streamlake",
     "name": "StreamLake",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://streamlake.ai",
     "aliases": [],
     "version": 1,
@@ -8326,6 +9257,9 @@
     "slug": "sub2api",
     "name": "Sub2API",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://sub2api.org",
     "aliases": [],
     "version": 1,
@@ -8353,6 +9287,9 @@
     "slug": "submodel",
     "name": "SubModel",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://submodel.ai",
     "aliases": [],
     "version": 1,
@@ -8380,6 +9317,9 @@
     "slug": "suno",
     "name": "Suno",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://app.suno.ai",
     "aliases": [],
     "version": 1,
@@ -8406,6 +9346,9 @@
     "slug": "sync",
     "name": "Sync",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://sync.so",
     "aliases": [],
     "version": 1,
@@ -8432,6 +9375,9 @@
     "slug": "tabbit",
     "name": "Tabbit",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://tabbit.ai",
     "aliases": [],
     "version": 1,
@@ -8459,6 +9405,9 @@
     "slug": "targon",
     "name": "Targon",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://targon.com",
     "aliases": [],
     "version": 1,
@@ -8486,6 +9435,9 @@
     "slug": "tavily",
     "name": "Tavily",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://tavily.com",
     "aliases": [],
     "version": 1,
@@ -8513,6 +9465,9 @@
     "slug": "telnyx",
     "name": "Telnyx",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://telnyx.com",
     "aliases": [],
     "version": 1,
@@ -8539,6 +9494,9 @@
     "slug": "tencent",
     "name": "Tencent",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://tencent.com",
     "aliases": [],
     "version": 1,
@@ -8571,6 +9529,9 @@
     "slug": "tencentcloud",
     "name": "TencentCloud (腾讯云)",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://cloud.tencent.com",
     "aliases": [],
     "version": 1,
@@ -8598,6 +9559,9 @@
     "slug": "tiangong",
     "name": "Tiangong (天工)",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://tiangong.cn",
     "aliases": [],
     "version": 1,
@@ -8625,6 +9589,9 @@
     "slug": "tii",
     "name": "Technology Innovation Institute (Falcon)",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://tii.ae",
     "aliases": [],
     "version": 1,
@@ -8652,6 +9619,9 @@
     "slug": "together",
     "name": "together.ai",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://together.ai",
     "aliases": [],
     "version": 1,
@@ -8685,6 +9655,9 @@
     "slug": "topazlabs",
     "name": "TopazLabs",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://topazlabs.com",
     "aliases": [],
     "version": 1,
@@ -8711,6 +9684,9 @@
     "slug": "trae",
     "name": "TRAE",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://trae.ai",
     "aliases": [],
     "version": 1,
@@ -8738,6 +9714,9 @@
     "slug": "tripo",
     "name": "Tripo",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://tripo3d.ai",
     "aliases": [],
     "version": 1,
@@ -8765,6 +9744,9 @@
     "slug": "turix",
     "name": "TuriX",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://turix.ai",
     "aliases": [],
     "version": 1,
@@ -8791,6 +9773,9 @@
     "slug": "typesafeai",
     "name": "TypeSafe AI",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://typesafe.ai/",
     "aliases": [],
     "version": 1,
@@ -8817,6 +9802,9 @@
     "slug": "udio",
     "name": "Udio",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://udio.com",
     "aliases": [],
     "version": 1,
@@ -8844,6 +9832,9 @@
     "slug": "unionalpha",
     "name": "Union Alpha",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://union-alpha.com",
     "aliases": [],
     "version": 1,
@@ -8872,6 +9863,9 @@
     "slug": "unsloth",
     "name": "Unsloth",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://unsloth.ai",
     "aliases": [],
     "version": 1,
@@ -8899,6 +9893,9 @@
     "slug": "unstructured",
     "name": "Unstructured",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://unstructured.io",
     "aliases": [],
     "version": 1,
@@ -8926,6 +9923,9 @@
     "slug": "upstage",
     "name": "Upstage",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://upstage.ai",
     "aliases": [],
     "version": 1,
@@ -8953,6 +9953,9 @@
     "slug": "v0",
     "name": "V0 (Vercel)",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://v0.dev",
     "aliases": [],
     "version": 1,
@@ -8975,6 +9978,9 @@
     "slug": "vectorizerai",
     "name": "Vectorizer.AI",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://vectorizer.ai",
     "aliases": [],
     "version": 1,
@@ -9001,6 +10007,9 @@
     "slug": "venice",
     "name": "Venice",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://venice.ai",
     "aliases": [],
     "version": 1,
@@ -9028,6 +10037,9 @@
     "slug": "vercel",
     "name": "Vercel",
     "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
     "website": "https://sdk.vercel.ai",
     "aliases": [],
     "version": 1,
@@ -9054,6 +10066,9 @@
     "slug": "vertexai",
     "name": "VertexAI (Google)",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://cloud.google.com/generative-ai-studio",
     "aliases": [],
     "version": 1,
@@ -9081,6 +10096,9 @@
     "slug": "vidu",
     "name": "Vidu",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://vidu.com",
     "aliases": [],
     "version": 1,
@@ -9108,6 +10126,9 @@
     "slug": "viggle",
     "name": "Viggle",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://viggle.ai",
     "aliases": [],
     "version": 1,
@@ -9134,6 +10155,9 @@
     "slug": "vllm",
     "name": "vLLM",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://github.com/vllm-project",
     "aliases": [],
     "version": 1,
@@ -9161,6 +10185,9 @@
     "slug": "volcengine",
     "name": "Volcengine (火山引擎)",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://volcengine.com",
     "aliases": [],
     "version": 1,
@@ -9188,6 +10215,9 @@
     "slug": "voyage",
     "name": "Voyage",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://voyageai.com",
     "aliases": [],
     "version": 1,
@@ -9216,6 +10246,9 @@
     "slug": "wafer",
     "name": "Wafer",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://wafer.ai",
     "aliases": [],
     "version": 1,
@@ -9242,6 +10275,9 @@
     "slug": "wandb",
     "name": "Weights & Biases",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://wandb.ai",
     "aliases": [],
     "version": 1,
@@ -9269,6 +10305,9 @@
     "slug": "wavespeed",
     "name": "WaveSpeed",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://wavespeed.ai",
     "aliases": [],
     "version": 1,
@@ -9295,6 +10334,9 @@
     "slug": "wenxin",
     "name": "Wenxin (文心)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://yiyan.baidu.com",
     "aliases": [],
     "version": 1,
@@ -9322,6 +10364,9 @@
     "slug": "windsurf",
     "name": "Windsurf",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://windsurf.com",
     "aliases": [],
     "version": 1,
@@ -9348,6 +10393,9 @@
     "slug": "workbuddy",
     "name": "WorkBuddy",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://workbuddy.ai",
     "aliases": [],
     "version": 1,
@@ -9375,6 +10423,9 @@
     "slug": "workersai",
     "name": "WorkersAI (Cloudflare)",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://developers.cloudflare.com/workers-ai",
     "aliases": [],
     "version": 1,
@@ -9402,6 +10453,9 @@
     "slug": "worldrouter",
     "name": "WorldRouter",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://worldrouter.ai",
     "aliases": [],
     "version": 1,
@@ -9428,6 +10482,9 @@
     "slug": "xai",
     "name": "xAI",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://x.ai",
     "aliases": [],
     "version": 1,
@@ -9454,6 +10511,9 @@
     "slug": "xiaomi",
     "name": "Xiaomi",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://mi.com",
     "aliases": [],
     "version": 1,
@@ -9477,6 +10537,9 @@
     "slug": "xiaomimimo",
     "name": "Xiaomi MiMo",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://platform.xiaomimimo.com",
     "aliases": [],
     "version": 1,
@@ -9503,6 +10566,9 @@
     "slug": "xinference",
     "name": "Xinference",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://github.com/xorbitsai/inference",
     "aliases": [],
     "version": 1,
@@ -9530,6 +10596,9 @@
     "slug": "xpay",
     "name": "Xpay",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://xpay.sh",
     "aliases": [],
     "version": 1,
@@ -9557,6 +10626,9 @@
     "slug": "xuanyuan",
     "name": "Xuanyuan (度小满轩辕)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://github.com/Duxiaoman-DI/XuanYuan",
     "aliases": [],
     "version": 1,
@@ -9584,6 +10656,9 @@
     "slug": "yandex",
     "name": "Yandex",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://ai.yandex.com",
     "aliases": [],
     "version": 1,
@@ -9610,6 +10685,9 @@
     "slug": "yi",
     "name": "Yi (零一万物)",
     "category": "model",
+    "categories": [
+      "model"
+    ],
     "website": "https://github.com/01-ai/Yi",
     "aliases": [],
     "version": 1,
@@ -9638,6 +10716,9 @@
     "slug": "youmind",
     "name": "YouMind",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://youmind.ai",
     "aliases": [],
     "version": 1,
@@ -9664,6 +10745,9 @@
     "slug": "yuanbao",
     "name": "Yuanbao (腾讯元宝)",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://yuanbao.tencent.com",
     "aliases": [],
     "version": 1,
@@ -9691,6 +10775,9 @@
     "slug": "zai",
     "name": "Z.ai",
     "category": "app",
+    "categories": [
+      "app"
+    ],
     "website": "https://z.ai",
     "aliases": [],
     "version": 1,
@@ -9717,6 +10804,9 @@
     "slug": "zencoder",
     "name": "Zencoder",
     "category": "agent",
+    "categories": [
+      "agent"
+    ],
     "website": "https://zencoder.ai",
     "aliases": [],
     "version": 1,
@@ -9744,6 +10834,9 @@
     "slug": "zenmux",
     "name": "ZenMux",
     "category": "provider",
+    "categories": [
+      "provider"
+    ],
     "website": "https://zenmux.ai",
     "aliases": [],
     "version": 1,
@@ -9770,6 +10863,9 @@
     "slug": "zeroone",
     "name": "01.AI (零一万物)",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://lingyiwanwu.com/",
     "aliases": [],
     "version": 1,
@@ -9798,6 +10894,9 @@
     "slug": "zhipu",
     "name": "Zhipu (智谱)",
     "category": "lab",
+    "categories": [
+      "lab"
+    ],
     "website": "https://zhipuai.cn",
     "aliases": [],
     "version": 1,

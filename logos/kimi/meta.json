@@ -1,7 +1,11 @@
 {
   "slug": "kimi",
   "name": "Kimi",
-  "category": "app",
+  "category": "model",
+  "categories": [
+    "model",
+    "app"
+  ],
   "website": "https://kimi.moonshot.cn",
   "color": null,
   "aliases": [],
