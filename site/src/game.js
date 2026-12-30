@@ -60,11 +60,11 @@ function paint(canvas, theme) {
   cloud(Math.round(w * 0.9), Math.round(h * 0.42), 1);
 }
 
-// The porter: ten frames of 32 by 32, in one strip. Idle 0-1, run 2-5, panic 6-8, hurt 9.
+// The porter: eleven frames of 32 by 32, in one strip. Idle 0-1, run 2-5, panic 6-8 (8 is also the jump), hurt 9, slide 10.
 function sprite() {
   if (sheet) return sheet;
   const canvas = document.createElement('canvas');
-  canvas.width = 320;
+  canvas.width = 352;
   canvas.height = 32;
   const ctx = canvas.getContext('2d');
   const O = '#1b1140', SKIN = '#f3c9a5', HAIR = '#17121f', TOP = '#6c7391', TOPD = '#4d5372', J = '#3558b5', JD = '#243c80', W = '#ffffff', BIN = '#2fc7b5', BIND = '#16897e', HL = '#a5f5ea';
@@ -81,12 +81,14 @@ function sprite() {
     slipA: () => { leg(9, 2, JD); shoe(4, 27); leg(19, 2, J); shoe(21, 25); },
     slipB: () => { leg(10, 1, JD); shoe(4, 24); leg(18, 3, J); shoe(20, 28); },
     slipC: () => { leg(11, 1, JD); shoe(8, 26); leg(17, 1, J); shoe(19, 25); },
+    slide: () => { px(13, 27, 11, 4, O); px(14, 28, 9, 2, J); shoe(23, 27); },
   };
   const FRAMES = [
     { legs: 'stand' }, { legs: 'stand', dy: 1 },
     { legs: 'strideA', dy: 1 }, { legs: 'passA' }, { legs: 'strideB', dy: 1 }, { legs: 'passB' },
     { legs: 'slipA', dx: -1, bx: 1, by: -1, scared: true }, { legs: 'slipB', dx: -1, bx: -2, by: 0, scared: true }, { legs: 'slipC', dx: -1, bx: 0, by: -1, scared: true },
     { legs: 'stand', by: -1, scared: true },
+    { legs: 'slide', dy: 5, scared: true },
   ];
   FRAMES.forEach(({ legs, dx = 0, dy = 0, bx = 0, by = 0, scared }, i) => {
     ox = i * 32;
@@ -145,9 +147,9 @@ export function start({ brands, base }) {
   root.setAttribute('aria-label', 'Catch the logos');
   root.innerHTML = `<canvas class="game-bg"></canvas>
     <div class="game-bar"><span>SCORE <b class="g-score">0</b></span><b class="g-time">${SECONDS}</b><span class="game-lives">${'<img src="/assets/heart.png" alt="">'.repeat(3)}</span></div>
-    <div class="game-order"></div><b class="game-count"></b><p class="game-hint">← → TO MOVE</p><button class="game-quit" type="button">ESC TO QUIT</button>
+    <div class="game-order"></div><b class="game-count"></b><p class="game-hint">← → MOVE &nbsp; ↑ JUMP &nbsp; ↓ SLIDE</p><button class="game-quit" type="button">ESC TO QUIT</button>
     <div class="player"><div class="guy"></div></div>
-    <button class="pad pad-l" type="button" aria-label="Left">◀</button><button class="pad pad-r" type="button" aria-label="Right">▶</button>`;
+    <button class="pad pad-l" type="button" aria-label="Left">◀</button><button class="pad pad-r" type="button" aria-label="Right">▶</button><button class="pad pad-u" type="button" aria-label="Jump">▲</button>`;
   document.body.append(root);
   document.documentElement.style.overflow = 'hidden';
   const order = root.querySelector('.game-order');
@@ -168,7 +170,7 @@ export function start({ brands, base }) {
   };
   layout();
 
-  const state = { score: 0, lives: 3, cat: null, x: innerWidth / 2, v: 0, dir: 0, face: 1, panic: 0, hurt: 0, sweatIn: 0, pose: '', held: [], decks: [[], []], drops: [], last: 0, spawnIn: 0.2, intro: 3.6, time: 0, raf: 0 };
+  const state = { score: 0, lives: 3, cat: null, x: innerWidth / 2, v: 0, y: 0, vy: 0, slide: 0, duck: false, jump: false, edge: 0, dir: 0, face: 1, panic: 0, hurt: 0, sweatIn: 0, pose: '', held: [], decks: [[], []], drops: [], last: 0, spawnIn: 0.2, intro: 3.6, time: 0, raf: 0 };
   const pick = (list) => list[Math.floor(Math.random() * list.length)];
   function newOrder() {
     state.cat = pick(ORDERS);
@@ -304,27 +306,61 @@ export function start({ brands, base }) {
     if (left !== state.left) { timeEl.textContent = state.left = left; timeEl.classList.toggle('is-low', left <= 5); }
     const half = 16 * u;
 
-    // He panics when he sets off and each time he turns round: his feet slip before he gets going.
-    const want = state.held.at(-1) ?? 0;
+    // He panics when he sets off and each time he turns round: his feet slip, then he skids before he gets going.
+    const top = Math.min(720, innerWidth * 0.95);
+    const want = state.slide > 0 ? 0 : state.held.at(-1) ?? 0;
     if (want !== state.dir) {
-      if (want !== 0) { state.panic = 0.17; state.face = want; sweat(3, -want); }
+      if (want !== 0) { state.panic = 0.24; state.face = want; sweat(3, -want); }
       state.dir = want;
     }
     state.panic = Math.max(0, state.panic - dt);
     state.hurt = Math.max(0, state.hurt - dt);
-    const top = Math.min(700, innerWidth * 0.95);
-    const pull = (want === 0 ? 4600 : state.panic > 0 ? 1300 : 5400) * dt;
-    state.v += Math.max(-pull, Math.min(pull, want * top - state.v));
+    const turning = want !== 0 && state.v * want < 0;
+    const grip = state.slide > 0 ? 420 : state.y > 0 ? 2000 : want === 0 ? 2400 : state.panic > 0 ? 900 : turning ? 2600 : 4200;
+    const goal = want * top * (state.duck && state.y === 0 ? 0.55 : 1);
+    state.v += Math.max(-grip * dt, Math.min(grip * dt, goal - state.v));
     state.x += state.v * dt;
-    if (state.x < half || state.x > innerWidth - half) { state.x = Math.max(half, Math.min(innerWidth - half, state.x)); state.v = 0; }
-    if (want !== 0 && (state.sweatIn -= dt) <= 0) { sweat(1, -want); state.sweatIn = 0.4; }
-    const pose = state.hurt > 0 ? 'is-hurt' : state.panic > 0 ? 'is-panic' : want !== 0 || Math.abs(state.v) > 60 ? 'is-run' : 'is-idle';
+    // Running into a side of the screen brings him out of the other side. He is always whole and always on screen:
+    // he shrinks to nothing at one edge while he pops out at the other, in the same instant, and keeps his speed.
+    if (state.x < half || state.x > innerWidth - half) {
+      const side = state.x < half ? -1 : 1;
+      state.x = side < 0 ? half : innerWidth - half;
+      state.edge = want === side || (state.slide > 0 && Math.sign(state.v) === side) ? state.edge + dt : 0;
+      if ((Math.abs(state.v) > 260 && Math.sign(state.v) === side) || state.edge > 0.15) {
+        const ghost = player.cloneNode(true);
+        ghost.classList.add('ghost');
+        root.append(ghost);
+        ghost.addEventListener('animationend', () => ghost.remove());
+        state.x = side < 0 ? innerWidth - half : half;
+        state.edge = 0;
+        player.classList.remove('is-warp');
+        void player.offsetWidth;
+        player.classList.add('is-warp');
+      } else state.v = 0;
+    } else state.edge = 0;
+    // A jump takes him to about twice his own height. Letting go of the key early cuts it short.
+    if (state.jump && state.y === 0 && state.slide <= 0) { state.vy = 300 * u; sweat(2, -state.face); }
+    state.jump = false;
+    if (state.y > 0 || state.vy > 0) {
+      state.y += state.vy * dt;
+      state.vy -= 820 * u * dt;
+      if (state.y <= 0) { state.y = 0; state.vy = 0; }
+    }
+    // A slide: he drops low and keeps his speed with almost no grip, until it runs out.
+    if (state.slide > 0) {
+      state.slide -= dt;
+      if (state.slide <= 0 || Math.abs(state.v) < 140) state.slide = 0;
+      else state.face = Math.sign(state.v);
+    }
+    const low = state.y === 0 && (state.slide > 0 || state.duck);
+    if ((want !== 0 || state.slide > 0) && (state.sweatIn -= dt) <= 0) { sweat(1, -state.face); state.sweatIn = 0.4; }
+    const pose = state.hurt > 0 ? 'is-hurt' : state.y > 0 ? 'is-jump' : low ? 'is-slide' : state.panic > 0 ? 'is-panic' : want !== 0 || Math.abs(state.v) > 60 ? 'is-run' : 'is-idle';
     if (pose !== state.pose) guy.className = `guy ${state.pose = pose}`;
     guy.style.transform = `scaleX(${state.face})`;
-    player.style.transform = `translateX(${Math.round((state.x - half) / u) * u}px)`;
+    player.style.transform = `translate(${Math.round((state.x - half) / u) * u}px, ${-Math.round(state.y / u) * u}px)`;
 
     if (state.intro <= 0 && (state.spawnIn -= dt) <= 0) { spawn(); state.spawnIn = Math.max(0.4, 0.9 - state.time * 0.017); }
-    const rim = innerHeight - 32 - 31 * u;
+    const rim = innerHeight - 32 - 31 * u - state.y + (low ? 5 * u : 0);
     for (const drop of state.drops) {
       drop.y += drop.speed * dt;
       drop.el.style.transform = `translate(${Math.round(drop.x / 2) * 2}px, ${Math.round(drop.y / 2) * 2}px)`;
@@ -355,15 +391,35 @@ export function start({ brands, base }) {
     state.held = state.held.filter((d) => d !== dir);
     if (down) state.held.push(dir);
   };
+  const jump = (down) => {
+    if (down) state.jump = true;
+    else if (state.vy > 0) state.vy *= 0.5;
+  };
+  const crouch = (down) => {
+    state.duck = down;
+    if (down && state.y === 0 && state.slide <= 0 && Math.abs(state.v) > 160) {
+      state.slide = 0.6;
+      state.v = Math.sign(state.v) * Math.min(Math.abs(state.v) * 1.4, 980);
+      sweat(3, -Math.sign(state.v));
+    }
+  };
   const onKey = (event) => {
     if (event.key === 'Escape') return stop();
     const dir = { ArrowLeft: -1, ArrowRight: 1, KeyA: -1, KeyD: 1 }[event.code];
+    const act = { ArrowUp: 'jump', KeyW: 'jump', Space: 'jump', ArrowDown: 'down', KeyS: 'down' }[event.code];
     if (state.over) return state.endKey(event);
-    if (dir === undefined) return;
+    if (dir === undefined && !act) return;
     event.preventDefault();
-    if (!event.repeat) press(dir, event.type === 'keydown');
+    if (event.repeat) return;
+    const down = event.type === 'keydown';
+    if (dir !== undefined) press(dir, down);
+    if (act === 'jump') jump(down);
+    if (act === 'down') crouch(down);
   };
-  const onBlur = () => { state.held = []; };
+  const onBlur = () => { state.held = []; state.duck = false; };
+  const up = root.querySelector('.pad-u');
+  up.addEventListener('pointerdown', (event) => { event.preventDefault(); jump(true); });
+  for (const type of ['pointerup', 'pointercancel', 'pointerleave']) up.addEventListener(type, () => jump(false));
   for (const [selector, dir] of [['.pad-l', -1], ['.pad-r', 1]]) {
     const pad = root.querySelector(selector);
     pad.addEventListener('pointerdown', (event) => { event.preventDefault(); press(dir, true); });
