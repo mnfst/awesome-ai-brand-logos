@@ -14,29 +14,19 @@
   "taken": {
     "on": "2026-12-30",
     "via": "press",
-    "from": "https://trustedrouter.com/",
-    "hash": "7e10e10c4ba626e5"
+    "from": "https://trustedrouter.com/media-kit",
+    "hash": "1fb4e1c9a004eb99"
   },
   "files": {
-    "lockup-dark.svg": {
+    "mark-dark.svg": {
       "origin": "official",
       "source": "https://trustedrouter.com/static/media-kit/trustedrouter-media-kit.zip (trustedrouter-dark.svg)",
       "library": "press page"
     },
-    "lockup-light.svg": {
-      "origin": "official",
-      "source": "https://trustedrouter.com/static/media-kit/trustedrouter-media-kit.zip (trustedrouter-dark.svg)",
-      "library": "press page",
-      "adapted": "Repainted for a light page from the logo the library holds"
-    },
-    "mark-dark.svg": {
-      "origin": "official",
-      "source": "https://trustedrouter.com/static/favicon.svg",
-      "adapted": "Repainted for a dark page from the logo the site shows on a light page"
-    },
     "mark-light.svg": {
       "origin": "official",
-      "source": "https://trustedrouter.com/static/favicon.svg"
+      "source": "https://trustedrouter.com/static/media-kit/trustedrouter-media-kit.zip (trustedrouter-light.svg)",
+      "library": "press page"
     }
   }
 }
