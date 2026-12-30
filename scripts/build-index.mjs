@@ -28,6 +28,8 @@ for (const dirent of await readdir(logos, { withFileTypes: true })) {
     slug: meta.slug,
     name: meta.name,
     category: meta.category,
+    // Every category the brand belongs to, its main one first.
+    categories: [meta.category, ...(meta.categories ?? []).filter((c) => c !== meta.category)],
     website: meta.website,
     aliases: meta.aliases,
     version: meta.version,
