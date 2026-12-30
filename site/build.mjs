@@ -7,7 +7,7 @@
 // Every page is plain HTML. The grid, the brand pages and the related lists are written here;
 // site/src/app.js adds the search, the filters, the panel and the downloads.
 import { cp, mkdir, readFile, readdir, rename, rm, writeFile } from 'node:fs/promises';
-import { CATEGORIES, REPO, categoryOf, esc, issueUrl, panelHTML, short } from './src/shared.mjs';
+import { CATEGORIES, CDN, REPO, categoryOf, esc, issueUrl, panelHTML, short } from './src/shared.mjs';
 
 const root = new URL('../', import.meta.url);
 const src = new URL('src/', import.meta.url);
@@ -277,6 +277,45 @@ await write('/404.html', page({
 // The data the page script reads.
 const slim = brands.map((b) => ({ slug: b.slug, name: b.name, categories: b.categories, maker: b.maker, website: b.website, aliases: b.aliases, default: b.default, light: b.light, dark: b.dark, files: b.files, former: b.former, origin: b.origin, licence: b.licence }));
 await writeFile(new URL('assets/brands.json', dist), JSON.stringify({ base: BASE, brands: slim }));
+
+// For agents: llms.txt lists every brand with the address of its logo, skills.md says how to use them.
+const home = SITE_URL || 'https://github.com/' + REPO;
+const rule = [
+  `Address of a file: ${CDN}/<brand>/<shape>-<page>.svg`,
+  '- `brand`: the slug of the brand, as listed below.',
+  '- `shape`: `mark` (the symbol), `wordmark` (the name) or `lockup` (the full logo). A brand has only the shapes its owner draws.',
+  '- `page`: `light` or `dark`, the page the file is drawn for. Without a `dark` file, use the `light` one on both.',
+  '- Replace `.svg` with `.png` for a PNG: transparent, 256 px high.',
+  `- Catalogue of every brand and its files: https://cdn.jsdelivr.net/gh/${REPO}@1/index.json`,
+];
+const listed = CATEGORIES.map((c) => {
+  const rows = brands.filter((b) => b.categories[0] === c.id).map((b) => `- [${b.name}](${CDN}/${b.slug}/${b.default.light}): \`${b.slug}\`, ${Object.keys(b.light).join(', ')}${b.website ? `, ${b.website}` : ''}`);
+  return rows.length ? `## ${c.title}\n\n${rows.join('\n')}` : '';
+}).filter(Boolean);
+await writeFile(new URL('llms.txt', dist), [
+  `# ${NAME}`,
+  `> The logos of ${brands.length} AI brands (labs, models, providers, gateways, agents and apps) as SVG and PNG, for light and dark pages. Free, kept up to date.`,
+  rule.join('\n'),
+  ...listed,
+].join('\n\n') + '\n');
+await writeFile(new URL('skills.md', dist), [
+  '---\nname: ai-brand-logos\ndescription: "Logos of AI brands (labs, models, providers, gateways, agents, apps) as SVG and PNG, by URL. Use when a page, a model picker, a comparison or a document needs the logo of an AI brand."\n---',
+  `# ${NAME}`,
+  `> The logos of ${brands.length} AI brands, each for a light and for a dark page. Free, kept up to date.`,
+  '## Workflow',
+  [
+    `1. Find the brand in ${home}/llms.txt, or in the catalogue \`index.json\`: match the name, the slug or an alias.`,
+    '2. Read which shapes the brand has. Take `default` when one logo is enough.',
+    '3. Build the address and use it as it is. Never redraw, recolour or crop a logo.',
+    '4. On a page that follows the reader\'s theme, give both files with `<picture>`.',
+  ].join('\n'),
+  '## Addresses',
+  rule.join('\n'),
+  '## A logo that follows the theme',
+  '```html\n<picture>\n  <source srcset="' + CDN + '/openai/mark-dark.svg" media="(prefers-color-scheme: dark)">\n  <img src="' + CDN + '/openai/mark-light.svg" alt="OpenAI" height="32">\n</picture>\n```',
+  '## Rules',
+  '- Every logo is the trademark of its owner: use it to name the brand, not to suggest a partnership.\n- A brand is missing or a logo is wrong: ' + `https://github.com/${REPO}/issues`,
+].join('\n\n') + '\n');
 
 for (const file of ['styles.css', 'app.js', 'game.js', 'shared.mjs']) await cp(new URL(file, src), new URL(`assets/${file}`, dist));
 for (const file of await readdir(new URL('art/', src))) await cp(new URL(`art/${file}`, src), new URL(`assets/${file}`, dist));
