@@ -13,6 +13,14 @@
     }
   ],
   "files": {
+    "lockup-dark.svg": {
+      "origin": "official",
+      "source": "Given by hand: the LangChain brand assets kit (LangChain_Lockup_White.svg)"
+    },
+    "lockup-light.svg": {
+      "origin": "official",
+      "source": "Given by hand: the LangChain brand assets kit (LangChain_Lockup_Black.svg)"
+    },
     "mark-black.svg": {
       "origin": "lobe-icons",
       "license": "MIT",
