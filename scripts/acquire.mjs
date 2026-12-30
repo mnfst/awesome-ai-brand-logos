@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 // Takes a brand's logo from its own website, as the site shows it, and files it under logos/<slug>/.
-// It opens the site in a browser for a light and for a dark page, reads the logo of the header,
-// and cuts it into the symbol (mark), the lettering (wordmark) and the full logo (lockup).
-// It never draws anything: a logo it cannot take as clean SVG is refused, with the reason.
+// It opens the site in a browser for a light and for a dark page and reads the logo of the header,
+// whole: the full logo (lockup) or the symbol (mark). What the site does not give is looked for in
+// the logo libraries of scripts/acquire/libraries.mjs.
+// It never draws or cuts anything: a logo it cannot take as clean SVG is refused, with the reason.
 //
 //   node scripts/acquire.mjs --slug deepgram --name Deepgram --website https://deepgram.com --category provider
 //   node scripts/acquire.mjs --queue queue.json --report report.json
@@ -13,6 +14,7 @@ import { chromium } from 'playwright';
 import { optimize } from 'svgo';
 import { PNG } from 'pngjs';
 import { findLogo, cutLogo, adaptLogo } from './acquire/in-page.js';
+import { lookup } from './acquire/libraries.mjs';
 
 const root = new URL('../', import.meta.url);
 const args = process.argv.slice(2);
@@ -100,13 +102,13 @@ const capture = async (browser, bench, brand, scheme) => {
 
 const acquire = async (browser, bench, brand) => {
   if (!/^[a-z0-9][a-z0-9-]*$/.test(brand.slug ?? '')) return { ok: false, reason: 'Bad slug' };
-  if (!/^https?:\/\//.test(brand.website ?? '')) return { ok: false, reason: 'The registry has no website for this brand' };
   const dir = new URL(`${brand.slug}/`, outDir);
   if (!force && (await exists(new URL('meta.json', dir)))) return { ok: false, reason: 'Already filed', skipped: true };
 
   const shots = [];
   let refusal = null;
-  for (const scheme of ['light', 'dark']) {
+  if (!/^https?:\/\//.test(brand.website ?? '')) refusal = 'The registry has no website for this brand';
+  else for (const scheme of ['light', 'dark']) {
     try {
       const shot = await capture(browser, bench, brand, scheme);
       if (shot.ok) shots.push(shot);
@@ -115,53 +117,77 @@ const acquire = async (browser, bench, brand) => {
       refusal ??= String(e.message).split('\n')[0].slice(0, 160);
     }
   }
-  if (shots.length === 0) {
-    const reason = refusal ?? 'The website did not load';
-    return { ok: false, reason: /Timeout|net::|ERR_|did not load|Navigation/i.test(reason) ? `Site unreachable: ${reason}` : reason };
+  if (refusal && /Timeout|net::|ERR_|did not load|Navigation/i.test(refusal)) refusal = `Site unreachable: ${refusal}`;
+
+  // For each shape: the drawing for each kind of page, and where it comes from.
+  // A logo is filed whole, as its owner or a library publishes it: nothing is cut out of it.
+  const picked = {};
+  const notes = [];
+  const seen = { light: shots.find((s) => s.kind === 'light'), dark: shots.find((s) => s.kind === 'dark') };
+  const main = seen.light ?? seen.dark ?? null;
+  let markFromFavicon = false;
+  if (main) {
+    const shape = main.shapes.lockup ? 'lockup' : 'mark';
+    // The name is written as page text: only the symbol exists as a drawing.
+    if (main.nameAsText && shape === 'lockup') refusal ??= 'The header shows the name as page text and no square symbol';
+    else {
+      if (main.nameAsText) notes.push('The site writes the name as text beside the symbol: no full logo to take there.');
+      picked[shape] = {
+        light: seen.light?.shapes[shape] ?? null,
+        dark: seen.dark?.shapes[shape] ?? null,
+        any: main.shapes[shape],
+        origin: 'official',
+        source: (page) => (seen[page] ?? main).files[0] ?? (seen[page] ?? main).source,
+      };
+    }
+    if (!picked.mark && main.favicon?.markup) {
+      picked.mark = { light: null, dark: null, any: main.favicon.markup, origin: 'official', source: () => main.favicon.url };
+      markFromFavicon = true;
+    }
   }
 
-  const seen = { light: shots.find((s) => s.kind === 'light'), dark: shots.find((s) => s.kind === 'dark') };
-  const main = seen.light ?? seen.dark;
-  const shapes = { ...main.shapes };
-  const notes = [];
-  // The name is written as page text: only the symbol exists as a drawing.
-  if (main.nameAsText) {
-    delete shapes.wordmark;
-    if (shapes.mark) delete shapes.lockup;
-    else return { ok: false, reason: 'The header shows the name as page text and no square symbol' };
-    notes.push('The site writes the name as text beside the symbol: no full logo to take.');
+  // What the website did not give is looked for in the logo libraries.
+  const fromLibraries = [];
+  if (!picked.mark || !picked.lockup) {
+    for (const candidate of await lookup(brand)) {
+      const cut = await bench.evaluate(cutLogo, [{ markup: candidate.markup, box: { x: 0, y: 0, w: 400, h: 400 } }]).catch(() => null);
+      if (!cut?.ok) continue;
+      const shape = cut.shapes.lockup ? 'lockup' : 'mark';
+      if (picked[shape]) continue;
+      picked[shape] = { light: null, dark: null, any: cut.shapes[shape], origin: 'library', library: candidate.library, licence: candidate.licence, source: () => candidate.page };
+      fromLibraries.push({ shape, library: candidate.library, page: candidate.page, licence: candidate.licence });
+    }
   }
-  let markFromFavicon = false;
-  if (!shapes.mark && main.favicon?.markup) {
-    shapes.mark = main.favicon.markup;
-    markFromFavicon = true;
-  }
+  if (Object.keys(picked).length === 0) return { ok: false, reason: `${refusal ?? 'The website shows no logo'}. No logo library has it either` };
 
   const files = {};
-  for (const shape of Object.keys(shapes)) {
+  for (const [shape, pick] of Object.entries(picked)) {
     const version = {};
     for (const page of ['light', 'dark']) {
-      const own = shape === 'mark' && markFromFavicon ? null : seen[page]?.shapes[shape];
       // Ink that would vanish on this kind of page is repainted, even on a version the site showed:
       // some sites keep a dark logo on their own dark page.
-      const adapted = await bench.evaluate(adaptLogo, { markup: own ?? shapes[shape], page });
+      const adapted = await bench.evaluate(adaptLogo, { markup: pick[page] ?? pick.any, page });
       version[page] = { svg: adapted.markup, derived: adapted.changed > 0 };
     }
     const light = tidy(version.light.svg);
     const dark = tidy(version.dark.svg);
+    let bad = null;
     for (const svg of [light, dark]) {
-      if (svg.length > MAX_BYTES) return { ok: false, reason: `The ${shape} weighs ${Math.round(svg.length / 1000)} kB, over the limit` };
-      if (!/<(path|rect|circle|ellipse|polygon|polyline|line)\b/.test(svg)) return { ok: false, reason: `The ${shape} draws nothing` };
+      if (svg.length > MAX_BYTES) bad = `The ${shape} weighs ${Math.round(svg.length / 1000)} kB, over the limit`;
+      else if (!/<(path|rect|circle|ellipse|polygon|polyline|line)\b/.test(svg)) bad = `The ${shape} draws nothing`;
     }
+    if (bad) { refusal ??= bad; continue; }
     const info = (page, v) => ({
-      origin: 'official',
-      source: shape === 'mark' && markFromFavicon ? main.favicon.url : (seen[page] ?? main).files[0] ?? (seen[page] ?? main).source,
-      ...(v.derived ? { adapted: `Repainted for a ${page} page from the logo the site shows on a ${page === 'light' ? 'dark' : 'light'} page` } : {}),
+      origin: pick.origin,
+      source: pick.source(page),
+      ...(pick.library ? { library: pick.library } : {}),
+      ...(pick.licence ? { licence: pick.licence } : {}),
+      ...(v.derived ? { adapted: `Repainted for a ${page} page from the logo ${pick.library ? 'the library holds' : `the site shows on a ${page === 'light' ? 'dark' : 'light'} page`}` } : {}),
     });
     files[`${shape}-light.svg`] = { svg: light, info: info('light', version.light) };
     if (dark !== light) files[`${shape}-dark.svg`] = { svg: dark, info: info('dark', version.dark) };
   }
-  if (Object.keys(files).length === 0) return { ok: false, reason: 'No shape could be taken' };
+  if (Object.keys(files).length === 0) return { ok: false, reason: refusal ?? 'No shape could be taken' };
 
   await mkdir(dir, { recursive: true });
   for (const [name, file] of Object.entries(files)) await writeFile(new URL(name, dir), file.svg + '\n');
@@ -173,7 +199,7 @@ const acquire = async (browser, bench, brand) => {
     const old = JSON.parse(await readFile(new URL('meta.json', dir), 'utf8'));
     meta = { ...meta, name: old.name, category: old.category, aliases: old.aliases ?? [], version: old.version, versions: old.versions };
   }
-  meta.taken = { on: today, from: main.source, hash: hash.digest('hex').slice(0, 16) };
+  meta.taken = { on: today, from: main?.source ?? fromLibraries[0].page, hash: hash.digest('hex').slice(0, 16) };
   meta.files = Object.fromEntries(Object.keys(files).sort().map((name) => [name, files[name].info]));
   await writeFile(new URL('meta.json', dir), JSON.stringify(meta, null, 2) + '\n');
 
@@ -188,7 +214,9 @@ const acquire = async (browser, bench, brand) => {
   await mkdir(previewDir, { recursive: true });
   await bench.locator('#sheet').screenshot({ path: new URL(`${brand.slug}.png`, previewDir).pathname });
   await bench.setContent('<body style="margin:0"></body>');
-  return { ok: true, files: Object.keys(files).sort(), notes, source: main.source, sawLight: !!seen.light, sawDark: !!seen.dark, markFromFavicon };
+  return { ok: true, files: Object.keys(files).sort(), notes, source: main?.source ?? fromLibraries[0].page, sawLight: !!seen.light, sawDark: !!seen.dark, markFromFavicon, fromLibraries, siteRefusal: main ? null : refusal,
+    // The full logo of the site holds a symbol beside the name, not the name alone.
+    lockupHasSymbol: picked.lockup?.origin === 'official' && !!main?.shapes.mark };
 };
 
 const browser = await chromium.launch();

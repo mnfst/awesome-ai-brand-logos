@@ -69,7 +69,10 @@ for (const result of fresh) {
   if (meta.taken) {
     if (meta.taken.hash === next.taken.hash) { quiet('Same logo'); continue; }
     let worst = 0;
-    for (const file of got.filter((f) => have.includes(f))) {
+    // Only the logo of the header says whether the brand changed: the full logo, or the mark when
+    // the site shows a symbol alone. The other files can come from a favicon or a library.
+    const primary = [...got, ...have].filter((f) => shapeOf(f) === 'lockup').length >= 2 && got.some((f) => shapeOf(f) === 'lockup') && have.some((f) => shapeOf(f) === 'lockup') ? 'lockup' : 'mark';
+    for (const file of got.filter((f) => have.includes(f) && shapeOf(f) === primary)) {
       worst = Math.max(worst, await difference(await readFile(new URL(file, dir), 'utf8'), await readFile(join(from, file), 'utf8')));
     }
     if (worst < 0.02) { quiet('Same logo'); continue; }
@@ -92,7 +95,7 @@ for (const result of fresh) {
   const shapes = new Set(have.map(shapeOf));
   const fresher = new Set(got.map(shapeOf));
   const add = [];
-  if (!shapes.has('lockup') && fresher.has('lockup') && (fresher.has('mark') || !shapes.has('wordmark'))) add.push('lockup');
+  if (!shapes.has('lockup') && fresher.has('lockup') && (result.lockupHasSymbol || !shapes.has('wordmark'))) add.push('lockup');
   if (!shapes.has('wordmark') && fresher.has('wordmark')) add.push('wordmark');
   if (!shapes.has('mark') && fresher.has('mark')) add.push('mark');
   if (add.length === 0) { quiet('Nothing to add'); continue; }

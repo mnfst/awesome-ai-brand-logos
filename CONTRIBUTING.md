@@ -15,14 +15,16 @@ scripts/                         seed, import and build
 
 ## Where a logo comes from
 
-A logo comes from the brand's own website when it can be taken there as clean SVG, and from
-[Lobe Icons](https://github.com/lobehub/lobe-icons) otherwise.
+A logo comes from the brand's own website when it can be taken there as clean SVG, and from a
+logo library otherwise: [Lobe Icons](https://github.com/lobehub/lobe-icons),
+[Wikimedia Commons](https://commons.wikimedia.org), [thesvg.org](https://thesvg.org) or
+[dashboardicons.com](https://dashboardicons.com).
 
-`scripts/acquire.mjs` takes it from the website. It opens the site in a browser as a light and as
-a dark page, reads the logo of the header as the site draws it, and cuts it into the symbol, the
-lettering and the full logo. It draws nothing itself: a logo that is a bitmap, that writes its
-name with a font, or that it cannot find is refused with the reason. `meta.json` records the origin
-of every file.
+`scripts/acquire.mjs` takes it. It opens the site in a browser as a light and as a dark page and
+reads the logo of the header whole, as the site draws it. What the site does not give, it looks
+for in the libraries (`scripts/acquire/libraries.mjs`). It draws nothing and cuts nothing: a logo
+that is a bitmap, that writes its name with a font, or that no library holds is refused with the
+reason. `meta.json` records the origin of every file, and the library and licence when there is one.
 
 ## Add a logo by hand
 

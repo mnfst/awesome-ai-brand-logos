@@ -35,6 +35,8 @@ for (const r of taken) {
     '',
     `Taken from ${r.source}. Files: ${r.files.map((f) => `\`${f}\``).join(', ')}.`,
   ];
+  for (const f of r.fromLibraries ?? []) lines.push('', `The ${f.shape === 'lockup' ? 'full logo' : 'mark'} comes from ${f.library}, not from the brand's website: ${f.page}${f.licence ? ` (${f.licence})` : ''}. Check it against the website: a library can hold an old logo.`);
+  if (r.siteRefusal) lines.push('', `Nothing taken from the website: ${r.siteRefusal}.`);
   if (r.markFromFavicon) lines.push('', 'The mark is the SVG favicon of the site: the header shows no symbol alone.');
   if (adapted.length) lines.push('', `Repainted in black or white to stay readable, not drawn that way by the site: ${adapted.join(', ')}.`);
   for (const note of r.notes ?? []) lines.push('', note);
@@ -45,7 +47,7 @@ for (const r of taken) {
 const body = [
   update
     ? 'A new look at the websites of brands already filed here. A brand whose site shows another logo gets it as a new version, and the files it had move to a version folder. A brand that lacked a shape its site has, most often the full logo, gets that shape.'
-    : `${names.length} ${names.length === 1 ? 'logo' : 'logos'} taken from the ${names.length === 1 ? "brand's own website" : "brands' own websites"} by \`scripts/acquire.mjs\`.`,
+    : `${names.length} ${names.length === 1 ? 'logo' : 'logos'} taken from the ${names.length === 1 ? "brand's own website" : "brands' own websites"} by \`scripts/acquire.mjs\`, or from a logo library when the website gives none.`,
   'Each picture shows the files on a light and on a dark page. Check that each one is the logo of the brand, whole and not cropped, before merging.',
   ...sections,
 ];
