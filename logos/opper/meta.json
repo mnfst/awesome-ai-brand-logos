@@ -25,6 +25,10 @@
     "lockup-light.svg": {
       "origin": "official",
       "source": "https://opper.ai/"
+    },
+    "mark-light.svg": {
+      "origin": "official",
+      "source": "Given by hand: the Opper logo kit (Symbol_Color=Gradient.svg)"
     }
   }
 }
