@@ -26,6 +26,11 @@
       "origin": "official",
       "source": "Given by hand: the LangChain brand assets kit (LangGraph_OSS Lockup_light.svg)"
     },
+    "mark-dark.svg": {
+      "origin": "official",
+      "source": "Given by hand: the LangChain brand assets kit (LangGraph_OSS Lockup_light.svg)",
+      "adapted": "The square symbol without its navy plate, which does not stand out on a dark page"
+    },
     "mark-light.svg": {
       "origin": "official",
       "source": "Given by hand: the LangChain brand assets kit (LangGraph_OSS Lockup_light.svg)",
@@ -36,6 +41,6 @@
     "on": "2026-12-30",
     "via": "press",
     "from": "https://www.langchain.com",
-    "hash": "166e5e82e264c8cb"
+    "hash": "c91aea8b3859cff0"
   }
 }
