@@ -634,6 +634,31 @@
     ]
   },
   {
+    "slug": "anonrouter",
+    "name": "AnonRouter",
+    "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
+    "website": "https://docs.anonrouter.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg"
+    },
+    "files": [
+      "mark-dark.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "anspire",
     "name": "Anspire",
     "category": "provider",
@@ -4467,6 +4492,33 @@
     ]
   },
   {
+    "slug": "hetzner",
+    "name": "Hetzner",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "website": "https://docs.hetzner.com",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "files": [
+      "lockup-light.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "higress",
     "name": "Higress",
     "category": "provider",
@@ -7074,6 +7126,31 @@
       "mark-light.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "nokeep",
+    "name": "nokeep",
+    "category": "app",
+    "categories": [
+      "app"
+    ],
+    "website": "https://nokeep.ai",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg"
+    },
+    "files": [
+      "mark-dark.svg",
+      "mark-light.svg"
     ]
   },
   {
@@ -9738,6 +9815,35 @@
       "mark-white.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "truefoundry",
+    "name": "TrueFoundry",
+    "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
+    "website": "https://truefoundry.com",
+    "aliases": [],
+    "version": 1,
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg",
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
+      "mark-dark.svg",
+      "mark-light.svg"
     ]
   },
   {
