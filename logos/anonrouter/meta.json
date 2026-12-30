@@ -1,0 +1,30 @@
+{
+  "slug": "anonrouter",
+  "name": "AnonRouter",
+  "category": "gateway",
+  "website": "https://docs.anonrouter.ai",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "from": "https://docs.anonrouter.ai/",
+    "hash": "55f7d414d3d1bbf6"
+  },
+  "files": {
+    "mark-dark.svg": {
+      "origin": "official",
+      "source": "https://docs.anonrouter.ai/icon.svg",
+      "adapted": "Repainted for a dark page from the logo the site shows on a light page"
+    },
+    "mark-light.svg": {
+      "origin": "official",
+      "source": "https://docs.anonrouter.ai/icon.svg"
+    }
+  }
+}
