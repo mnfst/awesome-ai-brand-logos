@@ -1,0 +1,45 @@
+{
+  "slug": "evroc",
+  "name": "evroc",
+  "category": "provider",
+  "website": "https://docs.evroc.com",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-29"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-29",
+    "from": "https://docs.evroc.com/",
+    "hash": "1018ea9e51e17692"
+  },
+  "files": {
+    "lockup-dark.svg": {
+      "origin": "official",
+      "source": "https://docs.evroc.com/_astro/evroc-logo-dark.D8kbwVmD.svg"
+    },
+    "lockup-light.svg": {
+      "origin": "official",
+      "source": "https://docs.evroc.com/_astro/evroc-logo-light.BB-Wb0fN.svg"
+    },
+    "mark-dark.svg": {
+      "origin": "official",
+      "source": "https://docs.evroc.com/_astro/evroc-logo-dark.D8kbwVmD.svg"
+    },
+    "mark-light.svg": {
+      "origin": "official",
+      "source": "https://docs.evroc.com/_astro/evroc-logo-light.BB-Wb0fN.svg"
+    },
+    "wordmark-dark.svg": {
+      "origin": "official",
+      "source": "https://docs.evroc.com/_astro/evroc-logo-dark.D8kbwVmD.svg"
+    },
+    "wordmark-light.svg": {
+      "origin": "official",
+      "source": "https://docs.evroc.com/_astro/evroc-logo-light.BB-Wb0fN.svg"
+    }
+  }
+}
