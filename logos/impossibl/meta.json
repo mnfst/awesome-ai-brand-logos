@@ -1,0 +1,43 @@
+{
+  "slug": "impossibl",
+  "name": "Impossibl",
+  "category": "gateway",
+  "website": "https://impossibl.com",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "press",
+    "from": "https://impossibl.com/brand",
+    "hash": "365e59b3418f70dd"
+  },
+  "files": {
+    "mark-dark.svg": {
+      "origin": "official",
+      "source": "https://impossibl.com/brand/impossibl-logo.svg?dpl=dpl_HgTdFSCptQjGvsZoB23Vc5G23oUh",
+      "library": "press page"
+    },
+    "mark-light.svg": {
+      "origin": "official",
+      "source": "https://impossibl.com/brand/impossibl-logo.svg?dpl=dpl_HgTdFSCptQjGvsZoB23Vc5G23oUh",
+      "library": "press page",
+      "adapted": "Repainted for a light page from the logo the library holds"
+    },
+    "wordmark-dark.svg": {
+      "origin": "official",
+      "source": "https://impossibl.com/brand/impossibl-brand-assets.zip (impossibl-wordmark-white.svg)",
+      "library": "press page"
+    },
+    "wordmark-light.svg": {
+      "origin": "official",
+      "source": "https://impossibl.com/brand/impossibl-brand-assets.zip (impossibl-wordmark-white.svg)",
+      "library": "press page"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "ornn",
+  "name": "Ornn",
+  "category": "provider",
+  "website": "https://ornn.com",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "site",
+    "from": "https://ornn.com/",
+    "hash": "d346dc7559ef95ac"
+  },
+  "files": {
+    "lockup-dark.svg": {
+      "origin": "official",
+      "source": "https://framerusercontent.com/images/03oFiNBmjxZUCJUeoGoYMDbZM.svg?width=99&height=22",
+      "adapted": "Repainted for a dark page from the logo the site shows on a light page"
+    },
+    "lockup-light.svg": {
+      "origin": "official",
+      "source": "https://framerusercontent.com/images/03oFiNBmjxZUCJUeoGoYMDbZM.svg?width=99&height=22"
+    }
+  }
+}

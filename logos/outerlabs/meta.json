@@ -1,0 +1,26 @@
+{
+  "slug": "outerlabs",
+  "name": "Outer Labs",
+  "category": "provider",
+  "website": "https://outerlabs.ai",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "site",
+    "from": "https://outerlabs.ai/",
+    "hash": "31623b280d16f185"
+  },
+  "files": {
+    "mark-light.svg": {
+      "origin": "official",
+      "source": "https://outerlabs.ai/"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "amd",
+  "name": "AMD Token Factory (China)",
+  "category": "provider",
+  "website": "https://developer.amd.com.cn",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "library",
+    "from": "https://thesvg.org/icon/amd",
+    "hash": "a8b71ceb36f4f3e9"
+  },
+  "files": {
+    "lockup-light.svg": {
+      "origin": "library",
+      "source": "https://thesvg.org/icon/amd",
+      "library": "thesvg.org"
+    },
+    "mark-dark.svg": {
+      "origin": "library",
+      "source": "https://dashboardicons.com/icons/amd",
+      "library": "dashboardicons.com",
+      "adapted": "Repainted for a dark page from the logo the library holds"
+    },
+    "mark-light.svg": {
+      "origin": "library",
+      "source": "https://dashboardicons.com/icons/amd",
+      "library": "dashboardicons.com"
+    }
+  }
+}

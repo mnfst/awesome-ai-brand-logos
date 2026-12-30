@@ -1,0 +1,31 @@
+{
+  "slug": "munito-eu",
+  "name": "Munito AI (EU)",
+  "category": "provider",
+  "website": "https://docs.munito.ai",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "site",
+    "from": "https://docs.munito.ai/",
+    "hash": "74da499f4b8a2ff1"
+  },
+  "files": {
+    "mark-dark.svg": {
+      "origin": "official",
+      "source": "https://docs.munito.ai/favicon.svg?v=20261008-lime",
+      "adapted": "Repainted for a dark page from the logo the site shows on a light page"
+    },
+    "mark-light.svg": {
+      "origin": "official",
+      "source": "https://docs.munito.ai/favicon.svg?v=20261008-lime"
+    }
+  }
+}

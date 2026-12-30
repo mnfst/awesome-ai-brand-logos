@@ -1,0 +1,31 @@
+{
+  "slug": "atria",
+  "name": "Atria",
+  "category": "app",
+  "website": "https://atria-asi.ai",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "manual",
+    "from": "https://atria-asi.ai",
+    "hash": "32fdc1ef1264f833"
+  },
+  "files": {
+    "lockup-dark.svg": {
+      "origin": "official",
+      "source": "Given by hand: a drawing of the logo shown on https://atria-asi.ai, which publishes it as a PNG only",
+      "adapted": "Repainted in white for a dark page"
+    },
+    "lockup-light.svg": {
+      "origin": "official",
+      "source": "Given by hand: a drawing of the logo shown on https://atria-asi.ai, which publishes it as a PNG only"
+    }
+  }
+}

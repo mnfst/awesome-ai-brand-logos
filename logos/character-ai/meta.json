@@ -1,0 +1,33 @@
+{
+  "slug": "character-ai",
+  "name": "Character.AI",
+  "category": "app",
+  "website": "https://character.ai",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "library",
+    "from": "https://thesvg.org/icon/character-ai",
+    "hash": "e8d4304ffa6dfa9b"
+  },
+  "files": {
+    "lockup-dark.svg": {
+      "origin": "library",
+      "source": "https://thesvg.org/icon/character-ai",
+      "library": "thesvg.org",
+      "adapted": "Repainted for a dark page from the logo the library holds"
+    },
+    "lockup-light.svg": {
+      "origin": "library",
+      "source": "https://thesvg.org/icon/character-ai",
+      "library": "thesvg.org"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "artificial-analysis",
+  "name": "Artificial Analysis",
+  "category": "app",
+  "website": "https://artificialanalysis.ai",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "site",
+    "from": "https://artificialanalysis.ai/",
+    "hash": "f4fe2ccc4cd96dab"
+  },
+  "files": {
+    "mark-dark.svg": {
+      "origin": "official",
+      "source": "https://artificialanalysis.ai/"
+    },
+    "mark-light.svg": {
+      "origin": "official",
+      "source": "https://artificialanalysis.ai/",
+      "adapted": "Repainted for a light page from the logo the site shows on a dark page"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "oci",
+  "name": "OCI Generative AI",
+  "category": "provider",
+  "website": "https://docs.oracle.com",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "library",
+    "from": "https://thesvg.org/icon/oracle",
+    "hash": "4709f931d7142e12"
+  },
+  "files": {
+    "lockup-light.svg": {
+      "origin": "library",
+      "source": "https://thesvg.org/icon/oracle",
+      "library": "thesvg.org"
+    }
+  }
+}

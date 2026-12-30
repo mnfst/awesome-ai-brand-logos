@@ -1,0 +1,26 @@
+{
+  "slug": "fastrouter",
+  "name": "FastRouter",
+  "category": "gateway",
+  "website": "https://fastrouter.ai",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "site",
+    "from": "https://fastrouter.ai/",
+    "hash": "e4ed8da60a9ebe0d"
+  },
+  "files": {
+    "mark-light.svg": {
+      "origin": "official",
+      "source": "https://fastrouter.ai/images/homepage/fastrouter-logo.svg"
+    }
+  }
+}

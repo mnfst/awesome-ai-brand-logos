@@ -1,0 +1,30 @@
+{
+  "slug": "lithosai",
+  "name": "LithosAI",
+  "category": "provider",
+  "website": "https://docs.lithosai.com",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "site",
+    "from": "https://docs.lithosai.com/",
+    "hash": "40dbdd03cc866e2d"
+  },
+  "files": {
+    "lockup-dark.svg": {
+      "origin": "official",
+      "source": "https://mintcdn.com/lithos-ai/jfdmtlCQrjXk1oQM/logo/dark.svg?fit=max&auto=format&n=jfdmtlCQrjXk1oQM&q=85&s=3cce09576c39e14e2653c46804e449d3"
+    },
+    "lockup-light.svg": {
+      "origin": "official",
+      "source": "https://mintcdn.com/lithos-ai/jfdmtlCQrjXk1oQM/logo/light.svg?fit=max&auto=format&n=jfdmtlCQrjXk1oQM&q=85&s=494513779207d768a0f79c301420c2af"
+    }
+  }
+}
