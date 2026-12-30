@@ -86,17 +86,16 @@ const capture = async (browser, bench, brand, scheme) => {
     const github = await page.evaluate(() => {
       const skip = ['sponsors', 'features', 'login', 'about', 'marketplace', 'apps', 'topics', 'search', 'enterprise', 'pricing', 'join', 'signup'];
       for (const a of document.querySelectorAll('a[href*="github.com/"]')) {
-        const m = /github\.com\/(?:orgs\/)?([A-Za-z0-9-]+)(?:[/?#]|$)/.exec(a.href);
+        const m = /^https?:\/\/(?:www\.)?github\.com\/(?:orgs\/)?([A-Za-z0-9-]+)(?:[/?#]|$)/.exec(a.href);
         if (m && !skip.includes(m[1].toLowerCase())) return m[1];
       }
       return null;
     }).catch(() => null);
     if (!found.ok) return { ...found, github };
-    if (!found.ok) return found;
     for (const piece of found.pieces) if (piece.kind === 'file') piece.markup = await fetchSvg(context, piece.url);
     const kind = await pageBeside(page, found.pieces[0].box);
     const cut = await bench.evaluate(cutLogo, found.pieces);
-    if (!cut.ok) return cut;
+    if (!cut.ok) return { ...cut, github };
     let favicon = null;
     if (found.favicon) {
       try {
@@ -205,7 +204,9 @@ const acquire = async (browser, bench, brand) => {
       };
     }
     if (!picked.mark && main.favicon?.markup) {
-      picked.mark = { light: null, dark: null, any: main.favicon.markup, origin: 'official', source: () => main.favicon.url };
+      // A favicon drawn on its own plate reads on any page: it is filed as it is, never repainted.
+      const plated = await bench.evaluate(hasBackdrop, main.favicon.markup).catch(() => false) ? main.favicon.markup : null;
+      picked.mark = { light: plated, dark: plated, any: main.favicon.markup, origin: 'official', source: () => main.favicon.url };
       markFromFavicon = true;
     }
   }

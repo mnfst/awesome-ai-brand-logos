@@ -74,20 +74,24 @@ const NOT_A_LOGO = /(^|[\/_.-])(vite|react|next|vercel|nuxt|svelte|vue|angular|g
 const github = async (brand) => {
   const token = process.env.GITHUB_TOKEN;
   if (!token || !/^[A-Za-z0-9-]+$/.test(brand.github ?? '')) return [];
-  const res = await fetch(`https://api.github.com/search/code?per_page=30&q=${encodeURIComponent(`org:${brand.github} extension:svg logo`)}`, {
-    headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'User-Agent': UA }, signal: AbortSignal.timeout(20000),
-  });
-  if (!res.ok) return [];
   const key = brand.name.toLowerCase().replace(/\(.*?\)/g, '').replace(/[^a-z0-9]/g, '');
+  // Two searches: files that say "logo", and files named after the brand ("acme-monogram.svg").
+  const found = new Map();
+  for (const word of ['logo', `filename:${key}`]) {
+    const res = await fetch(`https://api.github.com/search/code?per_page=30&q=${encodeURIComponent(`org:${brand.github} extension:svg ${word}`)}`, {
+      headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'User-Agent': UA }, signal: AbortSignal.timeout(20000),
+    }).catch(() => null);
+    if (res?.ok) for (const i of (await res.json()).items ?? []) found.set(i.html_url, i);
+  }
   // A brand's repositories also hold the logos of its customers and partners. A file counts only
   // when its name says nothing but "logo" and the like, or names the brand itself.
-  const GENERIC = /logo|wordmark|lockup|brandmark|brand|mark|symbol|full|horizontal|vertical|primary|main|dark|light|black|white|color|colour|mono|transparent|rgb|svg|\d+/g;
+  const GENERIC = /logo|wordmark|lockup|brandmark|brand|monogram|mark|symbol|blue|green|red|orange|purple|full|horizontal|vertical|primary|main|dark|light|black|white|color|colour|mono|transparent|rgb|svg|\d+/g;
   const ownLogo = (name) => {
     const rest = name.toLowerCase().replace(/\.svg$/, '').replace(GENERIC, '').replace(/[^a-z0-9]/g, '');
     return rest === '' || rest === key || (key.length >= 4 && rest.replace(key, '') === '');
   };
-  const items = ((await res.json()).items ?? [])
-    .filter((i) => /logo|wordmark|lockup|brand/i.test(i.name) && !NOT_A_LOGO.test(i.path) && ownLogo(i.name))
+  const items = [...found.values()]
+    .filter((i) => /logo|wordmark|lockup|brand|monogram/i.test(i.name) && !NOT_A_LOGO.test(i.path) && ownLogo(i.name))
     // A file named after the brand first, then the shortest path: the logo of the docs, not of a sample.
     .sort((a, b) => Number(b.name.toLowerCase().replace(/[^a-z0-9]/g, '').includes(key)) - Number(a.name.toLowerCase().replace(/[^a-z0-9]/g, '').includes(key)) || a.path.length - b.path.length)
     .slice(0, 6);
@@ -96,7 +100,8 @@ const github = async (brand) => {
     const markup = await get(`https://raw.githubusercontent.com/${item.repository.full_name}/HEAD/${item.path.split('/').map(encodeURIComponent).join('/')}`);
     // "white" in the name is the logo for a dark page, "black" the one for a light page.
     const page_kind = /white/i.test(item.name) ? 'dark' : /black/i.test(item.name) ? 'light' : undefined;
-    if (isSvg(markup)) out.push({ library: `GitHub of ${brand.name}`, page: item.html_url, licence: null, markup: clean(markup), origin: 'official', page_kind });
+    const shape = /monogram|symbol|brandmark/i.test(item.name) ? 'mark' : undefined;
+    if (isSvg(markup)) out.push({ shape, library: `GitHub of ${brand.name}`, page: item.html_url, licence: null, markup: clean(markup), origin: 'official', page_kind });
   }
   return out;
 };
