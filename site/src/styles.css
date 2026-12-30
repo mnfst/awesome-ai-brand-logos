@@ -318,7 +318,7 @@ code, pre { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; }
 @media (pointer: coarse) { .pad { display: block; } .game-hint { display: none; } .game-quit { left: 50%; translate: -50%; font-size: 0; } .game-quit::after { content: 'QUIT'; font-size: 22px; } }
 .game-end { position: absolute; inset: 0; z-index: 5; display: grid; place-content: center; justify-items: center; gap: 14px; text-align: center; background: repeating-conic-gradient(#0b0620 0 25%, #120a2e 0 50%) 0 0 / 8px 8px; color: #fff; cursor: auto; padding: 20px; text-shadow: 3px 3px 0 #000; overflow: auto; }
 .arcade { margin: 0; animation: pop .4s steps(5); }
-.arcade img { display: block; height: min(50vh, 52vw); image-rendering: pixelated; transition: height .3s steps(5); }
+.arcade img { display: block; height: min(40vh, 48vw); image-rendering: pixelated; transition: height .3s steps(5); }
 .is-board .arcade img { height: min(20vh, 24vw); }
 .is-board .end-score { display: none; }
 .board-title { color: #46e0d0; font-size: clamp(30px, 5vh, 52px) !important; letter-spacing: .08em; }
