@@ -13,19 +13,27 @@
   ],
   "taken": {
     "on": "2026-12-30",
-    "via": "site",
+    "via": "press",
     "from": "https://weflayr.com/",
-    "hash": "26b6099161b6096d"
+    "hash": "782649e541449647"
   },
   "files": {
     "lockup-dark.svg": {
       "origin": "official",
-      "source": "https://weflayr.com/",
-      "adapted": "Repainted for a dark page from the logo the site shows on a light page"
+      "source": "Given by hand: the Weflayr logo kit (logo-dark-mode.svg)"
     },
     "lockup-light.svg": {
       "origin": "official",
-      "source": "https://weflayr.com/"
+      "source": "Given by hand: the Weflayr logo kit (logo-light-mode.svg)"
+    },
+    "mark-dark.svg": {
+      "origin": "official",
+      "source": "Given by hand: the Weflayr logo kit (weflayr-symbol.svg)",
+      "adapted": "Painted in the cream of logo-dark-mode.svg for a dark page"
+    },
+    "mark-light.svg": {
+      "origin": "official",
+      "source": "Given by hand: the Weflayr logo kit (weflayr-symbol.svg)"
     }
   }
 }
