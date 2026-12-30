@@ -1,0 +1,30 @@
+{
+  "slug": "opper",
+  "name": "Opper",
+  "category": "gateway",
+  "website": "https://opper.ai",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "site",
+    "from": "https://opper.ai/",
+    "hash": "8cf27b1af569613a"
+  },
+  "files": {
+    "lockup-dark.svg": {
+      "origin": "official",
+      "source": "https://opper.ai/"
+    },
+    "lockup-light.svg": {
+      "origin": "official",
+      "source": "https://opper.ai/"
+    }
+  }
+}
