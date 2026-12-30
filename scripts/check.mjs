@@ -80,9 +80,11 @@ for (const slug of wanted) {
       if (!n || Number(n) >= meta.version) problems.push(`${slug}/${entry.name}: only folders of earlier versions (v1, v2…) belong here`);
       else for (const old of await readdir(new URL(`${entry.name}/`, dir))) {
         if (FILE.test(old)) await checkSvg(slug, new URL(`${entry.name}/`, dir), old);
+        else if (old.endsWith('.png') && FILE.test(old.replace(/\.png$/, '.svg'))) continue; // drawn from the SVG by build-png.mjs
         else problems.push(`${slug}/${entry.name}/${old}: unexpected file`);
       }
     } else if (entry.name.endsWith('.svg')) onDisk.push(entry.name);
+    else if (entry.name.endsWith('.png') && FILE.test(entry.name.replace(/\.png$/, '.svg'))) continue; // drawn from the SVG by build-png.mjs
     else if (entry.name !== 'meta.json') problems.push(`${slug}/${entry.name}: unexpected file`);
   }
   onDisk.sort();

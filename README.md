@@ -13,6 +13,9 @@ https://cdn.jsdelivr.net/gh/mnfst/awesome-llm-provider-logos@1/logos/openai/mark
 
 The path is `logos/<brand>/<shape>-<page>.svg`.
 
+Every SVG has a PNG at the same path, ending in `.png`: transparent background, 256 px high
+and at most 1024 px wide.
+
 | Shape      | What it is                                  |
 | ---------- | ------------------------------------------- |
 | `mark`     | The symbol alone                            |

@@ -1,6 +1,6 @@
 name: Publish
 
-# After every change to the logos on main: rebuilds index.json and the README grid, tags a
+# After every change to the logos on main: draws the PNG files, rebuilds index.json and the README grid, tags a
 # release so that the @1 address of the CDN serves the change, then tells the registry which
 # brands are live.
 on:
@@ -30,14 +30,23 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Rebuild index.json and the README grid
+      - name: Install the browser that draws the PNG files
         run: |
+          npm ci
+          npx playwright install --with-deps chromium
+      - name: Rebuild the PNG files, index.json and the README grid
+        run: |
+          last=$(git tag --list 'v1.*' --sort=-v:refname | head -1)
+          changed=""
+          if [ -n "$last" ]; then changed=$(git diff --name-only --diff-filter=AM "$last" HEAD -- 'logos/**/*.svg'); fi
+          node scripts/build-png.mjs $changed
+          git add logos
           node scripts/build-index.mjs
           node scripts/build-readme.mjs
-          if ! git diff --quiet; then
+          if ! git diff --quiet HEAD; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -q -am "chore: rebuild index.json and the README grid"
+            git commit -q -am "chore: rebuild the PNG files, index.json and the README grid"
             git push -q origin HEAD:main
           fi
       - name: Tag a release when the logos changed
