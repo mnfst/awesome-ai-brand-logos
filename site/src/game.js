@@ -2,7 +2,6 @@
 // Keyboard only, like a console. The background and the porter are drawn pixel by pixel here, there is no image file.
 import { CATEGORIES, short } from '/assets/shared.mjs';
 
-const WORD = { lab: 'labs', provider: 'providers', gateway: 'gateways', model: 'models', agent: 'agents', app: 'apps' };
 const BAYER = [[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]];
 const SKIES = {
   light: { sky: ['#2f5fd0', '#4f8df0', '#7fc3ff', '#b9e6ff', '#ffeec2', '#ffc98a'], sun: ['#fffbe0', '#ffd866'], far: ['#86bfae', '#5f9f98'], near: ['#46a874', '#2f7f5c'], ground: ['#2f7f5c', '#1f5a44'], cloud: ['#ffffff', '#cfe9ff'], stars: false },
@@ -139,7 +138,7 @@ export function start({ brands, base }) {
   function newOrder() {
     state.cat = pick(cats.filter((id) => id !== state.cat));
     state.orderIn = 13;
-    order.textContent = `CATCH THE ${WORD[state.cat].toUpperCase()}`;
+    order.innerHTML = `CATCH <u>ONLY</u> THE <b>${state.cat.toUpperCase()}</b> LOGOS`;
     order.classList.remove('is-new');
     void order.offsetWidth;
     order.classList.add('is-new');
