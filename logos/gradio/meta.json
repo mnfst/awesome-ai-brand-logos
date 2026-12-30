@@ -13,6 +13,14 @@
     }
   ],
   "files": {
+    "lockup-dark.svg": {
+      "origin": "official",
+      "source": "https://gradio.app/_app/immutable/assets/gradiodark.CbgYRzQH.svg"
+    },
+    "lockup-light.svg": {
+      "origin": "official",
+      "source": "https://gradio.app/_app/immutable/assets/gradio.CHB5adID.svg"
+    },
     "mark-black.svg": {
       "origin": "lobe-icons",
       "license": "MIT",
