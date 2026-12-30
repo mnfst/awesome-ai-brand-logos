@@ -286,13 +286,6 @@ code, pre { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; }
 .rain { position: fixed; top: -40px; z-index: 90; width: 28px; pointer-events: none; animation: rain linear forwards; }
 @keyframes rain { to { translate: 0 110vh; rotate: 40deg; } }
 
-/* Pack options */
-.sheet { border: 0; padding: 22px; width: min(420px, calc(100% - 24px)); background: var(--panel); color: var(--ink); border-radius: 20px; box-shadow: 0 0 0 4px var(--line), 0 10px 0 0 var(--edge), 0 10px 0 4px var(--line); }
-.sheet::backdrop { background: rgb(27 17 64 / .6); }
-.sheet h2 { font: 400 33px var(--pixel); margin: 0 0 4px; }
-.sheet fieldset { border: 0; padding: 0; margin: 16px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
-.sheet legend { font: 400 18px var(--pixel); text-transform: uppercase; margin-bottom: 8px; color: var(--muted); }
-.sheet-actions { display: flex; justify-content: flex-end; gap: 12px; margin: 24px 0 4px; }
 
 /* The hidden game: everything sits on a grid of --u screen pixels */
 .game, .gameover, .game-end { font-weight: 400; }

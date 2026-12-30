@@ -221,7 +221,6 @@ if (page === 'list') {
     visible.forEach((b, n) => { tiles.get(b.slug).style.order = q ? n : ''; });
     $('#result').textContent = `${visible.length} logo${visible.length === 1 ? '' : 's'}`;
     document.getElementById('suggest').hidden = !visible.length;
-    $('#zip-filter').hidden = !visible.length;
     const none = !visible.length;
     $('#empty').hidden = !none;
     if (none) {
@@ -281,23 +280,6 @@ if (page === 'list') {
     const step = { ArrowRight: 1, ArrowLeft: -1, ArrowDown: columns, ArrowUp: -columns }[event.key];
     const next = shown[shown.indexOf(here) + step];
     if (next) { event.preventDefault(); next.focus(); }
-  });
-
-  // The pack of the logos the filter shows.
-  const sheet = $('#zip-options');
-  $('#zip-filter').addEventListener('click', () => {
-    $('#zip-what').textContent = `${visible.length} brand${visible.length === 1 ? '' : 's'}, as the search and the filters show them.`;
-    sheet.returnValue = '';
-    sheet.showModal();
-  });
-  sheet.addEventListener('close', () => {
-    if (sheet.returnValue !== 'go') return;
-    const form = new FormData($('form', sheet));
-    const options = { svg: form.has('svg'), png: form.has('png'), light: form.has('light'), dark: form.has('dark'), shape: form.get('shape') };
-    if (!options.svg && !options.png) return toast('Pick SVG or PNG');
-    const entries = visible.flatMap((b) => brandFiles(b, options));
-    if (!entries.length) return toast('Nothing to download with these choices');
-    zip(entries, `ai-brand-logos-${state.cat ? categoryOf(state.cat).path : 'pack'}.zip`, $('#zip-filter'));
   });
 
   // ---------- The brand panel ----------

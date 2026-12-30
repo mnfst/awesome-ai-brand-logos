@@ -168,8 +168,6 @@ function listPage(category) {
     </div>
     <div class="actions">
       <span class="result" id="result" aria-live="polite">${shown.length} logos</span>
-      <button class="btn" type="button" id="zip-filter">Download these (.zip)</button>
-      <a class="btn btn-ghost" href="https://github.com/${REPO}/archive/refs/heads/main.zip" data-score>Download everything</a>
     </div>
   </div>
   <div class="related" id="related" hidden></div>
@@ -181,26 +179,7 @@ function listPage(category) {
     <p class="empty-title">No logo here yet</p>
     <p>Nothing matches <strong id="empty-q"></strong>. <a id="empty-ask" href="${issueUrl('Logo wanted: ')}" rel="noopener">Ask for this logo</a> and it joins the queue.</p>
   </div>
-</main>
-<dialog class="sheet" id="zip-options" aria-labelledby="zip-title">
-  <form method="dialog">
-    <h2 id="zip-title">Download a pack</h2>
-    <p id="zip-what"></p>
-    <fieldset><legend>Format</legend>
-      <label class="check"><input type="checkbox" name="svg" checked> <span>SVG</span></label>
-      <label class="check"><input type="checkbox" name="png"> <span>PNG</span></label>
-    </fieldset>
-    <fieldset><legend>Page</legend>
-      <label class="check"><input type="checkbox" name="light" checked> <span>Light</span></label>
-      <label class="check"><input type="checkbox" name="dark" checked> <span>Dark</span></label>
-    </fieldset>
-    <fieldset><legend>Shape</legend>
-      <label class="check"><input type="radio" name="shape" value="all" checked> <span>Every shape</span></label>
-      <label class="check"><input type="radio" name="shape" value="mark"> <span>Symbol only</span></label>
-    </fieldset>
-    <p class="sheet-actions"><button class="btn btn-ghost" value="cancel">Cancel</button> <button class="btn btn-main" value="go" id="zip-go">Download</button></p>
-  </form>
-</dialog>`;
+</main>`;
   return page({
     path: cat ? `/${cat.path}/` : '/',
     title: cat ? `${cat.title}: ${shown.length} AI brand logos in SVG and PNG | ${NAME}` : `${NAME}: ${brands.length} AI logos in SVG and PNG, light and dark`,
