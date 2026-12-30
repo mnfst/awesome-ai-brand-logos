@@ -25,6 +25,15 @@
     "lockup-light.svg": {
       "origin": "official",
       "source": "https://docs.zeldoc.ai/img/logo-dark.svg"
+    },
+    "mark-dark.svg": {
+      "origin": "official",
+      "source": "Given by hand: zeldoc.svg, the symbol of the Zeldoc logo",
+      "adapted": "Painted white for a dark page, as the full logo is"
+    },
+    "mark-light.svg": {
+      "origin": "official",
+      "source": "Given by hand: zeldoc.svg, the symbol of the Zeldoc logo"
     }
   }
 }
