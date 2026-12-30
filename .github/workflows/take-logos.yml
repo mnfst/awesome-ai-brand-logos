@@ -61,6 +61,8 @@ jobs:
           BRANDFETCH_API_KEY: ${{ secrets.BRANDFETCH_API_KEY }}
           BRANDFETCH_CLIENT_ID: ${{ secrets.BRANDFETCH_CLIENT_ID }}
           BRANDFETCH_MAX: '3'
+          # Reads the logo files of the brand's own GitHub organisation.
+          GITHUB_TOKEN: ${{ github.token }}
         run: node scripts/acquire.mjs --queue "$RUNNER_TEMP/queue.json" --report "$RUNNER_TEMP/report.json"
       - name: Check the logos taken
         if: steps.queue.outputs.count != '0'

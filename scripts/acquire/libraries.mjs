@@ -1,6 +1,8 @@
 // Looks for a brand's logo in public logo libraries, for the brands whose own website gives no
 // clean SVG. Every answer is a candidate: the pull request shows it, and a person accepts it.
+//   The brand's GitHub   the logo files of the organisation its website links to
 //   Wikimedia Commons    full logos, by file title
+//   Lobe Icons           symbols and names, by slug (npm package @lobehub/icons-static-svg, MIT)
 //   thesvg.org           symbols, by slug (npm package @thesvg/static, MIT)
 //   dashboardicons.com   symbols, by slug (github homarr-labs/dashboard-icons)
 // svgrepo.com is left out on purpose: it holds many logos that are not the brand's.
@@ -62,10 +64,59 @@ const bySlug = (library, pageOf, fileOf) => async (brand) => {
 const thesvg = bySlug('thesvg.org', (k) => `https://thesvg.org/icon/${k}`, (k) => `https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/${k}/default.svg`);
 const dashboardIcons = bySlug('dashboardicons.com', (k) => `https://dashboardicons.com/icons/${k}`, (k) => `https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/${k}.svg`);
 
+// The brand's own GitHub organisation, when its website links to one: brands keep their logo in
+// the docs or the README of their repositories. GITHUB_TOKEN turns this on (the code search of
+// GitHub answers signed-in requests only).
+const NOT_A_LOGO = /(^|[\/_.-])(vite|react|next|vercel|nuxt|svelte|vue|angular|github|discord|twitter|slack|npm|docker|badge|icon-|arrow|check|star)([\/_.-]|$)/i;
+const github = async (brand) => {
+  const token = process.env.GITHUB_TOKEN;
+  if (!token || !/^[A-Za-z0-9-]+$/.test(brand.github ?? '')) return [];
+  const res = await fetch(`https://api.github.com/search/code?per_page=30&q=${encodeURIComponent(`org:${brand.github} extension:svg logo`)}`, {
+    headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'User-Agent': UA }, signal: AbortSignal.timeout(20000),
+  });
+  if (!res.ok) return [];
+  const key = brand.name.toLowerCase().replace(/\(.*?\)/g, '').replace(/[^a-z0-9]/g, '');
+  // A brand's repositories also hold the logos of its customers and partners. A file counts only
+  // when its name says nothing but "logo" and the like, or names the brand itself.
+  const GENERIC = /logo|wordmark|lockup|brandmark|brand|mark|symbol|full|horizontal|vertical|primary|main|dark|light|black|white|color|colour|mono|transparent|rgb|svg|\d+/g;
+  const ownLogo = (name) => {
+    const rest = name.toLowerCase().replace(/\.svg$/, '').replace(GENERIC, '').replace(/[^a-z0-9]/g, '');
+    return rest === '' || rest === key || (key.length >= 4 && rest.replace(key, '') === '');
+  };
+  const items = ((await res.json()).items ?? [])
+    .filter((i) => /logo|wordmark|lockup|brand/i.test(i.name) && !NOT_A_LOGO.test(i.path) && ownLogo(i.name))
+    // A file named after the brand first, then the shortest path: the logo of the docs, not of a sample.
+    .sort((a, b) => Number(b.name.toLowerCase().replace(/[^a-z0-9]/g, '').includes(key)) - Number(a.name.toLowerCase().replace(/[^a-z0-9]/g, '').includes(key)) || a.path.length - b.path.length)
+    .slice(0, 6);
+  const out = [];
+  for (const item of items) {
+    const markup = await get(`https://raw.githubusercontent.com/${item.repository.full_name}/HEAD/${item.path.split('/').map(encodeURIComponent).join('/')}`);
+    // "white" in the name is the logo for a dark page, "black" the one for a light page.
+    const page_kind = /white/i.test(item.name) ? 'dark' : /black/i.test(item.name) ? 'light' : undefined;
+    if (isSvg(markup)) out.push({ library: `GitHub of ${brand.name}`, page: item.html_url, licence: null, markup: clean(markup), origin: 'official', page_kind });
+  }
+  return out;
+};
+
+// Lobe Icons files a brand as <slug>-color.svg or <slug>.svg (the symbol) and <slug>-text.svg (the
+// name alone). It never holds a full logo.
+const LOBE = 'https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons';
+const lobeIcons = async (brand) => {
+  for (const key of keys(brand)) {
+    const mark = (await get(`${LOBE}/${key}-color.svg`)) ?? (await get(`${LOBE}/${key}.svg`));
+    if (!isSvg(mark)) continue;
+    const out = [{ library: 'Lobe Icons', page: `https://lobehub.com/icons/${key}`, licence: 'MIT', markup: clean(mark), shape: 'mark' }];
+    const text = await get(`${LOBE}/${key}-text.svg`);
+    if (isSvg(text)) out.push({ library: 'Lobe Icons', page: `https://lobehub.com/icons/${key}`, licence: 'MIT', markup: clean(text), shape: 'wordmark' });
+    return out;
+  }
+  return [];
+};
+
 // Every candidate, the most trusted library first. A library that fails is skipped.
 export const lookup = async (brand) => {
   const out = [];
-  for (const source of [commons, thesvg, dashboardIcons]) {
+  for (const source of [github, commons, lobeIcons, thesvg, dashboardIcons]) {
     try { out.push(...(await source(brand))); } catch (e) { /* skipped */ }
   }
   return out;

@@ -81,6 +81,16 @@ const capture = async (browser, bench, brand, scheme) => {
     await page.waitForTimeout(700);
     const key = brand.name.toLowerCase().replace(/\(.*\)/, '').replace(/[^a-z0-9]/g, '');
     const found = await page.evaluate(findLogo, key);
+    // The GitHub organisation the site links to, if any: its repositories often hold the logo.
+    const github = await page.evaluate(() => {
+      const skip = ['sponsors', 'features', 'login', 'about', 'marketplace', 'apps', 'topics', 'search', 'enterprise', 'pricing', 'join', 'signup'];
+      for (const a of document.querySelectorAll('a[href*="github.com/"]')) {
+        const m = /github\.com\/(?:orgs\/)?([A-Za-z0-9-]+)(?:[/?#]|$)/.exec(a.href);
+        if (m && !skip.includes(m[1].toLowerCase())) return m[1];
+      }
+      return null;
+    }).catch(() => null);
+    if (!found.ok) return { ...found, github };
     if (!found.ok) return found;
     for (const piece of found.pieces) if (piece.kind === 'file') piece.markup = await fetchSvg(context, piece.url);
     const kind = await pageBeside(page, found.pieces[0].box);
@@ -94,7 +104,7 @@ const capture = async (browser, bench, brand, scheme) => {
         if (one.ok) favicon = { markup: one.shapes.mark ?? null, url: found.favicon };
       } catch (e) { /* a favicon that cannot be read is not a reason to refuse the logo */ }
     }
-    return { ok: true, kind, shapes: cut.shapes, nameAsText: found.nameAsText, favicon, source: page.url(), files: found.pieces.filter((p) => p.kind === 'file').map((p) => p.url) };
+    return { ok: true, kind, github, shapes: cut.shapes, nameAsText: found.nameAsText, favicon, source: page.url(), files: found.pieces.filter((p) => p.kind === 'file').map((p) => p.url) };
   } finally {
     await context.close();
   }
@@ -111,6 +121,7 @@ const acquire = async (browser, bench, brand) => {
   else for (const scheme of ['light', 'dark']) {
     try {
       const shot = await capture(browser, bench, brand, scheme);
+      if (shot.github) brand = { ...brand, github: shot.github };
       if (shot.ok) shots.push(shot);
       else refusal ??= shot.reason;
     } catch (e) {
@@ -152,15 +163,17 @@ const acquire = async (browser, bench, brand) => {
     for (const candidate of candidates) {
       const cut = await bench.evaluate(cutLogo, [{ markup: candidate.markup, box: { x: 0, y: 0, w: 400, h: 400 } }]).catch(() => null);
       if (!cut?.ok) continue;
-      const shape = cut.shapes.lockup ? 'lockup' : 'mark';
+      const whole = cut.shapes.lockup ? 'lockup' : 'mark';
+      // A library that says what a file is knows better than its proportions.
+      const shape = candidate.shape ?? whole;
       // A library that holds the logo of each kind of page gives both.
       if (picked[shape]?.library === candidate.library && candidate.page_kind && !picked[shape][candidate.page_kind]) {
-        picked[shape][candidate.page_kind] = cut.shapes[shape];
+        picked[shape][candidate.page_kind] = cut.shapes[whole];
         continue;
       }
       if (picked[shape]) continue;
-      picked[shape] = { light: null, dark: null, any: cut.shapes[shape], origin: 'library', library: candidate.library, licence: candidate.licence, source: () => candidate.page };
-      if (candidate.page_kind) picked[shape][candidate.page_kind] = cut.shapes[shape];
+      picked[shape] = { light: null, dark: null, any: cut.shapes[whole], origin: candidate.origin ?? 'library', library: candidate.library, licence: candidate.licence, source: () => candidate.page };
+      if (candidate.page_kind) picked[shape][candidate.page_kind] = cut.shapes[whole];
       fromLibraries.push({ shape, library: candidate.library, page: candidate.page, licence: candidate.licence });
     }
   };
