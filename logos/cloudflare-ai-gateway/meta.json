@@ -14,38 +14,32 @@
   "taken": {
     "on": "2026-12-30",
     "via": "site",
-    "from": "https://developers.cloudflare.com/",
-    "hash": "3456675495c58a2a"
+    "from": "https://developers.cloudflare.com/ai-gateway/",
+    "hash": "b6bfa667c1ebba0d"
   },
   "files": {
     "lockup-dark.svg": {
-      "origin": "library",
-      "source": "https://thesvg.org/icon/cloudflare",
-      "library": "thesvg.org"
+      "origin": "official",
+      "source": "Given by hand: Cloudflare_Logo.svg, the stacked logo of Cloudflare, also shown on https://brandfetch.com/cloudflare.com",
+      "adapted": "The white plate behind the cloud is removed, so the page shows through. The name is painted white for a dark page"
     },
     "lockup-light.svg": {
-      "origin": "library",
-      "source": "https://thesvg.org/icon/cloudflare",
-      "library": "thesvg.org",
-      "adapted": "Repainted for a light page from the logo the library holds"
+      "origin": "official",
+      "source": "Given by hand: Cloudflare_Logo.svg, the stacked logo of Cloudflare, also shown on https://brandfetch.com/cloudflare.com",
+      "adapted": "The white plate behind the cloud is removed, so the page shows through"
     },
     "mark-light.svg": {
       "origin": "official",
-      "source": "https://github.com/cloudflare/InstantPlugin/blob/6ad65d25cf99d64068c01a8bf76f03e8fef61928/app/assets/logo.svg",
-      "library": "GitHub of Cloudflare AI Gateway"
+      "source": "https://developers.cloudflare.com/_astro/logo.te5VL_aD.svg"
     },
     "wordmark-dark.svg": {
-      "origin": "library",
-      "source": "https://lobehub.com/icons/cloudflare",
-      "library": "Lobe Icons",
-      "licence": "MIT",
-      "adapted": "Repainted for a dark page from the logo the library holds"
+      "origin": "official",
+      "source": "https://developers.cloudflare.com/ai-gateway/",
+      "adapted": "Inline SVG of the header, painted white as the site does on its dark page"
     },
     "wordmark-light.svg": {
-      "origin": "library",
-      "source": "https://lobehub.com/icons/cloudflare",
-      "library": "Lobe Icons",
-      "licence": "MIT"
+      "origin": "official",
+      "source": "https://developers.cloudflare.com/ai-gateway/"
     }
   }
 }

@@ -13,6 +13,16 @@
     }
   ],
   "files": {
+    "lockup-dark.svg": {
+      "origin": "official",
+      "source": "Given by hand: Cloudflare_Logo.svg, the stacked logo of Cloudflare, also shown on https://brandfetch.com/cloudflare.com",
+      "adapted": "The white plate behind the cloud is removed, so the page shows through. The name is painted white for a dark page"
+    },
+    "lockup-light.svg": {
+      "origin": "official",
+      "source": "Given by hand: Cloudflare_Logo.svg, the stacked logo of Cloudflare, also shown on https://brandfetch.com/cloudflare.com",
+      "adapted": "The white plate behind the cloud is removed, so the page shows through"
+    },
     "mark-black.svg": {
       "origin": "lobe-icons",
       "license": "MIT",
