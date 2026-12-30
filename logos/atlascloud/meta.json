@@ -13,25 +13,9 @@
     }
   ],
   "files": {
-    "mark-dark.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (atlascloud.svg)"
-    },
-    "mark-light.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (atlascloud.svg)"
-    },
-    "wordmark-dark.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (atlascloud-text.svg)"
-    },
-    "wordmark-light.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (atlascloud-text.svg)"
-    }
+    "mark-dark.svg": {},
+    "mark-light.svg": {},
+    "wordmark-dark.svg": {},
+    "wordmark-light.svg": {}
   }
 }

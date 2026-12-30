@@ -11,16 +11,7 @@
       "since": "2026-12-30"
     }
   ],
-  "taken": {
-    "on": "2026-12-30",
-    "via": "site",
-    "from": "https://dinference.com/",
-    "hash": "fe1b8ca488f93a3f"
-  },
   "files": {
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "https://dinference.com/"
-    }
+    "mark-light.svg": {}
   }
 }

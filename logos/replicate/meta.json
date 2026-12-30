@@ -13,35 +13,11 @@
     }
   ],
   "files": {
-    "lockup-dark.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (replicate-brand.svg)"
-    },
-    "lockup-light.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (replicate-brand.svg)"
-    },
-    "mark-dark.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (replicate.svg)"
-    },
-    "mark-light.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (replicate.svg)"
-    },
-    "wordmark-dark.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (replicate-text.svg)"
-    },
-    "wordmark-light.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (replicate-text.svg)"
-    }
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {},
+    "mark-dark.svg": {},
+    "mark-light.svg": {},
+    "wordmark-dark.svg": {},
+    "wordmark-light.svg": {}
   }
 }

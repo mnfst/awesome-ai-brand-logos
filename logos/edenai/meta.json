@@ -13,13 +13,7 @@
     }
   ],
   "files": {
-    "mark-dark.svg": {
-      "origin": "official",
-      "source": "https://docs.edenai.co/logo/light.svg"
-    },
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "https://docs.edenai.co/logo/light.svg"
-    }
+    "mark-dark.svg": {},
+    "mark-light.svg": {}
   }
 }

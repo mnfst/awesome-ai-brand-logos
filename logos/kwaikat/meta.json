@@ -15,30 +15,10 @@
     }
   ],
   "files": {
-    "mark-dark.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (kwaikat.svg)"
-    },
-    "mark-light.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (kwaikat.svg)"
-    },
-    "wordmark-black.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (kwaikat-text.svg)"
-    },
-    "wordmark-light.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (kwaikat-text-color.svg)"
-    },
-    "wordmark-white.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (kwaikat-text.svg)"
-    }
+    "mark-dark.svg": {},
+    "mark-light.svg": {},
+    "wordmark-black.svg": {},
+    "wordmark-light.svg": {},
+    "wordmark-white.svg": {}
   }
 }

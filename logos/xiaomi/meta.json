@@ -13,20 +13,8 @@
     }
   ],
   "files": {
-    "mark-black.svg": {
-      "origin": "simple-icons",
-      "source": "https://github.com/simple-icons/simple-icons (xiaomi.svg)",
-      "license": "CC0-1.0"
-    },
-    "mark-light.svg": {
-      "origin": "simple-icons",
-      "source": "https://github.com/simple-icons/simple-icons (xiaomi.svg)",
-      "license": "CC0-1.0"
-    },
-    "mark-white.svg": {
-      "origin": "simple-icons",
-      "source": "https://github.com/simple-icons/simple-icons (xiaomi.svg)",
-      "license": "CC0-1.0"
-    }
+    "mark-black.svg": {},
+    "mark-light.svg": {},
+    "mark-white.svg": {}
   }
 }

@@ -13,23 +13,9 @@
     }
   ],
   "files": {
-    "lockup-dark.svg": {
-      "origin": "official",
-      "source": "https://withmartian.com",
-      "adapted": "Black parts repainted white for a dark page"
-    },
-    "lockup-light.svg": {
-      "origin": "official",
-      "source": "https://withmartian.com"
-    },
-    "mark-dark.svg": {
-      "origin": "official",
-      "source": "https://withmartian.com",
-      "adapted": "Black parts repainted white for a dark page"
-    },
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "https://withmartian.com"
-    }
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {},
+    "mark-dark.svg": {},
+    "mark-light.svg": {}
   }
 }

@@ -11,22 +11,10 @@
       "since": "2026-12-30"
     }
   ],
-  "taken": {
-    "on": "2026-12-30",
-    "from": "https://docs.hetzner.com/",
-    "hash": "ec5e7e3ec3ba4f68"
-  },
   "files": {
     "lockup-light.svg": {
-      "origin": "library",
-      "source": "https://commons.wikimedia.org/wiki/File%3ALogo_Hetzner.svg",
-      "library": "Wikimedia Commons",
       "licence": "Public domain"
     },
-    "mark-light.svg": {
-      "origin": "library",
-      "source": "https://thesvg.org/icon/hetzner",
-      "library": "thesvg.org"
-    }
+    "mark-light.svg": {}
   }
 }

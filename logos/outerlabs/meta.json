@@ -11,16 +11,7 @@
       "since": "2026-12-30"
     }
   ],
-  "taken": {
-    "on": "2026-12-30",
-    "via": "site",
-    "from": "https://outerlabs.ai/",
-    "hash": "31623b280d16f185"
-  },
   "files": {
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "https://outerlabs.ai/"
-    }
+    "mark-light.svg": {}
   }
 }

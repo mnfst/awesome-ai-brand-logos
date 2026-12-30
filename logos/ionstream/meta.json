@@ -11,16 +11,7 @@
       "since": "2026-12-30"
     }
   ],
-  "taken": {
-    "on": "2026-12-30",
-    "via": "site",
-    "from": "https://ionstream.ai/",
-    "hash": "4efd7c4790a02cf2"
-  },
   "files": {
-    "lockup-light.svg": {
-      "origin": "official",
-      "source": "https://ionstream.ai/assets/ionstream-logo-dark.svg"
-    }
+    "lockup-light.svg": {}
   }
 }

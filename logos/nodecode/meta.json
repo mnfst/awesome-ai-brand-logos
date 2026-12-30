@@ -11,35 +11,12 @@
       "since": "2026-12-29"
     }
   ],
-  "taken": {
-    "on": "2026-12-29",
-    "from": "https://nodecode.ai/",
-    "hash": "6753d124714d9de5"
-  },
   "files": {
-    "lockup-dark.svg": {
-      "origin": "official",
-      "source": "https://nodecode.ai/"
-    },
-    "lockup-light.svg": {
-      "origin": "official",
-      "source": "https://nodecode.ai/"
-    },
-    "mark-dark.svg": {
-      "origin": "official",
-      "source": "https://nodecode.ai/"
-    },
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "https://nodecode.ai/"
-    },
-    "wordmark-dark.svg": {
-      "origin": "official",
-      "source": "https://nodecode.ai/"
-    },
-    "wordmark-light.svg": {
-      "origin": "official",
-      "source": "https://nodecode.ai/"
-    }
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {},
+    "mark-dark.svg": {},
+    "mark-light.svg": {},
+    "wordmark-dark.svg": {},
+    "wordmark-light.svg": {}
   }
 }

@@ -11,25 +11,9 @@
       "since": "2026-12-30"
     }
   ],
-  "taken": {
-    "on": "2026-12-30",
-    "via": "site",
-    "from": "https://platform.inco.ai/sign-in",
-    "hash": "608820db0d71ddd2"
-  },
   "files": {
-    "lockup-dark.svg": {
-      "origin": "official",
-      "source": "https://platform.inco.ai/sign-in"
-    },
-    "lockup-light.svg": {
-      "origin": "official",
-      "source": "https://platform.inco.ai/sign-in",
-      "adapted": "Repainted for a light page from the logo the site shows on a dark page"
-    },
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "https://platform.inco.ai/icon.svg?icon.1_mwytv5v0sm2.svg"
-    }
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {},
+    "mark-light.svg": {}
   }
 }

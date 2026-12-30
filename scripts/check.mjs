@@ -17,6 +17,9 @@ const only = args.filter((a) => !a.startsWith('--'));
 const CATEGORIES = ['lab', 'provider', 'gateway', 'model', 'agent', 'app'];
 const FILE = /^(mark|wordmark|lockup)-(light|dark|black|white)\.svg$/;
 const MAX_BYTES = 150_000;
+// What meta.json may hold, for the brand and for each of its files.
+const BRAND_FIELDS = ['slug', 'name', 'category', 'categories', 'maker', 'website', 'color', 'aliases', 'version', 'versions', 'files'];
+const FILE_FIELDS = ['licence'];
 const FORBIDDEN = [
   [/<script[\s>]/i, 'holds a script'],
   [/\son[a-z]+\s*=/i, 'holds an event handler'],
@@ -76,6 +79,8 @@ for (const slug of wanted) {
   if (!Number.isInteger(meta.version) || meta.version < 1) problems.push(`${slug}: version is not a whole number`);
   if (!Array.isArray(meta.versions) || meta.versions.at(-1)?.version !== meta.version) problems.push(`${slug}: versions does not end with version ${meta.version}`);
 
+  for (const field of Object.keys(meta)) if (!BRAND_FIELDS.includes(field)) problems.push(`${slug}: meta.json has an unknown field "${field}"`);
+
   const listed = Object.keys(meta.files ?? {}).sort();
   const onDisk = [];
   for (const entry of await readdir(dir, { withFileTypes: true })) {
@@ -99,7 +104,7 @@ for (const slug of wanted) {
     const m = FILE.exec(name);
     if (!m) { problems.push(`${slug}/${name}: the name must be <mark|wordmark|lockup>-<light|dark|black|white>.svg`); continue; }
     if (m[2] !== 'light' && !onDisk.includes(`${m[1]}-light.svg`)) problems.push(`${slug}/${name}: there is no ${m[1]}-light.svg beside it`);
-    if (!meta.files[name]?.origin) problems.push(`${slug}/${name}: meta.json does not say where the file comes from`);
+    for (const field of Object.keys(meta.files[name] ?? {})) if (!FILE_FIELDS.includes(field)) problems.push(`${slug}/${name}: meta.json has an unknown field "${field}"`);
     const svg = await checkSvg(slug, dir, name);
     if (svg && render && (m[2] === 'light' || m[2] === 'dark')) {
       toRender.push({ where: `${slug}/${name}`, svg, page: m[2] });

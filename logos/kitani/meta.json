@@ -11,32 +11,10 @@
       "since": "2026-12-30"
     }
   ],
-  "taken": {
-    "on": "2026-12-30",
-    "via": "press",
-    "from": "https://kitani.ai/",
-    "hash": "70c68e738f2f70db"
-  },
   "files": {
-    "lockup-dark.svg": {
-      "origin": "official",
-      "source": "https://kitani.ai/"
-    },
-    "lockup-light.svg": {
-      "origin": "official",
-      "source": "https://kitani.ai/",
-      "adapted": "Repainted for a light page from the logo the site shows on a dark page"
-    },
-    "wordmark-dark.svg": {
-      "origin": "official",
-      "source": "https://kitani.ai/kitani-wordmark.svg",
-      "library": "press page"
-    },
-    "wordmark-light.svg": {
-      "origin": "official",
-      "source": "https://kitani.ai/kitani-wordmark.svg",
-      "library": "press page",
-      "adapted": "Repainted for a light page from the logo the library holds"
-    }
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {},
+    "wordmark-dark.svg": {},
+    "wordmark-light.svg": {}
   }
 }

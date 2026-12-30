@@ -13,13 +13,7 @@
     }
   ],
   "files": {
-    "mark-dark.svg": {
-      "origin": "official",
-      "source": "https://elorian.ai/assets/logo-parchment.svg"
-    },
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "https://elorian.ai/assets/logo-parchment.svg"
-    }
+    "mark-dark.svg": {},
+    "mark-light.svg": {}
   }
 }

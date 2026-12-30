@@ -11,15 +11,7 @@
       "since": "2026-12-29"
     }
   ],
-  "taken": {
-    "on": "2026-12-29",
-    "from": "https://docs.mixlayer.com/introduction",
-    "hash": "f2645cd20b5fd3b0"
-  },
   "files": {
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "https://docs.mixlayer.com/_fern-files/mixlayer.docs.buildwithfern.com/9985400f8a590c294a10fb44267424bba635874586c236840a7d996b9aae5694/docs/assets/mixlayer-logo.svg"
-    }
+    "mark-light.svg": {}
   }
 }

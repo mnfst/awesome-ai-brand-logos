@@ -13,9 +13,6 @@
     }
   ],
   "files": {
-    "mark-light.svg": {
-      "origin": "manifest",
-      "source": "https://github.com/mnfst/manifest (packages/frontend/public/icons/byteplus.svg)"
-    }
+    "mark-light.svg": {}
   }
 }

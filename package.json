@@ -10,12 +10,9 @@
     "node": ">=22"
   },
   "scripts": {
-    "seed": "node scripts/seed.mjs",
-    "import:lobe": "node scripts/import-lobe.mjs",
     "build:index": "node scripts/build-index.mjs",
     "build:readme": "node scripts/build-readme.mjs",
     "build:png": "node scripts/build-png.mjs",
-    "acquire": "node scripts/acquire.mjs",
     "check": "node scripts/check.mjs"
   },
   "devDependencies": {

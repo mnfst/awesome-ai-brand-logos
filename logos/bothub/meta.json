@@ -11,20 +11,8 @@
       "since": "2026-12-29"
     }
   ],
-  "taken": {
-    "on": "2026-12-29",
-    "from": "https://bothub.ru/",
-    "hash": "7741eac9ae56fed3"
-  },
   "files": {
-    "lockup-dark.svg": {
-      "origin": "official",
-      "source": "https://bothub.ru/"
-    },
-    "lockup-light.svg": {
-      "origin": "official",
-      "source": "https://bothub.ru/",
-      "adapted": "Repainted for a light page from the logo the site shows on a dark page"
-    }
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {}
   }
 }

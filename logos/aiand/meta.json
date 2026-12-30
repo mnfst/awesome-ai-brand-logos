@@ -11,20 +11,8 @@
       "since": "2026-12-30"
     }
   ],
-  "taken": {
-    "on": "2026-12-30",
-    "via": "site",
-    "from": "https://docs.aiand.com/",
-    "hash": "eeded353805b60c1"
-  },
   "files": {
-    "lockup-dark.svg": {
-      "origin": "official",
-      "source": "https://docs.aiand.com/_astro/logo-dark.CBP1lsVx.svg"
-    },
-    "lockup-light.svg": {
-      "origin": "official",
-      "source": "https://docs.aiand.com/_astro/logo-light.Dkg-N3t6.svg"
-    }
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {}
   }
 }

@@ -11,16 +11,7 @@
       "since": "2026-12-30"
     }
   ],
-  "taken": {
-    "on": "2026-12-30",
-    "via": "site",
-    "from": "https://fastrouter.ai/",
-    "hash": "e4ed8da60a9ebe0d"
-  },
   "files": {
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "https://fastrouter.ai/images/homepage/fastrouter-logo.svg"
-    }
+    "mark-light.svg": {}
   }
 }

@@ -11,32 +11,10 @@
       "since": "2026-12-30"
     }
   ],
-  "taken": {
-    "on": "2026-12-30",
-    "via": "site",
-    "from": "https://docs.near.ai/",
-    "hash": "482b8615b7d787b2"
-  },
   "files": {
-    "lockup-dark.svg": {
-      "origin": "official",
-      "source": "https://mintcdn.com/near-ai-cloud/pPLdEuT1c099u7Oo/logo/nearAI-logo.svg?fit=max&auto=format&n=pPLdEuT1c099u7Oo&q=85&s=8a963be37f612240f91743d7a063d5b8"
-    },
-    "lockup-light.svg": {
-      "origin": "official",
-      "source": "https://mintcdn.com/near-ai-cloud/pPLdEuT1c099u7Oo/logo/nearAI-logo.svg?fit=max&auto=format&n=pPLdEuT1c099u7Oo&q=85&s=8a963be37f612240f91743d7a063d5b8",
-      "adapted": "Repainted for a light page from the logo the site shows on a dark page"
-    },
-    "mark-dark.svg": {
-      "origin": "library",
-      "source": "https://thesvg.org/icon/near",
-      "library": "thesvg.org",
-      "adapted": "Repainted for a dark page from the logo the library holds"
-    },
-    "mark-light.svg": {
-      "origin": "library",
-      "source": "https://thesvg.org/icon/near",
-      "library": "thesvg.org"
-    }
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {},
+    "mark-dark.svg": {},
+    "mark-light.svg": {}
   }
 }

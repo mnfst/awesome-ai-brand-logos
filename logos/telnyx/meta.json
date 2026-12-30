@@ -13,21 +13,9 @@
     }
   ],
   "files": {
-    "lockup-dark.svg": {
-      "origin": "official",
-      "source": "https://telnyx.com/images/dec-home/telnyx-black.svg"
-    },
-    "lockup-light.svg": {
-      "origin": "official",
-      "source": "https://telnyx.com/images/dec-home/telnyx-black.svg"
-    },
-    "mark-dark.svg": {
-      "origin": "official",
-      "source": "https://telnyx.com/images/dec-home/telnyx-black.svg"
-    },
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "https://telnyx.com/images/dec-home/telnyx-black.svg"
-    }
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {},
+    "mark-dark.svg": {},
+    "mark-light.svg": {}
   }
 }

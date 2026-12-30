@@ -11,24 +11,11 @@
       "since": "2026-12-30"
     }
   ],
-  "taken": {
-    "on": "2026-12-30",
-    "via": "library",
-    "from": "https://commons.wikimedia.org/wiki/File%3AHeyGen_logo.svg",
-    "hash": "7ec430195eafd1ee"
-  },
   "files": {
     "lockup-dark.svg": {
-      "origin": "library",
-      "source": "https://commons.wikimedia.org/wiki/File%3AHeyGen_logo.svg",
-      "library": "Wikimedia Commons",
-      "licence": "Public domain",
-      "adapted": "Repainted for a dark page from the logo the library holds"
+      "licence": "Public domain"
     },
     "lockup-light.svg": {
-      "origin": "library",
-      "source": "https://commons.wikimedia.org/wiki/File%3AHeyGen_logo.svg",
-      "library": "Wikimedia Commons",
       "licence": "Public domain"
     }
   }

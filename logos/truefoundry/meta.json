@@ -11,33 +11,10 @@
       "since": "2026-12-30"
     }
   ],
-  "taken": {
-    "on": "2026-12-30",
-    "from": "https://brandfetch.com/truefoundry.com",
-    "hash": "e44b82f60800c4d1"
-  },
   "files": {
-    "lockup-dark.svg": {
-      "origin": "library",
-      "source": "https://brandfetch.com/truefoundry.com",
-      "library": "Brandfetch",
-      "adapted": "Repainted for a dark page from the logo the library holds"
-    },
-    "lockup-light.svg": {
-      "origin": "library",
-      "source": "https://brandfetch.com/truefoundry.com",
-      "library": "Brandfetch"
-    },
-    "mark-dark.svg": {
-      "origin": "library",
-      "source": "https://brandfetch.com/truefoundry.com",
-      "library": "Brandfetch",
-      "adapted": "Repainted for a dark page from the logo the library holds"
-    },
-    "mark-light.svg": {
-      "origin": "library",
-      "source": "https://brandfetch.com/truefoundry.com",
-      "library": "Brandfetch"
-    }
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {},
+    "mark-dark.svg": {},
+    "mark-light.svg": {}
   }
 }

@@ -16,17 +16,8 @@
     }
   ],
   "files": {
-    "lockup-dark.svg": {
-      "origin": "official",
-      "source": "Manifest brand kit"
-    },
-    "lockup-light.svg": {
-      "origin": "official",
-      "source": "Manifest brand kit"
-    },
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "Manifest brand kit"
-    }
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {},
+    "mark-light.svg": {}
   }
 }

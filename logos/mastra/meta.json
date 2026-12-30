@@ -17,28 +17,9 @@
     }
   ],
   "files": {
-    "lockup-dark.svg": {
-      "origin": "official",
-      "source": "Given by hand: the Mastra logo kit (Mastra_Logo_0.svg, white)"
-    },
-    "lockup-light.svg": {
-      "origin": "official",
-      "source": "Given by hand: the Mastra logo kit (Mastra_Logo_0.svg, black)"
-    },
-    "mark-dark.svg": {
-      "origin": "official",
-      "source": "Given by hand: the Mastra logo kit (Mastra_Symbol_0.svg)",
-      "adapted": "Painted white for a dark page, as the kit does for the full logo"
-    },
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "Given by hand: the Mastra logo kit (Mastra_Symbol_0.svg)"
-    }
-  },
-  "taken": {
-    "on": "2026-12-30",
-    "via": "press",
-    "from": "https://mastra.ai",
-    "hash": "9aebd3ede0baabc1"
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {},
+    "mark-dark.svg": {},
+    "mark-light.svg": {}
   }
 }

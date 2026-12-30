@@ -11,16 +11,7 @@
       "since": "2026-12-30"
     }
   ],
-  "taken": {
-    "on": "2026-12-30",
-    "via": "site",
-    "from": "https://teapotrouter.com/en",
-    "hash": "3c8f09359ae1e3fd"
-  },
   "files": {
-    "mark-light.svg": {
-      "origin": "official",
-      "source": "https://teapotrouter.com/en"
-    }
+    "mark-light.svg": {}
   }
 }
