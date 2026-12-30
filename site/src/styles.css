@@ -345,10 +345,6 @@ code, pre { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; }
 .game-end .row { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; margin-top: 18px; text-shadow: none; }
 .game-end .btn { border-radius: 0; box-shadow: 0 0 0 4px #000, 6px 6px 0 4px #1f3fc4; font-size: 22px; }
 .game-end .btn:focus-visible { outline: 4px solid #ffd23f; outline-offset: 6px; }
-.game-end { position: absolute; inset: 0; z-index: 5; display: grid; place-content: center; justify-items: center; gap: 12px; text-align: center; background: rgb(27 17 64 / .78); color: #fff; cursor: auto; padding: 20px; }
-.game-end h2 { font-size: clamp(40px, 9vw, 84px); margin: 0; color: var(--pink); text-shadow: 4px 4px 0 #120a2e; }
-.game-end p { margin: 0; font-size: 26px; }
-.game-end .row { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-top: 12px; text-shadow: none; }
 .game-quit { all: unset; position: absolute; left: 18px; bottom: 6px; z-index: 3; cursor: pointer; font: 400 20px var(--pixel); opacity: .8; }
 .g-time { font-size: 46px; line-height: .8; }
 .g-time.is-low { color: #ff3d77; animation: blink .5s steps(2) infinite; }
