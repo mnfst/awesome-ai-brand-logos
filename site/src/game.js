@@ -9,8 +9,6 @@ const SKIES = {
 };
 const CHARS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
 const WORDS = { lab: 'LAB', provider: 'PROVIDER', gateway: 'GATEWAY', model: 'MODEL', agent: 'AGENT', app: 'APP' };
-// The scores a new cabinet ships with, so the table is never empty.
-const HOUSE = [{ n: 'CPU', s: 12, t: 30 }, { n: 'BOT', s: 9, t: 30 }, { n: 'PIX', s: 7, t: 30 }, { n: 'ZZZ', s: 4, t: 30 }, { n: 'AAA', s: 2, t: 30 }];
 const SECONDS = 30; // how long one game lasts
 let running = null;
 let sheet = null;
@@ -169,7 +167,7 @@ export function start({ brands, base }) {
   };
   layout();
 
-  const state = { score: 0, lives: 3, cat: null, x: innerWidth / 2, v: 0, dir: 0, face: 1, panic: 0, hurt: 0, sweatIn: 0, pose: '', held: [], seen: [], drops: [], last: 0, spawnIn: 0.2, intro: 3.6, time: 0, raf: 0 };
+  const state = { score: 0, lives: 3, cat: null, x: innerWidth / 2, v: 0, dir: 0, face: 1, panic: 0, hurt: 0, sweatIn: 0, pose: '', held: [], decks: [[], []], drops: [], last: 0, spawnIn: 0.2, intro: 3.6, time: 0, raf: 0 };
   const pick = (list) => list[Math.floor(Math.random() * list.length)];
   function newOrder() {
     state.cat = pick(cats.filter((id) => id !== state.cat));
@@ -180,10 +178,10 @@ export function start({ brands, base }) {
   }
   function spawn() {
     const right = Math.random() < 0.5;
-    // Four times out of ten a logo already seen in this game comes back, so the player learns it.
-    const again = state.seen.filter((b) => b.categories.includes(state.cat) === right);
-    const brand = again.length >= 3 && Math.random() < 0.4 ? pick(again) : pick(pool.filter((b) => b.categories.includes(state.cat) === right));
-    if (!state.seen.includes(brand)) state.seen.push(brand);
+    // Two shuffled decks, the right logos and the wrong ones: a logo comes back only once its whole deck has been dealt.
+    const deck = state.decks[right ? 0 : 1];
+    if (!deck.length) deck.push(...pool.filter((b) => b.categories.includes(state.cat) === right).sort(() => Math.random() - 0.5));
+    const brand = deck.pop();
     const el = document.createElement('div');
     el.className = 'drop';
     const face = document.createElement('canvas');
@@ -225,8 +223,8 @@ export function start({ brands, base }) {
     state.over = true;
     guy.className = state.lives > 0 ? 'guy is-idle' : 'guy is-hurt';
     const entry = { n: '', s: state.score, t: Math.min(SECONDS, Math.round(state.time)) };
-    let board = HOUSE;
-    try { board = JSON.parse(localStorage.getItem('scores')) ?? HOUSE; } catch { /* a private window: the house scores */ }
+    let board = [];
+    try { board = JSON.parse(localStorage.getItem('scores2')) ?? []; } catch { /* a private window: an empty table */ }
     const rank = board.filter((e) => e.s >= entry.s).length;
     const letters = [...'AAA'];
     try { [...(localStorage.getItem('name') ?? '')].slice(0, 3).forEach((c, i) => { if (CHARS.includes(c)) letters[i] = c; }); } catch { /* keep AAA */ }
@@ -239,12 +237,15 @@ export function start({ brands, base }) {
       <div class="end-name" ${state.naming ? '' : 'hidden'}><p>NEW HIGH SCORE! ENTER YOUR NAME</p>
         <div class="letters">${[0, 1, 2].map((i) => `<span class="letter" data-i="${i}"><button type="button" data-step="1" aria-label="Next letter">▲</button><b></b><button type="button" data-step="-1" aria-label="Previous letter">▼</button></span>`).join('')}<button class="btn btn-main" type="button" data-do="name">OK</button></div>
         <p class="end-keys">↑ ↓ LETTER &nbsp; ← → MOVE &nbsp; ENTER OK</p></div>
-      <div class="end-board" ${state.naming ? 'hidden' : ''}><ol class="board"></ol>
+      <div class="end-board" hidden><p class="board-title">YOUR TOP 5</p><ol class="board"></ol>
         <div class="row"><button class="btn btn-main" data-do="again">PLAY AGAIN</button><button class="btn" data-do="share">COPY MY SCORE</button><button class="btn btn-ghost" data-do="quit">BACK TO THE LOGOS</button></div></div>`;
     root.append(box);
     const drawName = () => box.querySelectorAll('.letter').forEach((el, i) => { el.querySelector('b').textContent = letters[i]; el.classList.toggle('is-at', i === at); });
     const drawBoard = () => {
-      box.querySelector('.board').innerHTML = `<li class="board-head"><span>RANK</span><span>NAME</span><span>LOGOS</span><span>TIME</span></li>` + board.slice(0, 5).map((e, i) => `<li class="${e === entry ? 'is-me' : ''}"><span>${['1ST', '2ND', '3RD', '4TH', '5TH'][i]}</span><span>${e.n}</span><span>${e.s}</span><span>${e.t}S</span></li>`).join('');
+      box.querySelector('.board').innerHTML = `<li class="board-head"><span>RANK</span><span>NAME</span><span>LOGOS</span><span>TIME</span></li>` + ['1ST', '2ND', '3RD', '4TH', '5TH'].map((place, i) => { const e = board[i]; return `<li class="${e === entry ? 'is-me' : ''}"><span>${place}</span><span>${e ? e.n : '---'}</span><span>${e ? e.s : '-'}</span><span>${e ? `${e.t}S` : '-'}</span></li>`; }).join('');
+      clearTimeout(state.later);
+      state.board = true;
+      box.classList.add('is-board');
       box.querySelector('.end-name').hidden = true;
       box.querySelector('.end-board').hidden = false;
       box.querySelector('[data-do=again]').focus();
@@ -252,13 +253,13 @@ export function start({ brands, base }) {
     const save = () => {
       entry.n = letters.join('');
       board = [...board.slice(0, rank), entry, ...board.slice(rank)].slice(0, 5);
-      try { localStorage.setItem('scores', JSON.stringify(board)); localStorage.setItem('name', entry.n); } catch { /* not kept */ }
+      try { localStorage.setItem('scores2', JSON.stringify(board)); localStorage.setItem('name', entry.n); } catch { /* not kept */ }
       state.naming = false;
       drawBoard();
     };
     const step = (by) => { letters[at] = CHARS[(CHARS.indexOf(letters[at]) + by + CHARS.length) % CHARS.length]; drawName(); };
     state.endKey = (event) => {
-      if (!state.naming) return;
+      if (!state.naming) { if (event.key === 'Enter' && !state.board) { drawBoard(); event.preventDefault(); } return; }
       const key = event.key;
       if (key === 'Enter') save();
       else if (key === 'ArrowUp') step(1);
@@ -269,7 +270,7 @@ export function start({ brands, base }) {
       else return;
       event.preventDefault();
     };
-    if (state.naming) drawName(); else drawBoard();
+    if (state.naming) drawName(); else state.later = setTimeout(drawBoard, 2400);
     box.addEventListener('click', async (event) => {
       const button = event.target.closest('button');
       if (!button) return;
@@ -369,6 +370,7 @@ export function start({ brands, base }) {
   }
   function stop() {
     cancelAnimationFrame(state.raf);
+    clearTimeout(state.later);
     removeEventListener('keydown', onKey, true);
     removeEventListener('keyup', onKey, true);
     removeEventListener('blur', onBlur);
