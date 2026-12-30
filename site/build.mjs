@@ -6,12 +6,14 @@
 //
 // Every page is plain HTML. The grid, the brand pages and the related lists are written here;
 // site/src/app.js adds the search, the filters, the panel and the downloads.
-import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
+import { cp, mkdir, readFile, readdir, rename, rm, writeFile } from 'node:fs/promises';
 import { CATEGORIES, REPO, categoryOf, esc, issueUrl, panelHTML, short } from './src/shared.mjs';
 
 const root = new URL('../', import.meta.url);
 const src = new URL('src/', import.meta.url);
-const dist = new URL('dist/', import.meta.url);
+// The site is built in a folder beside dist and swapped in at the end, so a running server never serves a half-built site.
+const live = new URL('dist/', import.meta.url);
+const dist = new URL('.dist-next/', import.meta.url);
 const SITE_URL = (process.env.SITE_URL ?? '').replace(/\/$/, '');
 const BASE = '/logos';
 const NAME = 'Awesome AI Brand Logos';
@@ -57,6 +59,7 @@ const SPARK = '<svg viewBox="0 0 9 9" aria-hidden="true"><path d="M4 0h1v3h1v1h3
 const sky = () => `<div class="sky" aria-hidden="true">
   ${CLOUDS.map((svg, n) => `<span class="cloud cloud-${n + 1}">${svg}</span>`).join('')}
   <span class="cloud cloud-4">${CLOUDS[0]}</span>
+  <span class="terrace terrace-l"><svg viewBox="0 0 64 44" aria-hidden="true" preserveAspectRatio="none"><path class="t-back" d="M0 0h10v3h8v3h7v4h8v3h7v4h6v3h7v4h6v3h5v17H0z"/><path class="t-front" d="M0 13h6v4h8v3h7v4h7v3h8v4h6v3h7v10H0z"/></svg></span><span class="terrace terrace-r"><svg viewBox="0 0 64 44" aria-hidden="true" preserveAspectRatio="none"><path class="t-back" d="M0 0h10v3h8v3h7v4h8v3h7v4h6v3h7v4h6v3h5v17H0z"/><path class="t-front" d="M0 13h6v4h8v3h7v4h7v3h8v4h6v3h7v10H0z"/></svg></span><span class="dots"></span>
   ${Array.from({ length: 14 }, (_, n) => `<span class="spark spark-${n + 1}">${SPARK}</span>`).join('')}
 </div>`;
 
@@ -109,7 +112,7 @@ ${body}
   </div>
 </footer>
 <div class="hud" aria-live="polite"><span class="hud-title"></span><span class="hud-score">SCORE <b>0000</b></span></div>
-<dialog class="panel" id="panel" aria-labelledby="panel-title"><button class="panel-close" type="button" aria-label="Close">×</button><div class="panel-body"></div></dialog>
+<dialog class="panel" id="panel" aria-labelledby="panel-title"><button class="panel-close" type="button" aria-label="Close"><svg viewBox="0 0 9 9" aria-hidden="true"><path d="M0 0h2v2h-2zM7 0h2v2h-2zM1 1h2v2h-2zM6 1h2v2h-2zM2 2h2v2h-2zM5 2h2v2h-2zM3 3h2v2h-2zM4 3h2v2h-2zM4 4h2v2h-2zM3 4h2v2h-2zM5 5h2v2h-2zM2 5h2v2h-2zM6 6h2v2h-2zM1 6h2v2h-2zM7 7h2v2h-2zM0 7h2v2h-2z"/></svg></button><div class="panel-body"></div></dialog>
 <div class="toast" role="status"></div>
 <script type="module" src="/assets/app.js"></script>
 </body>
@@ -296,4 +299,9 @@ if (SITE_URL) {
   await writeFile(new URL('sitemap.xml', dist), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${paths.map((p) => `<url><loc>${SITE_URL}${p}</loc></url>`).join('\n')}\n</urlset>\n`);
   await writeFile(new URL('robots.txt', dist), `User-agent: *\nAllow: /\nSitemap: ${SITE_URL}/sitemap.xml\n`);
 }
+const old = new URL('.dist-old/', import.meta.url);
+await rm(old, { recursive: true, force: true });
+await rename(live, old).catch(() => {});
+await rename(dist, live);
+await rm(old, { recursive: true, force: true });
 console.log(`site/dist: ${brands.length} brand pages, ${wanted.length} locked tiles${SITE_URL ? `, sitemap for ${SITE_URL}` : ''}`);

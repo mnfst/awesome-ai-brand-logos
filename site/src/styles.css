@@ -23,7 +23,7 @@
   color-scheme: light;
 }
 [data-theme='dark'] {
-  --sky: linear-gradient(#27185a 0%, #46298c 38%, #a45ac6 78%, #f48cc1 100%);
+  --sky: linear-gradient(#24155a 0 10%, #2e1b68 0 20%, #3a2279 0 30%, #48298c 0 40%, #5f359d 0 50%, #7a43b0 0 60%, #9852c2 0 70%, #b866c8 0 80%, #d67bc6 0 90%, #f48cc1 0);
   --floor: linear-gradient(#f48cc1 0, #5a2f9c 160px, #2b1766 520px, #1b0e45 100%);
   --ink: #f7f2ff;
   --muted: #cabfee;
@@ -75,6 +75,13 @@ code, pre { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; }
 .cloud-3 { width: 180px; left: 22%; top: 220px; opacity: .6; animation-duration: 150s; }
 .cloud-4 { width: 220px; right: 18%; top: 30px; opacity: .55; animation-duration: 110s; animation-direction: alternate-reverse; }
 @keyframes drift { from { transform: translateX(-30px); } to { transform: translateX(60px); } }
+.terrace, .dots { display: none; }
+[data-theme='dark'] .terrace { display: block; position: absolute; top: 70px; left: 0; width: min(24vw, 380px); height: min(24vw, 330px); opacity: .85; }
+[data-theme='dark'] .terrace-r { left: auto; right: 0; transform: scaleX(-1); }
+.terrace svg { display: block; width: 100%; height: 100%; shape-rendering: crispEdges; }
+.t-back { fill: #5a3cb4; } .t-front { fill: #8a55cc; }
+[data-theme='dark'] .dots { display: block; position: absolute; left: 0; top: 0; width: 4px; height: 4px; box-shadow: 31vw 155px 0 0px #cbb8ff, 62vw 79px 0 0px #fff, 3vw 205px 0 0px #fff, 29vw 266px 0 0px #fff, 23vw 54px 0 0px #fff, 4vw 328px 0 0px #fff, 25vw 84px 0 0px #fff, 81vw 374px 0 0px #fff, 78vw 172px 0 -1px #ffd9f0, 32vw 91px 0 0px #cbb8ff, 36vw 45px 0 0px #fff, 38vw 293px 0 0px #ffd9f0, 25vw 211px 0 -1px #ffd9f0, 37vw 220px 0 -1px #fff, 30vw 156px 0 0px #fff, 11vw 23px 0 -1px #fff, 67vw 273px 0 -1px #fff, 19vw 344px 0 0px #fff, 53vw 103px 0 -1px #fff, 24vw 182px 0 -1px #ffd9f0, 42vw 324px 0 0px #fff, 13vw 31px 0 0px #fff, 98vw 298px 0 0px #fff, 43vw 90px 0 0px #cbb8ff, 4vw 21px 0 0px #fff, 37vw 376px 0 0px #fff, 42vw 147px 0 0px #fff, 84vw 210px 0 0px #fff, 80vw 98px 0 -1px #fff, 18vw 128px 0 -1px #ffd9f0, 21vw 169px 0 0px #fff, 6vw 232px 0 0px #fff, 47vw 148px 0 0px #cbb8ff, 27vw 217px 0 0px #fff, 8vw 31px 0 0px #fff, 77vw 346px 0 0px #ffd9f0, 6vw 279px 0 -1px #ffd9f0, 32vw 164px 0 0px #fff, 68vw 149px 0 -1px #fff, 62vw 103px 0 0px #cbb8ff, 53vw 251px 0 0px #fff, 54vw 227px 0 0px #cbb8ff, 28vw 255px 0 0px #fff, 5vw 130px 0 0px #fff, 68vw 106px 0 0px #cbb8ff, 34vw 72px 0 0px #fff; animation: twinkle 4s steps(2) infinite; transform-origin: 50vw 200px; }
+[data-theme='dark'] .cloud { display: none; }
 .spark { position: absolute; width: 18px; fill: var(--spark); animation: twinkle 3.2s steps(2) infinite; }
 .spark svg { display: block; }
 .spark-1 { left: 6%; top: 70px; width: 26px; } .spark-2 { left: 24%; top: 96px; width: 14px; animation-delay: .6s; }
@@ -198,8 +205,11 @@ code, pre { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; }
 .panel[open] { animation: rise .18s steps(5); }
 @keyframes rise { from { transform: translateY(24px); opacity: 0; } }
 .panel-body { padding: clamp(18px, 3vw, 30px); overflow: auto; max-height: inherit; border-radius: 22px; }
-.panel-close { all: unset; position: absolute; right: -6px; top: -6px; z-index: 2; width: 40px; height: 40px; display: grid; place-items: center; cursor: pointer; font: 400 33px/1 var(--pixel); background: var(--pink); color: #fff; border-radius: 12px; box-shadow: 0 0 0 3px var(--line), 0 4px 0 0 #b81c4c, 0 4px 0 3px var(--line); }
-.panel-close:active { transform: translateY(4px); box-shadow: 0 0 0 3px var(--line); }
+.panel-close { all: unset; position: absolute; right: 16px; top: 16px; z-index: 2; width: 36px; height: 36px; display: grid; place-items: center; cursor: pointer; color: var(--ink); border-radius: 8px; }
+.panel-close svg { width: 16px; fill: currentColor; shape-rendering: crispEdges; }
+.panel-close:hover { background: var(--pink); color: #fff; }
+.panel-close:focus-visible { outline: 3px solid var(--pink); }
+.panel-close:active { transform: translateY(2px); }
 .panel-page { position: relative; margin: 0 auto; max-height: none; overflow: visible; }
 .panel-page .panel-body { max-height: none; overflow: visible; }
 .panel-head { display: flex; gap: 18px; align-items: center; }

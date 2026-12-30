@@ -111,8 +111,16 @@ document.addEventListener('click', async (event) => {
   if (!el) return;
   if (el.dataset.copy !== undefined || el.dataset.copySvg !== undefined) {
     try {
-      const text = el.dataset.copySvg ? await (await fetch(el.dataset.copySvg)).text() : el.dataset.copy;
-      await navigator.clipboard.writeText(text);
+      // The SVG button copies the code of the file itself, from its <svg> tag on, and nothing else.
+      const svg = async () => {
+        const answer = await fetch(el.dataset.copySvg, { cache: 'no-cache' });
+        const code = answer.ok ? (await answer.text()).replace(/^[\s\S]*?(?=<svg[\s>])/, '').trim() : '';
+        if (!code.startsWith('<svg')) throw new Error('Not an SVG file');
+        return code;
+      };
+      if (!el.dataset.copySvg) await navigator.clipboard.writeText(el.dataset.copy);
+      else if (window.ClipboardItem) await navigator.clipboard.write([new ClipboardItem({ 'text/plain': svg().then((code) => new Blob([code], { type: 'text/plain' })) })]);
+      else await navigator.clipboard.writeText(await svg());
       toast('Copied');
       point(el);
     } catch {
