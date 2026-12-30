@@ -16,16 +16,16 @@ The path is `logos/<brand>/<shape>-<page>.svg`.
 Every SVG has a PNG at the same path, ending in `.png`: transparent background, 256 px high
 and at most 1024 px wide.
 
-| Shape      | What it is                                  |
-| ---------- | ------------------------------------------- |
-| `mark`     | The symbol alone                            |
-| `wordmark` | The name in its lettering                   |
-| `lockup`   | The full logo, the symbol with the name     |
+| Shape      | What it is                              | Example |
+| ---------- | --------------------------------------- | ------- |
+| `mark`     | The symbol alone                        | <picture><source media="(prefers-color-scheme: dark)" srcset="logos/mcp/mark-dark.svg"><img src="logos/mcp/mark-light.svg" height="28" alt="Model Context Protocol mark"></picture> |
+| `wordmark` | The name in its lettering               | <picture><source media="(prefers-color-scheme: dark)" srcset="logos/mcp/wordmark-dark.svg"><img src="logos/mcp/wordmark-light.svg" height="22" alt="Model Context Protocol wordmark"></picture> |
+| `lockup`   | The full logo, the symbol with the name | <picture><source media="(prefers-color-scheme: dark)" srcset="logos/mcp/lockup-dark.svg"><img src="logos/mcp/lockup-light.svg" height="28" alt="Model Context Protocol lockup"></picture> |
 
-| Page    | What it is                                                  |
-| ------- | ----------------------------------------------------------- |
-| `light` | The logo to show on a light page                            |
-| `dark`  | The logo to show on a dark page, when the brand draws one   |
+| Page    | What it is                                                | Example |
+| ------- | --------------------------------------------------------- | ------- |
+| `light` | The logo to show on a light page                          | <img src=".github/examples/page-light.svg" height="48" alt="Model Context Protocol lockup on a light page"> |
+| `dark`  | The logo to show on a dark page, when the brand draws one | <img src=".github/examples/page-dark.svg" height="48" alt="Model Context Protocol lockup on a dark page"> |
 
 A brand has only the shapes its owner draws. When a brand has no `dark` file, its `light`
 file reads on both pages. Some brands also have a `black` and a `white` file, the logo in
@@ -264,7 +264,7 @@ The services that run models.
 <td align="center" width="140"><a href="logos/ppio"><img src="logos/ppio/mark-light.svg" width="48" height="48" alt="PPIO"></a><br><sub>PPIO</sub></td>
 <td align="center" width="140"><a href="logos/primalabs"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/primalabs/mark-dark.svg"><img src="logos/primalabs/mark-light.svg" width="48" height="48" alt="PrimaLabs"></picture></a><br><sub>PrimaLabs</sub></td>
 <td align="center" width="140"><a href="logos/qiniu"><img src="logos/qiniu/mark-light.svg" width="48" height="48" alt="Qiniu (七牛云)"></a><br><sub>Qiniu</sub></td>
-<td align="center" width="140"><a href="logos/replicate"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/replicate/mark-dark.svg"><img src="logos/replicate/mark-light.svg" width="48" height="48" alt="Replicate"></picture></a><br><sub>Replicate</sub></td>
+<td align="center" width="140"><a href="logos/replicate"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/mcp/mark-dark.svg"><img src="logos/mcp/mark-light.svg" width="48" height="48" alt="Replicate"></picture></a><br><sub>Replicate</sub></td>
 <td align="center" width="140"><a href="logos/runpod"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/runpod/mark-dark.svg"><img src="logos/runpod/mark-light.svg" width="48" height="48" alt="RunPod"></picture></a><br><sub>RunPod</sub></td>
 <td align="center" width="140"><a href="logos/sambanova"><img src="logos/sambanova/mark-light.svg" width="48" height="48" alt="SambaNova"></a><br><sub>SambaNova</sub></td>
 </tr>
