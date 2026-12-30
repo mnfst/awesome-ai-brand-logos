@@ -1,0 +1,33 @@
+{
+  "slug": "tensorx",
+  "name": "TensorX",
+  "category": "provider",
+  "website": "https://docs.tensorx.ai",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "library",
+    "from": "https://brandfetch.com/tensorx.ai",
+    "hash": "82246f96f97a603f"
+  },
+  "files": {
+    "lockup-dark.svg": {
+      "origin": "library",
+      "source": "https://brandfetch.com/tensorx.ai",
+      "library": "Brandfetch",
+      "adapted": "Repainted for a dark page from the logo the library holds"
+    },
+    "lockup-light.svg": {
+      "origin": "library",
+      "source": "https://brandfetch.com/tensorx.ai",
+      "library": "Brandfetch"
+    }
+  }
+}

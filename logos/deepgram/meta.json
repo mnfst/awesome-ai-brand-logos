@@ -1,0 +1,51 @@
+{
+  "slug": "deepgram",
+  "name": "Deepgram",
+  "category": "provider",
+  "website": "https://deepgram.com",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "press",
+    "from": "https://deepgram.com/",
+    "hash": "a34056cd7a51c2ac"
+  },
+  "files": {
+    "lockup-dark.svg": {
+      "origin": "official",
+      "source": "https://deepgram.com/"
+    },
+    "lockup-light.svg": {
+      "origin": "official",
+      "source": "https://deepgram.com/",
+      "adapted": "Repainted for a light page from the logo the site shows on a dark page"
+    },
+    "mark-dark.svg": {
+      "origin": "official",
+      "source": "https://deepgram.com/icon.svg?icon.3dti2f6sdp3q_.svg"
+    },
+    "mark-light.svg": {
+      "origin": "official",
+      "source": "https://deepgram.com/icon.svg?icon.3dti2f6sdp3q_.svg",
+      "adapted": "Repainted for a light page from the logo the site shows on a dark page"
+    },
+    "wordmark-dark.svg": {
+      "origin": "official",
+      "source": "https://cdn.sanity.io/files/zf5tfwjf/production/2679b5036bae97288d84e4610a099e06d5015fb5.zip (01_Deepgram Wordmark/Vector/Deepgram_logotype.svg)",
+      "library": "press page",
+      "adapted": "Repainted for a dark page from the logo the library holds"
+    },
+    "wordmark-light.svg": {
+      "origin": "official",
+      "source": "https://cdn.sanity.io/files/zf5tfwjf/production/2679b5036bae97288d84e4610a099e06d5015fb5.zip (01_Deepgram Wordmark/Vector/Deepgram_logotype.svg)",
+      "library": "press page"
+    }
+  }
+}

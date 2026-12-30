@@ -1,0 +1,26 @@
+{
+  "slug": "everruns",
+  "name": "Everruns",
+  "category": "provider",
+  "website": "https://everruns.com",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "site",
+    "from": "https://everruns.com/",
+    "hash": "89ad50e2e19c7b9e"
+  },
+  "files": {
+    "mark-light.svg": {
+      "origin": "official",
+      "source": "https://everruns.com/logo.svg"
+    }
+  }
+}

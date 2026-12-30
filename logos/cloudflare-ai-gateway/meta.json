@@ -1,0 +1,51 @@
+{
+  "slug": "cloudflare-ai-gateway",
+  "name": "Cloudflare AI Gateway",
+  "category": "gateway",
+  "website": "https://developers.cloudflare.com",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "site",
+    "from": "https://developers.cloudflare.com/",
+    "hash": "3456675495c58a2a"
+  },
+  "files": {
+    "lockup-dark.svg": {
+      "origin": "library",
+      "source": "https://thesvg.org/icon/cloudflare",
+      "library": "thesvg.org"
+    },
+    "lockup-light.svg": {
+      "origin": "library",
+      "source": "https://thesvg.org/icon/cloudflare",
+      "library": "thesvg.org",
+      "adapted": "Repainted for a light page from the logo the library holds"
+    },
+    "mark-light.svg": {
+      "origin": "official",
+      "source": "https://github.com/cloudflare/InstantPlugin/blob/6ad65d25cf99d64068c01a8bf76f03e8fef61928/app/assets/logo.svg",
+      "library": "GitHub of Cloudflare AI Gateway"
+    },
+    "wordmark-dark.svg": {
+      "origin": "library",
+      "source": "https://lobehub.com/icons/cloudflare",
+      "library": "Lobe Icons",
+      "licence": "MIT",
+      "adapted": "Repainted for a dark page from the logo the library holds"
+    },
+    "wordmark-light.svg": {
+      "origin": "library",
+      "source": "https://lobehub.com/icons/cloudflare",
+      "library": "Lobe Icons",
+      "licence": "MIT"
+    }
+  }
+}

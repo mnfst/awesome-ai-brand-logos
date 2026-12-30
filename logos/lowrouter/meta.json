@@ -1,0 +1,32 @@
+{
+  "slug": "lowrouter",
+  "name": "LowRouter",
+  "category": "gateway",
+  "website": "https://lowrouter.ai",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "press",
+    "from": "https://lowrouter.ai/",
+    "hash": "14ab950f44ae14b8"
+  },
+  "files": {
+    "mark-light.svg": {
+      "origin": "official",
+      "source": "https://lowrouter.ai/brand/lowrouter-brand-kit.zip (lowrouter-brand-kit/lowrouter-mark.svg)",
+      "library": "press page"
+    },
+    "wordmark-light.svg": {
+      "origin": "official",
+      "source": "https://lowrouter.ai/brand/lowrouter-brand-kit.zip (lowrouter-brand-kit/lowrouter-wordmark.svg)",
+      "library": "press page"
+    }
+  }
+}

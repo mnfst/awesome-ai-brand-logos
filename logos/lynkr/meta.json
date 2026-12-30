@@ -1,0 +1,44 @@
+{
+  "slug": "lynkr",
+  "name": "Lynkr",
+  "category": "provider",
+  "website": "https://github.com",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "site",
+    "from": "https://github.com/",
+    "hash": "22c70827d963f6b8"
+  },
+  "files": {
+    "mark-dark.svg": {
+      "origin": "official",
+      "source": "https://github.com/",
+      "adapted": "Repainted for a dark page from the logo the site shows on a light page"
+    },
+    "mark-light.svg": {
+      "origin": "official",
+      "source": "https://github.com/"
+    },
+    "wordmark-dark.svg": {
+      "origin": "library",
+      "source": "https://lobehub.com/icons/github",
+      "library": "Lobe Icons",
+      "licence": "MIT",
+      "adapted": "Repainted for a dark page from the logo the library holds"
+    },
+    "wordmark-light.svg": {
+      "origin": "library",
+      "source": "https://lobehub.com/icons/github",
+      "library": "Lobe Icons",
+      "licence": "MIT"
+    }
+  }
+}

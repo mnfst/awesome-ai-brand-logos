@@ -1,0 +1,30 @@
+{
+  "slug": "rayline",
+  "name": "Rayline",
+  "category": "gateway",
+  "website": "https://docs.rayline.ai",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "site",
+    "from": "https://docs.rayline.ai/tools",
+    "hash": "6dcfb67e8c9fea14"
+  },
+  "files": {
+    "lockup-dark.svg": {
+      "origin": "official",
+      "source": "https://static.workshop.ai/rayline/site/v2026-08-01/brand/rayline/rayline-horizontal-reversed.141dba536ae8.svg"
+    },
+    "lockup-light.svg": {
+      "origin": "official",
+      "source": "https://static.workshop.ai/rayline/site/v2026-08-01/brand/rayline/rayline-horizontal.11a49ba7ad33.svg"
+    }
+  }
+}

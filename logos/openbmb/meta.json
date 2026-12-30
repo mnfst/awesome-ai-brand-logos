@@ -1,0 +1,35 @@
+{
+  "slug": "openbmb",
+  "name": "OpenBMB",
+  "category": "lab",
+  "website": "https://www.openbmb.cn",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "site",
+    "from": "https://openbmb.cn/",
+    "hash": "526d35acc0ccc9ed"
+  },
+  "files": {
+    "lockup-dark.svg": {
+      "origin": "official",
+      "source": "https://openbmb.cn/obs/openbmb/public/images/logo.svg",
+      "adapted": "Repainted for a dark page from the logo the site shows on a light page"
+    },
+    "lockup-light.svg": {
+      "origin": "official",
+      "source": "https://openbmb.cn/obs/openbmb/public/images/logo.svg"
+    },
+    "mark-light.svg": {
+      "origin": "official",
+      "source": "https://openbmb.cn/favicon.svg"
+    }
+  }
+}

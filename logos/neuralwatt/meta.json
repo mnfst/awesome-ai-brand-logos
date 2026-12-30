@@ -1,0 +1,42 @@
+{
+  "slug": "neuralwatt",
+  "name": "Neuralwatt",
+  "category": "app",
+  "website": "https://portal.neuralwatt.com",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "press",
+    "from": "https://neuralwatt.com/",
+    "hash": "4b8f85aae1a76568"
+  },
+  "files": {
+    "lockup-dark.svg": {
+      "origin": "official",
+      "source": "https://neuralwatt.com/static/brand/neuralwatt-logo-black.svg",
+      "library": "press page"
+    },
+    "lockup-light.svg": {
+      "origin": "official",
+      "source": "https://neuralwatt.com/static/brand/neuralwatt-logo-black.svg",
+      "library": "press page"
+    },
+    "mark-dark.svg": {
+      "origin": "official",
+      "source": "https://neuralwatt.com/static/brand/neuralwatt-logomark-black.svg",
+      "library": "press page"
+    },
+    "mark-light.svg": {
+      "origin": "official",
+      "source": "https://neuralwatt.com/static/brand/neuralwatt-logomark-black.svg",
+      "library": "press page"
+    }
+  }
+}

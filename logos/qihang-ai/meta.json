@@ -1,0 +1,40 @@
+{
+  "slug": "qihang-ai",
+  "name": "QiHang",
+  "category": "provider",
+  "website": "https://www.qhaigc.net",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "site",
+    "from": "https://www.qhaigc.net/",
+    "hash": "3f2c9f4993f17d88"
+  },
+  "files": {
+    "lockup-dark.svg": {
+      "origin": "official",
+      "source": "https://www.qhaigc.net/brand/evensail-lockup-white.svg"
+    },
+    "lockup-light.svg": {
+      "origin": "official",
+      "source": "https://www.qhaigc.net/brand/evensail-lockup-white.svg",
+      "adapted": "Repainted for a light page from the logo the site shows on a dark page"
+    },
+    "mark-dark.svg": {
+      "origin": "official",
+      "source": "https://www.qhaigc.net/brand/favicon.svg",
+      "adapted": "Repainted for a dark page from the logo the site shows on a light page"
+    },
+    "mark-light.svg": {
+      "origin": "official",
+      "source": "https://www.qhaigc.net/brand/favicon.svg"
+    }
+  }
+}

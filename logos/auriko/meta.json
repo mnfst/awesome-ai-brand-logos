@@ -1,0 +1,31 @@
+{
+  "slug": "auriko",
+  "name": "Auriko",
+  "category": "gateway",
+  "website": "https://docs.auriko.ai",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "site",
+    "from": "https://docs.auriko.ai/introduction",
+    "hash": "d16b01e2966d7c1c"
+  },
+  "files": {
+    "lockup-dark.svg": {
+      "origin": "official",
+      "source": "https://mintcdn.com/auriko/ZctT69z8zlG3FLhm/logo/light.svg?fit=max&auto=format&n=ZctT69z8zlG3FLhm&q=85&s=9160396833137f89a62e6297d0da13e3",
+      "adapted": "Repainted for a dark page from the logo the site shows on a light page"
+    },
+    "lockup-light.svg": {
+      "origin": "official",
+      "source": "https://mintcdn.com/auriko/ZctT69z8zlG3FLhm/logo/light.svg?fit=max&auto=format&n=ZctT69z8zlG3FLhm&q=85&s=9160396833137f89a62e6297d0da13e3"
+    }
+  }
+}

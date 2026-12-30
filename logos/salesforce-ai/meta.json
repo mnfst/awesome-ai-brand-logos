@@ -1,0 +1,27 @@
+{
+  "slug": "salesforce-ai",
+  "name": "Salesforce AI",
+  "category": "lab",
+  "website": "https://www.salesforce.com/artificial-intelligence",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "library",
+    "from": "https://thesvg.org/icon/salesforce",
+    "hash": "67ffe2f3715f145d"
+  },
+  "files": {
+    "mark-light.svg": {
+      "origin": "library",
+      "source": "https://thesvg.org/icon/salesforce",
+      "library": "thesvg.org"
+    }
+  }
+}
