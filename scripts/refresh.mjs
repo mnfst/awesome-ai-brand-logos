@@ -66,7 +66,9 @@ for (const result of fresh) {
     await copyFile(join(work, 'out', 'previews', `${slug}.png`), new URL(`.github/previews/${slug}.png`, root));
   };
 
-  if (meta.taken) {
+  // A logo read from another place than last time (the press page instead of the header) is not a
+  // new logo of the brand: such a brand only gets the shapes it lacks.
+  if (meta.taken && (meta.taken.via ?? 'site') === (next.taken.via ?? 'site')) {
     if (meta.taken.hash === next.taken.hash) { quiet('Same logo'); continue; }
     let worst = 0;
     // Only the logo of the header says whether the brand changed: the full logo, or the mark when

@@ -15,6 +15,7 @@ import { optimize } from 'svgo';
 import { PNG } from 'pngjs';
 import { findLogo, cutLogo, adaptLogo } from './acquire/in-page.js';
 import { lookup, brandfetch } from './acquire/libraries.mjs';
+import { press } from './acquire/press.mjs';
 
 const root = new URL('../', import.meta.url);
 const args = process.argv.slice(2);
@@ -110,6 +111,32 @@ const capture = async (browser, bench, brand, scheme) => {
   }
 };
 
+// Runs in the bench page: true when the drawing starts with a plain rectangle that covers it all
+// and something else is drawn on top.
+const hasBackdrop = (markup) => {
+  const host = document.createElement('div');
+  host.style.cssText = 'position:absolute;left:0;top:0;width:400px;height:400px';
+  host.innerHTML = markup;
+  document.body.append(host);
+  try {
+    const svg = host.querySelector('svg');
+    if (!svg) return false;
+    const leaves = [...svg.querySelectorAll('path, rect, circle, ellipse, polygon')].filter((el) => !el.closest('defs, clipPath, mask, symbol'));
+    if (leaves.length < 2) return false;
+    const whole = svg.getBBox();
+    const first = leaves[0];
+    const plain = first.tagName === 'rect' ? !Number(first.getAttribute('rx') ?? 0) && !Number(first.getAttribute('ry') ?? 0)
+      : first.tagName === 'path' && /^[\sMmHhVvLlZz0-9.,+-]+$/.test(first.getAttribute('d') ?? '') && ((first.getAttribute('d') ?? '').match(/[MmHhVvLl]/g) ?? []).length <= 5;
+    if (!plain) return false;
+    const box = first.getBBox();
+    return box.width >= whole.width * 0.97 && box.height >= whole.height * 0.97;
+  } catch (e) {
+    return false;
+  } finally {
+    host.remove();
+  }
+};
+
 const acquire = async (browser, bench, brand) => {
   if (!/^[a-z0-9][a-z0-9-]*$/.test(brand.slug ?? '')) return { ok: false, reason: 'Bad slug' };
   const dir = new URL(`${brand.slug}/`, outDir);
@@ -137,17 +164,43 @@ const acquire = async (browser, bench, brand) => {
   const seen = { light: shots.find((s) => s.kind === 'light'), dark: shots.find((s) => s.kind === 'dark') };
   const main = seen.light ?? seen.dark ?? null;
   let markFromFavicon = false;
+  // Files found outside the header: the brand's press page first, the logo libraries later.
+  const fromLibraries = [];
+  const take = async (candidates) => {
+    for (const candidate of candidates) {
+      // A logo printed on a plain rectangle is a picture of the logo, not the logo.
+      if (await bench.evaluate(hasBackdrop, candidate.markup).catch(() => false)) continue;
+      const cut = await bench.evaluate(cutLogo, [{ markup: candidate.markup, box: { x: 0, y: 0, w: 400, h: 400 } }]).catch(() => null);
+      if (!cut?.ok) continue;
+      const whole = cut.shapes.lockup ? 'lockup' : 'mark';
+      // A library that says what a file is knows better than its proportions.
+      const shape = candidate.shape ?? whole;
+      // A library that holds the logo of each kind of page gives both.
+      // A plain colour logo already stands for the light page: its black twin does not replace it.
+      if (picked[shape]?.library === candidate.library && candidate.page_kind && !picked[shape][candidate.page_kind] && !(picked[shape].neutral && candidate.page_kind === 'light')) {
+        picked[shape][candidate.page_kind] = cut.shapes[whole];
+        continue;
+      }
+      if (picked[shape]) continue;
+      picked[shape] = { light: null, dark: null, any: cut.shapes[whole], origin: candidate.origin ?? 'library', library: candidate.library, licence: candidate.licence, neutral: !candidate.page_kind, hasSymbol: !!cut.shapes.mark && !!cut.shapes.lockup, source: () => candidate.file ?? candidate.page };
+      if (candidate.page_kind) picked[shape][candidate.page_kind] = cut.shapes[whole];
+      fromLibraries.push({ shape, library: candidate.library, page: candidate.page, licence: candidate.licence, official: candidate.origin === 'official' });
+    }
+  };
+  // The logo the brand hands out on its press or brand page comes before the one of the header.
+  await take(await press(browser, brand));
   if (main) {
     const shape = main.shapes.lockup ? 'lockup' : 'mark';
     // The name is written as page text: only the symbol exists as a drawing.
     if (main.nameAsText && shape === 'lockup') refusal ??= 'The header shows the name as page text and no square symbol';
-    else {
+    else if (!picked[shape]) {
       if (main.nameAsText) notes.push('The site writes the name as text beside the symbol: no full logo to take there.');
       picked[shape] = {
         light: seen.light?.shapes[shape] ?? null,
         dark: seen.dark?.shapes[shape] ?? null,
         any: main.shapes[shape],
         origin: 'official',
+        hasSymbol: !!main.shapes.mark,
         source: (page) => (seen[page] ?? main).files[0] ?? (seen[page] ?? main).source,
       };
     }
@@ -158,25 +211,6 @@ const acquire = async (browser, bench, brand) => {
   }
 
   // What the website did not give is looked for in the logo libraries.
-  const fromLibraries = [];
-  const take = async (candidates) => {
-    for (const candidate of candidates) {
-      const cut = await bench.evaluate(cutLogo, [{ markup: candidate.markup, box: { x: 0, y: 0, w: 400, h: 400 } }]).catch(() => null);
-      if (!cut?.ok) continue;
-      const whole = cut.shapes.lockup ? 'lockup' : 'mark';
-      // A library that says what a file is knows better than its proportions.
-      const shape = candidate.shape ?? whole;
-      // A library that holds the logo of each kind of page gives both.
-      if (picked[shape]?.library === candidate.library && candidate.page_kind && !picked[shape][candidate.page_kind]) {
-        picked[shape][candidate.page_kind] = cut.shapes[whole];
-        continue;
-      }
-      if (picked[shape]) continue;
-      picked[shape] = { light: null, dark: null, any: cut.shapes[whole], origin: candidate.origin ?? 'library', library: candidate.library, licence: candidate.licence, source: () => candidate.page };
-      if (candidate.page_kind) picked[shape][candidate.page_kind] = cut.shapes[whole];
-      fromLibraries.push({ shape, library: candidate.library, page: candidate.page, licence: candidate.licence });
-    }
-  };
   if (!picked.mark || !picked.lockup) await take(await lookup(brand));
   if (Object.keys(picked).length === 0) await take(await brandfetch(brand));
   if (Object.keys(picked).length === 0) return { ok: false, reason: `${refusal ?? 'The website shows no logo'}. No logo library has it either` };
@@ -220,7 +254,8 @@ const acquire = async (browser, bench, brand) => {
     const old = JSON.parse(await readFile(new URL('meta.json', dir), 'utf8'));
     meta = { ...meta, name: old.name, category: old.category, aliases: old.aliases ?? [], version: old.version, versions: old.versions };
   }
-  meta.taken = { on: today, from: main?.source ?? fromLibraries[0].page, hash: hash.digest('hex').slice(0, 16) };
+  const via = Object.values(picked).some((p) => p.library === 'press page') ? 'press' : main ? 'site' : 'library';
+  meta.taken = { on: today, via, from: main?.source ?? fromLibraries[0].page, hash: hash.digest('hex').slice(0, 16) };
   meta.files = Object.fromEntries(Object.keys(files).sort().map((name) => [name, files[name].info]));
   await writeFile(new URL('meta.json', dir), JSON.stringify(meta, null, 2) + '\n');
 
@@ -237,7 +272,7 @@ const acquire = async (browser, bench, brand) => {
   await bench.setContent('<body style="margin:0"></body>');
   return { ok: true, files: Object.keys(files).sort(), notes, source: main?.source ?? fromLibraries[0].page, sawLight: !!seen.light, sawDark: !!seen.dark, markFromFavicon, fromLibraries, siteRefusal: main ? null : refusal,
     // The full logo of the site holds a symbol beside the name, not the name alone.
-    lockupHasSymbol: picked.lockup?.origin === 'official' && !!main?.shapes.mark };
+    lockupHasSymbol: picked.lockup?.origin === 'official' && !!picked.lockup.hasSymbol };
 };
 
 const browser = await chromium.launch();
@@ -250,7 +285,7 @@ for (const brand of queue) {
   try {
     result = await Promise.race([
       acquire(browser, bench, brand),
-      new Promise((_, reject) => setTimeout(() => reject(new Error('Took over two minutes')), 120000)),
+      new Promise((_, reject) => setTimeout(() => reject(new Error('Took over three minutes')), 180000)),
     ]);
   } catch (e) {
     result = { ok: false, reason: `Site unreachable: ${String(e.message).split('\n')[0].slice(0, 140)}` };

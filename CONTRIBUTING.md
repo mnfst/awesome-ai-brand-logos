@@ -21,7 +21,8 @@ logo library otherwise: the brand's own GitHub organisation, [Lobe Icons](https:
 [dashboardicons.com](https://dashboardicons.com). [Brandfetch](https://brandfetch.com) is asked last, for a
 brand none of them has.
 
-`scripts/acquire.mjs` takes it. It opens the site in a browser as a light and as a dark page and
+`scripts/acquire.mjs` takes it. It first looks for the brand's press or brand page and the SVG files or
+zip it offers there (`scripts/acquire/press.mjs`). It opens the site in a browser as a light and as a dark page and
 reads the logo of the header whole, as the site draws it. What the site does not give, it looks
 for in the libraries (`scripts/acquire/libraries.mjs`). It draws nothing and cuts nothing: a logo
 that is a bitmap, that writes its name with a font, or that no library holds is refused with the

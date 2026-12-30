@@ -42,6 +42,9 @@ const commons = async (brand) => {
   for (const page of Object.values(data?.query?.pages ?? {})) {
     const info = page.imageinfo?.[0];
     if (!info || info.mime !== 'image/svg+xml') continue;
+    // Commons keeps the logos a brand had before: a file dated more than a year back is left out.
+    const year = Number(/(?:19|20)\d\d/.exec(`${page.title} ${info.url}`.replace(/\/commons\/[0-9a-f]\/[0-9a-f]{2}\//, ' '))?.[0] ?? 0);
+    if (year && year < new Date().getFullYear() - 1) continue;
     const markup = await get(info.url.split('?')[0]);
     if (!isSvg(markup)) continue;
     found.push({

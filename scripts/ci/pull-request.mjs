@@ -35,7 +35,11 @@ for (const r of taken) {
     '',
     `Taken from ${r.source}. Files: ${r.files.map((f) => `\`${f}\``).join(', ')}.`,
   ];
-  for (const f of r.fromLibraries ?? []) lines.push('', `The ${f.shape === 'lockup' ? 'full logo' : f.shape === 'wordmark' ? 'name' : 'mark'} comes from ${f.library}, not from the brand's website: ${f.page}${f.licence ? ` (${f.licence})` : ''}. Check it against the website: a library can hold an old logo.`);
+  for (const f of r.fromLibraries ?? []) {
+    const what = f.shape === 'lockup' ? 'full logo' : f.shape === 'wordmark' ? 'name' : 'mark';
+    if (f.official) lines.push('', `The ${what} comes from the brand's own ${f.library === 'press page' ? 'press or brand page' : 'GitHub'}: ${f.page}.`);
+    else lines.push('', `The ${what} comes from ${f.library}, not from the brand's website: ${f.page}${f.licence ? ` (${f.licence})` : ''}. Check it against the website: a library can hold an old logo.`);
+  }
   if (r.siteRefusal) lines.push('', `Nothing taken from the website: ${r.siteRefusal}.`);
   if (r.markFromFavicon) lines.push('', 'The mark is the SVG favicon of the site: the header shows no symbol alone.');
   if (adapted.length) lines.push('', `Repainted in black or white to stay readable, not drawn that way by the site: ${adapted.join(', ')}.`);
