@@ -1,0 +1,46 @@
+{
+  "slug": "llamacpp",
+  "name": "llama.cpp",
+  "category": "app",
+  "website": "https://github.com/ggml-org/llama.cpp",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-30"
+    }
+  ],
+  "taken": {
+    "on": "2026-12-30",
+    "via": "press",
+    "from": "https://github.com/ggml-org/llama-brand/tree/master/logo",
+    "hash": "3a53b226b10ded91"
+  },
+  "files": {
+    "lockup-dark.svg": {
+      "origin": "official",
+      "source": "https://github.com/ggml-org/llama-brand/blob/master/logo/svg/lockup/llama-cpp/logo-llama-cpp-dark.svg",
+      "library": "brand repository",
+      "licence": "CC BY-NC 4.0"
+    },
+    "lockup-light.svg": {
+      "origin": "official",
+      "source": "https://github.com/ggml-org/llama-brand/blob/master/logo/svg/lockup/llama-cpp/logo-llama-cpp-light.svg",
+      "library": "brand repository",
+      "licence": "CC BY-NC 4.0"
+    },
+    "mark-dark.svg": {
+      "origin": "official",
+      "source": "https://github.com/ggml-org/llama-brand/blob/master/logo/svg/icon/icon-dark.svg",
+      "library": "brand repository",
+      "licence": "CC BY-NC 4.0"
+    },
+    "mark-light.svg": {
+      "origin": "official",
+      "source": "https://github.com/ggml-org/llama-brand/blob/master/logo/svg/icon/icon-light.svg",
+      "library": "brand repository",
+      "licence": "CC BY-NC 4.0"
+    }
+  }
+}
