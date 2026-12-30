@@ -2,9 +2,12 @@
   "slug": "alibabacloud",
   "name": "AlibabaCloud (阿里云)",
   "category": "provider",
+  "maker": "alibaba",
   "website": "https://aliyun.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "阿里云"
+  ],
   "version": 1,
   "versions": [
     {

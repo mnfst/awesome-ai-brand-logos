@@ -2,6 +2,7 @@
   "slug": "trae",
   "name": "TRAE",
   "category": "agent",
+  "maker": "bytedance",
   "website": "https://trae.ai",
   "color": null,
   "aliases": [],

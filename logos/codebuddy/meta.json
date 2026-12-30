@@ -2,6 +2,7 @@
   "slug": "codebuddy",
   "name": "CodeBuddy",
   "category": "agent",
+  "maker": "tencent",
   "website": "https://codebuddy.ai",
   "color": null,
   "aliases": [],

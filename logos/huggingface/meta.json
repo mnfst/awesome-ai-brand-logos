@@ -4,7 +4,10 @@
   "category": "provider",
   "website": "https://huggingface.co",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "HF",
+    "Hugging Face"
+  ],
   "version": 1,
   "versions": [
     {

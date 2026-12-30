@@ -6,9 +6,11 @@
     "categories": [
       "model"
     ],
+    "maker": null,
     "website": "https://github.com/ace-step/ACE-Step",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -35,9 +37,13 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://firefly.adobe.com",
-    "aliases": [],
+    "aliases": [
+      "Adobe"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -65,9 +71,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://agentvoice.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -95,9 +103,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://agnes-ai.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -124,9 +134,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://ag-ui.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -154,9 +166,11 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://allenai.org/",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -185,9 +199,14 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://huggingface.co/ai21labs",
-    "aliases": [],
+    "aliases": [
+      "Jamba",
+      "AI21"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -219,9 +238,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://302.ai/",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -249,9 +270,13 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://ai.360.com/",
-    "aliases": [],
+    "aliases": [
+      "360智脑"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -279,9 +304,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://docs.aiand.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "lockup-light.svg",
       "dark": "lockup-dark.svg"
@@ -304,9 +331,13 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://aihubmix.com",
-    "aliases": [],
+    "aliases": [
+      "推理时代"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -334,9 +365,13 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://ai-maas.wair.ac.cn",
-    "aliases": [],
+    "aliases": [
+      "紫东太初"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -364,9 +399,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://aimlapi.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -394,9 +431,11 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://aionlabs.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -424,9 +463,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://airjelly.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -454,9 +495,13 @@
     "categories": [
       "provider"
     ],
+    "maker": "google",
     "website": "https://aistudio.google.com",
-    "aliases": [],
+    "aliases": [
+      "Google AI Studio"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -484,9 +529,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://chatapi.akash.network",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -514,9 +561,11 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://aleph-alpha.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -543,9 +592,11 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://alibaba.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -578,9 +629,13 @@
     "categories": [
       "provider"
     ],
+    "maker": "alibaba",
     "website": "https://aliyun.com",
-    "aliases": [],
+    "aliases": [
+      "阿里云"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -608,9 +663,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://developer.amd.com.cn",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -636,9 +693,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://developer.amd.com.cn/radeon",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -666,9 +725,11 @@
     "categories": [
       "agent"
     ],
+    "maker": null,
     "website": "https://ampcode.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -696,9 +757,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://docs.anonrouter.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -721,9 +784,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://anspire.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -751,9 +816,11 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://antgroup.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -786,9 +853,13 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://anthropic.com",
-    "aliases": [],
+    "aliases": [
+      "Claude"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -815,9 +886,11 @@
     "categories": [
       "agent"
     ],
+    "maker": "google",
     "website": "https://antigravity.google",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -845,9 +918,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://anyscale.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -875,9 +950,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://apertis.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -905,9 +982,11 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://apple.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -935,9 +1014,11 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://arcee.ai/",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -965,9 +1046,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://artificialanalysis.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -990,9 +1073,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://askverdict.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -1021,9 +1106,11 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://assemblyai.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -1051,9 +1138,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://atlascloud.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -1080,9 +1169,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://atria-asi.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "lockup-light.svg",
       "dark": "lockup-dark.svg"
@@ -1105,9 +1196,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://augureai.ca",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -1133,9 +1226,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://docs.auriko.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "lockup-light.svg",
       "dark": "lockup-dark.svg"
@@ -1158,9 +1253,13 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
-    "aliases": [],
+    "aliases": [
+      "SD Webui"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -1188,9 +1287,14 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://aws.amazon.com",
-    "aliases": [],
+    "aliases": [
+      "Amazon Web Services",
+      "Amazon"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -1225,9 +1329,11 @@
     "categories": [
       "model"
     ],
+    "maker": "cohere",
     "website": "https://cohere.com/research/aya",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -1255,9 +1361,15 @@
     "categories": [
       "provider"
     ],
+    "maker": "microsoft",
     "website": "https://azure.microsoft.com",
-    "aliases": [],
+    "aliases": [
+      "Azure",
+      "Azure AI",
+      "Azure OpenAI"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -1285,9 +1397,11 @@
     "categories": [
       "provider"
     ],
+    "maker": "microsoft",
     "website": "https://ai.azure.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -1316,9 +1430,13 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://baai.ac.cn",
-    "aliases": [],
+    "aliases": [
+      "智源研究院"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -1346,9 +1464,13 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://baichuan-ai.com",
-    "aliases": [],
+    "aliases": [
+      "百川"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -1376,9 +1498,11 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://baidu.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -1411,9 +1535,13 @@
     "categories": [
       "provider"
     ],
+    "maker": "baidu",
     "website": "https://cloud.baidu.com",
-    "aliases": [],
+    "aliases": [
+      "百度智能云"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -1441,9 +1569,13 @@
     "categories": [
       "provider"
     ],
+    "maker": "alibaba",
     "website": "https://bailian.console.aliyun.com",
-    "aliases": [],
+    "aliases": [
+      "阿里云百炼"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -1471,9 +1603,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://baseten.co",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -1500,9 +1634,13 @@
     "categories": [
       "provider"
     ],
+    "maker": "aws",
     "website": "https://aws.amazon.com/bedrock",
-    "aliases": [],
+    "aliases": [
+      "Amazon Bedrock"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -1530,9 +1668,13 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://bfl.ai",
-    "aliases": [],
+    "aliases": [
+      "bfl"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -1559,9 +1701,13 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://github.com/bilibili",
-    "aliases": [],
+    "aliases": [
+      "哔哩哔哩"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -1589,9 +1735,11 @@
     "categories": [
       "model"
     ],
+    "maker": "bilibili",
     "website": "https://huggingface.co/IndexTeam",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -1618,9 +1766,13 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://open.bochaai.com",
-    "aliases": [],
+    "aliases": [
+      "博查"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -1648,9 +1800,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://bothub.ru",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "lockup-light.svg",
       "dark": "lockup-dark.svg"
@@ -1673,9 +1827,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://brave.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -1703,9 +1859,11 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://bria.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -1733,9 +1891,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://brightdata.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "lockup-light.svg",
       "dark": "lockup-dark.svg"
@@ -1758,9 +1918,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://browserless.js.org",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -1787,9 +1949,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://ai.burncloud.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -1817,9 +1981,11 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://bytedance.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -1852,9 +2018,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://byteplus.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -1876,9 +2044,11 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://cartesia.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -1904,9 +2074,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://celesto.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -1934,9 +2106,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://centml.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -1969,9 +2143,13 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://cerebras.ai",
-    "aliases": [],
+    "aliases": [
+      "Cerebras AI"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2004,9 +2182,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://character.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "lockup-light.svg",
       "dark": "lockup-dark.svg"
@@ -2029,9 +2209,13 @@
     "categories": [
       "model"
     ],
+    "maker": "zhipu",
     "website": "https://github.com/THUDM/ChatGLM-6B",
-    "aliases": [],
+    "aliases": [
+      "智谱"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2059,9 +2243,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://cheapaimodel.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2083,9 +2269,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://cheaperinference.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -2112,9 +2300,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://cherry-ai.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2142,9 +2332,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://chutes.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -2171,9 +2363,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://civitai.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2203,9 +2397,13 @@
     "categories": [
       "model"
     ],
+    "maker": "anthropic",
     "website": "https://claude.ai",
-    "aliases": [],
+    "aliases": [
+      "Anthropic Claude"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2233,9 +2431,11 @@
     "categories": [
       "agent"
     ],
+    "maker": "anthropic",
     "website": "https://code.claude.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2263,9 +2463,11 @@
     "categories": [
       "agent"
     ],
+    "maker": null,
     "website": "https://cline.bot",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -2292,9 +2494,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://clipdrop.co",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -2321,9 +2525,13 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://cloudflare.com",
-    "aliases": [],
+    "aliases": [
+      "Cloudflare AI"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2355,9 +2563,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": "cloudflare",
     "website": "https://developers.cloudflare.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2387,9 +2597,11 @@
     "categories": [
       "agent"
     ],
+    "maker": "tencent",
     "website": "https://codebuddy.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2417,9 +2629,11 @@
     "categories": [
       "agent"
     ],
+    "maker": null,
     "website": "https://codeflicker.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2447,9 +2661,11 @@
     "categories": [
       "model"
     ],
+    "maker": "zhipu",
     "website": "https://codegeex.cn/",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2477,9 +2693,11 @@
     "categories": [
       "model"
     ],
+    "maker": "openai",
     "website": "https://openai.com/codex",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2507,9 +2725,11 @@
     "categories": [
       "model"
     ],
+    "maker": "zhipu",
     "website": "https://github.com/THUDM/CogVideo",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2537,9 +2757,11 @@
     "categories": [
       "model"
     ],
+    "maker": "zhipu",
     "website": "https://github.com/THUDM/CogView3",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2567,9 +2789,13 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://cohere.com",
-    "aliases": [],
+    "aliases": [
+      "Command"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2597,9 +2823,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://cometapi.com/",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2627,9 +2855,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://comfy.org",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -2658,9 +2888,11 @@
     "categories": [
       "model"
     ],
+    "maker": "cohere",
     "website": "https://cohere.com/blog/command",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2688,9 +2920,11 @@
     "categories": [
       "agent"
     ],
+    "maker": null,
     "website": "https://commandcode.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -2717,9 +2951,11 @@
     "categories": [
       "agent"
     ],
+    "maker": "microsoft",
     "website": "https://copilot.microsoft.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2747,9 +2983,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://copilotkit.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2777,9 +3015,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://github.com/coqui-ai/TTS",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2807,9 +3047,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://www.coralbricks.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2831,9 +3073,11 @@
     "categories": [
       "app"
     ],
+    "maker": "bytedance",
     "website": "https://coze.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -2860,9 +3104,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://crewai.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2895,9 +3141,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://crusoe.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2925,9 +3173,13 @@
     "categories": [
       "agent"
     ],
+    "maker": null,
     "website": "https://cursor.com",
-    "aliases": [],
+    "aliases": [
+      "Cursor AI"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2955,9 +3207,11 @@
     "categories": [
       "model"
     ],
+    "maker": "openai",
     "website": "https://openai.com/dall-e-3",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -2985,9 +3239,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://databricks.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -3011,9 +3267,11 @@
     "categories": [
       "model"
     ],
+    "maker": "databricks",
     "website": "https://databricks.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -3047,9 +3305,11 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://decart.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -3077,9 +3337,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://deepai.org",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -3107,9 +3369,11 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://deepcogito.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -3137,9 +3401,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://deepgram.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -3170,9 +3436,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://deepinfra.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -3200,9 +3468,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://deepl.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -3231,9 +3501,13 @@
     "categories": [
       "lab"
     ],
+    "maker": "google",
     "website": "https://deepmind.google",
-    "aliases": [],
+    "aliases": [
+      "Google DeepMind"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -3262,9 +3536,13 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://deepseek.com",
-    "aliases": [],
+    "aliases": [
+      "Deep Seek"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -3292,9 +3570,11 @@
     "categories": [
       "agent"
     ],
+    "maker": null,
     "website": "https://devin.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -3322,9 +3602,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://dify.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -3354,9 +3636,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://digitalocean.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -3383,9 +3667,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://dinference.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -3407,9 +3693,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://doc2x.noedgeai.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -3437,9 +3725,13 @@
     "categories": [
       "model"
     ],
+    "maker": null,
     "website": "https://dphn.ai",
-    "aliases": [],
+    "aliases": [
+      "dphnAI"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -3466,9 +3758,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://gateway.dothoosh.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -3497,9 +3791,11 @@
     "categories": [
       "model"
     ],
+    "maker": null,
     "website": "https://studio.dots.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -3526,9 +3822,13 @@
     "categories": [
       "model"
     ],
+    "maker": "bytedance",
     "website": "https://team.doubao.com",
-    "aliases": [],
+    "aliases": [
+      "豆包"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -3556,9 +3856,11 @@
     "categories": [
       "app"
     ],
+    "maker": "luma",
     "website": "https://lumalabs.ai/dream-machine",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -3589,9 +3891,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://edenai.co",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -3615,9 +3919,14 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://elevenlabs.io",
-    "aliases": [],
+    "aliases": [
+      "Eleven Labs",
+      "11Labs"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -3644,9 +3953,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://11x.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -3677,9 +3988,11 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://elorian.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -3702,9 +4015,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://empiriolabs.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -3733,9 +4048,11 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://essential.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -3763,9 +4080,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://everruns.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -3787,9 +4106,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://docs.evroc.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -3820,9 +4141,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://exa.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -3850,9 +4173,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://fal.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -3880,9 +4205,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://tryfastgpt.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -3910,9 +4237,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://fastrouter.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -3934,9 +4263,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://featherless.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -3964,9 +4295,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://firecrawl.dev",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -3994,9 +4327,13 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://fireworks.ai",
-    "aliases": [],
+    "aliases": [
+      "Fireworks AI"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -4025,9 +4362,11 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://github.com/fishaudio",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -4054,9 +4393,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://flex.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -4083,9 +4424,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://florafauna.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -4112,9 +4455,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://flowith.io",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -4141,9 +4486,11 @@
     "categories": [
       "model"
     ],
+    "maker": "bfl",
     "website": "https://blackforestlabs.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -4170,9 +4517,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://freemodel.dev",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -4195,9 +4544,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://friendli.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -4224,9 +4575,14 @@
     "categories": [
       "model"
     ],
+    "maker": "google",
     "website": "https://deepmind.google/technologies/gemini",
-    "aliases": [],
+    "aliases": [
+      "Google Gemini",
+      "Bard"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -4259,9 +4615,11 @@
     "categories": [
       "agent"
     ],
+    "maker": "google",
     "website": "https://geminicli.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -4290,9 +4648,11 @@
     "categories": [
       "model"
     ],
+    "maker": "google",
     "website": "https://ai.google.dev/gemma",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -4320,9 +4680,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://ai-assets.gitee.com/",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -4349,9 +4711,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://github.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -4378,9 +4742,13 @@
     "categories": [
       "agent"
     ],
+    "maker": "github",
     "website": "https://github.com/features/copilot",
-    "aliases": [],
+    "aliases": [
+      "Copilot"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -4407,9 +4775,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://glama.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -4436,9 +4806,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://glif.app",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -4465,9 +4837,11 @@
     "categories": [
       "model"
     ],
+    "maker": "zhipu",
     "website": "https://huggingface.co/zai-org/GLM-4.1V-9B-Thinking",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -4495,9 +4869,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://gmicloud.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -4524,9 +4900,13 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://google.com",
-    "aliases": [],
+    "aliases": [
+      "Google AI"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -4555,9 +4935,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://cloud.google.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -4586,9 +4968,11 @@
     "categories": [
       "agent"
     ],
+    "maker": null,
     "website": "https://block.github.io/goose",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -4615,9 +4999,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://gradio.app",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -4649,9 +5035,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://greenpt.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -4679,9 +5067,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://greptile.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -4709,9 +5099,13 @@
     "categories": [
       "model"
     ],
+    "maker": "xai",
     "website": "https://grok.x.ai",
-    "aliases": [],
+    "aliases": [
+      "xAI Grok"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -4738,9 +5132,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://x.ai/bot",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -4767,9 +5163,13 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://wow.groq.com",
-    "aliases": [],
+    "aliases": [
+      "Groq Cloud"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -4796,9 +5196,13 @@
     "categories": [
       "app"
     ],
+    "maker": "minimax",
     "website": "https://hailuoai.video",
-    "aliases": [],
+    "aliases": [
+      "海螺"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -4826,9 +5230,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://haiper.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -4855,9 +5261,11 @@
     "categories": [
       "model"
     ],
+    "maker": null,
     "website": "https://happyhorse.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -4884,9 +5292,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://hedra.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -4913,9 +5323,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://helicone.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -4941,9 +5353,11 @@
     "categories": [
       "agent"
     ],
+    "maker": null,
     "website": "https://hermes-agent.nousresearch.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -4970,9 +5384,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://docs.hetzner.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -4997,9 +5413,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://www.heygen.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "lockup-light.svg",
       "dark": "lockup-dark.svg"
@@ -5022,9 +5440,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://higress.cn/",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -5052,9 +5472,11 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://huawei.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -5082,9 +5504,13 @@
     "categories": [
       "provider"
     ],
+    "maker": "huawei",
     "website": "https://huaweicloud.com",
-    "aliases": [],
+    "aliases": [
+      "华为云"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -5112,9 +5538,14 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://huggingface.co",
-    "aliases": [],
+    "aliases": [
+      "HF",
+      "Hugging Face"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -5142,9 +5573,14 @@
     "categories": [
       "model"
     ],
+    "maker": "tencent",
     "website": "https://hunyuan.tencent.com",
-    "aliases": [],
+    "aliases": [
+      "腾讯混元",
+      "Tencent Hunyuan"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -5172,9 +5608,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://hyper.charm.land",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "lockup-light.svg",
       "dark": "lockup-dark.svg"
@@ -5197,9 +5635,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://hyperbolic.xyz",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -5227,9 +5667,14 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://huggingface.co/ibm-granite",
-    "aliases": [],
+    "aliases": [
+      "Granite",
+      "watsonx"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -5256,9 +5701,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://ideogram.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -5285,9 +5732,13 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://xfyun.cn",
-    "aliases": [],
+    "aliases": [
+      "讯飞开放平台"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -5315,9 +5766,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://impossibl.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -5345,9 +5798,11 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://inceptionlabs.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -5374,9 +5829,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://inceptron.io",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -5404,9 +5861,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://platform.inco.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -5432,9 +5891,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://inferact.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -5457,9 +5918,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://inference.net",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -5486,9 +5949,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://infermatic.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -5516,9 +5981,13 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://cloud.infini-ai.com",
-    "aliases": [],
+    "aliases": [
+      "无问芯穹"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -5547,9 +6016,11 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://inflection.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -5576,9 +6047,11 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://internlm.intern-ai.org.cn",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -5606,9 +6079,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://io.net",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -5635,9 +6110,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://ionstream.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "lockup-light.svg",
       "dark": "lockup-light.svg"
@@ -5659,9 +6136,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://docs.jiekou.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "lockup-light.svg",
       "dark": "lockup-dark.svg"
@@ -5684,9 +6163,13 @@
     "categories": [
       "app"
     ],
+    "maker": "bytedance",
     "website": "https://jimeng.jianying.com",
-    "aliases": [],
+    "aliases": [
+      "即梦"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -5714,9 +6197,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://jina.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -5744,9 +6229,11 @@
     "categories": [
       "agent"
     ],
+    "maker": null,
     "website": "https://jetbrains.com/junie",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -5774,9 +6261,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://kagi.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -5803,9 +6292,11 @@
     "categories": [
       "agent"
     ],
+    "maker": null,
     "website": "https://kilo.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -5833,9 +6324,13 @@
       "model",
       "app"
     ],
+    "maker": "moonshot",
     "website": "https://kimi.moonshot.cn",
-    "aliases": [],
+    "aliases": [
+      "Kimi AI"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -5864,9 +6359,11 @@
     "categories": [
       "agent"
     ],
+    "maker": "aws",
     "website": "https://kiro.dev",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -5894,9 +6391,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://kitani.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "lockup-light.svg",
       "dark": "lockup-dark.svg"
@@ -5923,9 +6422,13 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://klingai.com",
-    "aliases": [],
+    "aliases": [
+      "可灵"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -5953,9 +6456,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://klokintegration.se",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "lockup-light.svg",
       "dark": "lockup-light.svg"
@@ -5977,9 +6482,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://kluster.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -6007,9 +6514,13 @@
     "categories": [
       "model"
     ],
+    "maker": null,
     "website": "https://kolors.kuaishou.com",
-    "aliases": [],
+    "aliases": [
+      "快手可图"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -6037,9 +6548,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://konghq.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -6064,9 +6577,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://koyeb.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -6089,9 +6604,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://krea.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -6118,9 +6635,13 @@
     "categories": [
       "model"
     ],
+    "maker": null,
     "website": "https://streamlake.ai/product/kat-coder",
-    "aliases": [],
+    "aliases": [
+      "KAT-Coder"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -6148,9 +6669,11 @@
     "categories": [
       "model"
     ],
+    "maker": null,
     "website": "https://kwaipilot.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -6178,9 +6701,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://lambdalabs.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -6207,9 +6732,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://langchain.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -6241,9 +6768,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://langfuse.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -6271,9 +6800,24 @@
     "categories": [
       "app"
     ],
+    "maker": "langchain",
     "website": "https://langchain.com/LangGraph",
     "aliases": [],
     "version": 2,
+    "former": [
+      {
+        "version": 1,
+        "since": "2026-12-29",
+        "files": [
+          "mark-black.svg",
+          "mark-dark.svg",
+          "mark-light.svg",
+          "mark-white.svg",
+          "wordmark-dark.svg",
+          "wordmark-light.svg"
+        ]
+      }
+    ],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -6300,9 +6844,11 @@
     "categories": [
       "app"
     ],
+    "maker": "langchain",
     "website": "https://langchain.com/langsmith",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -6331,9 +6877,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://lepton.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -6361,9 +6909,15 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://lgresearch.ai",
-    "aliases": [],
+    "aliases": [
+      "KMMLU",
+      "EXAONE",
+      "LG AI Research"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -6391,9 +6945,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://lightricks.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -6420,9 +6976,13 @@
     "categories": [
       "model"
     ],
+    "maker": "antgroup",
     "website": "https://www.ant-ling.com",
-    "aliases": [],
+    "aliases": [
+      "百灵"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -6451,9 +7011,11 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://liquid.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -6480,9 +7042,14 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://litellm.ai",
-    "aliases": [],
+    "aliases": [
+      "LiteLLM Proxy",
+      "BerriAI"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -6505,9 +7072,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://docs.lithosai.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "lockup-light.svg",
       "dark": "lockup-dark.svg"
@@ -6530,9 +7099,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://livekit.io",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -6560,9 +7131,14 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://github.com/ggml-org/llama.cpp",
-    "aliases": [],
+    "aliases": [
+      "llama cpp",
+      "ggml"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -6589,9 +7165,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://llamaindex.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -6619,9 +7197,11 @@
     "categories": [
       "model"
     ],
+    "maker": null,
     "website": "https://github.com/haotian-liu/LLaVA",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -6649,9 +7229,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://llmapi.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -6679,9 +7261,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://llmgateway.io",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -6708,9 +7292,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://lmstudio.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -6737,9 +7323,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://lobebase.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -6767,9 +7355,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://lobehub.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -6797,9 +7387,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://lobot.im",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -6826,9 +7418,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://logits.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -6851,9 +7445,11 @@
     "categories": [
       "model"
     ],
+    "maker": null,
     "website": "https://longcat.chat/",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -6881,9 +7477,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://lovable.dev",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -6911,9 +7509,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://lovart.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -6940,9 +7540,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://lowrouter.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -6967,9 +7569,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://lumalabs.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -7001,9 +7605,11 @@
     "categories": [
       "model"
     ],
+    "maker": null,
     "website": "https://magic.dev",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -7030,9 +7636,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://usemagpie.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -7059,9 +7667,14 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://manifest.build",
-    "aliases": [],
+    "aliases": [
+      "Manifest LLM Gateway",
+      "mnfst"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -7087,9 +7700,11 @@
     "categories": [
       "agent"
     ],
+    "maker": null,
     "website": "https://manus.im",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -7120,9 +7735,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://www.mara.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "lockup-light.svg",
       "dark": "lockup-dark.svg"
@@ -7145,9 +7762,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://withmartian.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -7174,9 +7793,22 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://mastra.ai",
     "aliases": [],
     "version": 2,
+    "former": [
+      {
+        "version": 1,
+        "since": "2026-12-29",
+        "files": [
+          "mark-dark.svg",
+          "mark-light.svg",
+          "wordmark-dark.svg",
+          "wordmark-light.svg"
+        ]
+      }
+    ],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -7203,9 +7835,13 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://modelcontextprotocol.io",
-    "aliases": [],
+    "aliases": [
+      "Model Context Protocol"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -7236,9 +7872,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://mcp.so",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -7266,9 +7904,14 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://menlo.ai",
-    "aliases": [],
+    "aliases": [
+      "Lucy",
+      "Jan-nano"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -7296,9 +7939,11 @@
     "categories": [
       "model"
     ],
+    "maker": null,
     "website": "https://meshy.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -7326,9 +7971,15 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://llama.meta.com",
-    "aliases": [],
+    "aliases": [
+      "Facebook",
+      "Llama",
+      "Meta AI"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -7362,9 +8013,11 @@
     "categories": [
       "app"
     ],
+    "maker": "meta",
     "website": "https://meta.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -7392,9 +8045,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://github.com/FoundationAgents/MetaGPT",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -7421,9 +8076,14 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://microsoft.com",
-    "aliases": [],
+    "aliases": [
+      "Microsoft AI",
+      "MSFT"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -7451,9 +8111,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://midjourney.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -7481,9 +8143,13 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://api.minimax.chat",
-    "aliases": [],
+    "aliases": [
+      "MiniMax AI"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -7512,9 +8178,14 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://mistral.ai",
-    "aliases": [],
+    "aliases": [
+      "Mistral AI",
+      "Le Chat"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -7542,9 +8213,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://docs.mixlayer.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -7566,9 +8239,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://modal.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -7592,9 +8267,13 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://modelscope.cn",
-    "aliases": [],
+    "aliases": [
+      "魔搭"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -7622,9 +8301,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://monica.im",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -7652,9 +8333,14 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://moonshot.cn",
-    "aliases": [],
+    "aliases": [
+      "月之暗面",
+      "Moonshot AI"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -7682,9 +8368,11 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://morphllm.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -7712,9 +8400,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://moxt.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -7742,9 +8432,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://docs.munito.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -7767,9 +8459,11 @@
     "categories": [
       "model"
     ],
+    "maker": "meta",
     "website": "https://muse.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -7797,9 +8491,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://myshell.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -7827,9 +8523,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://n8n.io",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -7857,9 +8555,11 @@
     "categories": [
       "model"
     ],
+    "maker": "google",
     "website": "https://gemini.google/overview/image-generation",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -7887,9 +8587,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://docs.near.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -7916,9 +8618,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://nebius.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -7948,9 +8652,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://portal.neuralwatt.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -7977,9 +8683,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://newapi.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -8007,9 +8715,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://nextbit256.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -8037,9 +8747,11 @@
     "categories": [
       "agent"
     ],
+    "maker": null,
     "website": "https://nodecode.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -8070,9 +8782,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://nokeep.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -8095,9 +8809,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://notdiamond.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -8124,9 +8840,11 @@
     "categories": [
       "app"
     ],
+    "maker": "google",
     "website": "https://notebooklm.google",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -8153,9 +8871,14 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://nousresearch.com",
-    "aliases": [],
+    "aliases": [
+      "Hermes",
+      "Nous"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -8182,9 +8905,13 @@
     "categories": [
       "model"
     ],
+    "maker": "aws",
     "website": "https://nova.amazon.com/",
-    "aliases": [],
+    "aliases": [
+      "Amazon Nova"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -8212,9 +8939,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://novelai.net",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -8241,9 +8970,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://novita.ai/",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -8271,9 +9002,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://nlpcloud.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -8301,9 +9034,14 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://nvidia.com/en-us/ai-on-rtx/chat-with-rtx-generative-ai/",
-    "aliases": [],
+    "aliases": [
+      "Nemotron",
+      "NIM"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -8331,9 +9069,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://docs.oracle.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "lockup-light.svg",
       "dark": "lockup-light.svg"
@@ -8355,9 +9095,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://ollama.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -8384,9 +9126,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://omlx.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -8413,9 +9157,14 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://openai.com",
-    "aliases": [],
+    "aliases": [
+      "ChatGPT",
+      "GPT"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -8442,9 +9191,11 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://www.openbmb.cn",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -8470,9 +9221,11 @@
     "categories": [
       "model"
     ],
+    "maker": null,
     "website": "https://huggingface.co/openchat",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -8500,9 +9253,14 @@
     "categories": [
       "agent"
     ],
+    "maker": null,
     "website": "https://openclaw.dev",
-    "aliases": [],
+    "aliases": [
+      "MoltBot",
+      "ClawdBot"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -8530,9 +9288,11 @@
     "categories": [
       "agent"
     ],
+    "maker": null,
     "website": "https://opencode.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -8559,9 +9319,11 @@
     "categories": [
       "agent"
     ],
+    "maker": null,
     "website": "https://openhands.dev",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -8589,9 +9351,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://tinyhumans.ai/openhuman",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -8618,9 +9382,13 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://openrouter.ai",
-    "aliases": [],
+    "aliases": [
+      "Open Router"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -8648,9 +9416,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://openwebui.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -8677,9 +9447,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://opper.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -8705,9 +9477,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://ornn.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "lockup-light.svg",
       "dark": "lockup-dark.svg"
@@ -8730,9 +9504,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://outerlabs.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -8754,9 +9530,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://ovhcloud.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -8780,9 +9558,11 @@
     "categories": [
       "model"
     ],
+    "maker": "google",
     "website": "https://ai.google/discover/palm2",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -8810,9 +9590,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://parasail.io/",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -8840,9 +9622,11 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://perceptron.inc",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -8869,9 +9653,14 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://perplexity.ai",
-    "aliases": [],
+    "aliases": [
+      "Sonar",
+      "pplx"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -8899,9 +9688,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://phala.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -8929,9 +9720,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://phidata.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -8959,9 +9752,11 @@
     "categories": [
       "model"
     ],
+    "maker": null,
     "website": "https://phind.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -8988,9 +9783,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://pi.dev",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -9017,9 +9814,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://pika.art",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -9046,9 +9845,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://app.pixverse.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -9076,9 +9877,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://player2.game",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -9106,9 +9909,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://poe.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -9137,9 +9942,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://pollinations.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -9167,9 +9974,11 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://poolside.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -9197,9 +10006,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://ppinfra.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -9232,9 +10043,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://docs.primalabs.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -9266,9 +10079,11 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://pruna.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -9296,9 +10111,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://ai.pydantic.dev",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -9326,9 +10143,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://www.qhaigc.net",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -9355,9 +10174,13 @@
     "categories": [
       "app"
     ],
+    "maker": "zhipu",
     "website": "https://chatglm.cn",
-    "aliases": [],
+    "aliases": [
+      "智谱清言"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -9385,9 +10208,13 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://qiniu.com",
-    "aliases": [],
+    "aliases": [
+      "七牛云"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -9415,9 +10242,11 @@
     "categories": [
       "agent"
     ],
+    "maker": "alibaba",
     "website": "https://qoder.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -9445,9 +10274,16 @@
     "categories": [
       "model"
     ],
+    "maker": "alibaba",
     "website": "https://huggingface.co/Qwen",
-    "aliases": [],
+    "aliases": [
+      "千问",
+      "Tongyi",
+      "Tongyi Qianwen",
+      "通义千问"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -9475,9 +10311,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://docs.rayline.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "lockup-light.svg",
       "dark": "lockup-dark.svg"
@@ -9500,9 +10338,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://recraft.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -9529,9 +10369,11 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://reflection.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -9561,9 +10403,11 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://reka.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -9591,9 +10435,11 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://relace.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -9620,9 +10466,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://replicate.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -9653,9 +10501,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://replit.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -9684,9 +10534,11 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://app.reve.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -9713,9 +10565,11 @@
     "categories": [
       "agent"
     ],
+    "maker": null,
     "website": "https://roocode.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -9742,9 +10596,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://runpod.io",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -9771,9 +10627,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://runwayml.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -9800,9 +10658,11 @@
     "categories": [
       "model"
     ],
+    "maker": null,
     "website": "https://github.com/RWKV",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -9831,9 +10691,11 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://sakana.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -9861,9 +10723,11 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://www.salesforce.com/artificial-intelligence",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -9885,9 +10749,13 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://sambanova.ai",
-    "aliases": [],
+    "aliases": [
+      "Samba Nova"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -9915,9 +10783,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://scaleway.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -9941,9 +10811,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://search1api.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -9971,9 +10843,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://searchapi.io",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -10000,9 +10874,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://searxng.org",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10030,9 +10906,13 @@
     "categories": [
       "model"
     ],
+    "maker": null,
     "website": "https://platform.sensenova.cn",
-    "aliases": [],
+    "aliases": [
+      "商汤"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10065,9 +10945,13 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://siliconflow.com",
-    "aliases": [],
+    "aliases": [
+      "SiliconFlow"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10095,9 +10979,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://github.com/SillyTavern",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10125,9 +11011,13 @@
     "categories": [
       "model"
     ],
+    "maker": null,
     "website": "https://skywork.ai",
-    "aliases": [],
+    "aliases": [
+      "天工"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10155,9 +11045,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://slock.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -10184,9 +11076,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://smithery.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10214,9 +11108,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://snowflake.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10244,9 +11140,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://sophnet.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10274,9 +11172,11 @@
     "categories": [
       "model"
     ],
+    "maker": "openai",
     "website": "https://platform.openai.com/docs/models/sora-2",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10304,9 +11204,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://www.sourceful.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "lockup-light.svg",
       "dark": "lockup-dark.svg"
@@ -10329,9 +11231,13 @@
     "categories": [
       "model"
     ],
+    "maker": null,
     "website": "https://xinghuo.xfyun.cn",
-    "aliases": [],
+    "aliases": [
+      "讯飞星火"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10359,9 +11265,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://speedai.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10389,9 +11297,15 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://deepmind.google/technologies/gemini",
-    "aliases": [],
+    "aliases": [
+      "StableDiffusion",
+      "Stable Diffusion",
+      "Stability AI"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10424,9 +11338,13 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://ctyun.cn/act/xirang/deepseek",
-    "aliases": [],
+    "aliases": [
+      "天翼云"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10454,9 +11372,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://www.steadyrouter.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10479,9 +11399,13 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://stepfun.com",
-    "aliases": [],
+    "aliases": [
+      "阶跃星辰"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10509,9 +11433,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://straico.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10539,9 +11465,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://streamlake.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10569,9 +11497,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://sub2api.org",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10599,9 +11529,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://submodel.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10629,9 +11561,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://app.suno.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -10658,9 +11592,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://sync.so",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -10687,9 +11623,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://tabbit.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10717,9 +11655,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://targon.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10747,9 +11687,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://tavily.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10777,9 +11719,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://teapotrouter.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10801,9 +11745,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://telnyx.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -10830,9 +11776,11 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://tencent.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10865,9 +11813,13 @@
     "categories": [
       "provider"
     ],
+    "maker": "tencent",
     "website": "https://cloud.tencent.com",
-    "aliases": [],
+    "aliases": [
+      "腾讯云"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10895,9 +11847,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://docs.tensorx.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "lockup-light.svg",
       "dark": "lockup-dark.svg"
@@ -10920,9 +11874,13 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://tiangong.cn",
-    "aliases": [],
+    "aliases": [
+      "天工"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10950,9 +11908,14 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://tii.ae",
-    "aliases": [],
+    "aliases": [
+      "Falcon",
+      "TII"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -10980,9 +11943,13 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://together.ai",
-    "aliases": [],
+    "aliases": [
+      "Together AI"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -11016,9 +11983,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://www.tokenwatt.io",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -11041,9 +12010,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://topazlabs.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -11070,9 +12041,11 @@
     "categories": [
       "agent"
     ],
+    "maker": "bytedance",
     "website": "https://trae.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -11100,9 +12073,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://tripo3d.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -11130,9 +12105,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://truefoundry.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -11159,9 +12136,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://trustedrouter.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -11184,9 +12163,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://turix.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -11213,9 +12194,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://typesafe.ai/",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -11242,9 +12225,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://udio.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -11272,9 +12257,11 @@
     "categories": [
       "model"
     ],
+    "maker": null,
     "website": "https://union-alpha.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -11303,9 +12290,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://unsloth.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -11333,9 +12322,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://unstructured.io",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -11363,9 +12354,11 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://upstage.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -11393,9 +12386,11 @@
     "categories": [
       "app"
     ],
+    "maker": "vercel",
     "website": "https://v0.dev",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -11418,9 +12413,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://vectorizer.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -11447,9 +12444,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://venice.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -11477,9 +12476,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://sdk.vercel.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -11506,9 +12507,14 @@
     "categories": [
       "provider"
     ],
+    "maker": "google",
     "website": "https://cloud.google.com/generative-ai-studio",
-    "aliases": [],
+    "aliases": [
+      "Vertex AI",
+      "Google Vertex"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -11536,9 +12542,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://vidu.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -11566,9 +12574,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://viggle.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -11595,9 +12605,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://github.com/vllm-project",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -11625,9 +12637,13 @@
     "categories": [
       "provider"
     ],
+    "maker": "bytedance",
     "website": "https://volcengine.com",
-    "aliases": [],
+    "aliases": [
+      "火山引擎"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -11656,9 +12672,11 @@
       "lab",
       "model"
     ],
+    "maker": null,
     "website": "https://voyageai.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -11687,9 +12705,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://wafer.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -11716,9 +12736,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://docs.runanywhere.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -11740,9 +12762,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://wandb.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -11770,9 +12794,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://wavespeed.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -11799,9 +12825,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://weflayr.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -11828,9 +12856,16 @@
     "categories": [
       "model"
     ],
+    "maker": "baidu",
     "website": "https://yiyan.baidu.com",
-    "aliases": [],
+    "aliases": [
+      "文心",
+      "Ernie",
+      "ERNIE Bot",
+      "文心一言"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -11858,9 +12893,13 @@
     "categories": [
       "agent"
     ],
+    "maker": null,
     "website": "https://windsurf.com",
-    "aliases": [],
+    "aliases": [
+      "Codeium"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -11887,9 +12926,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://workbuddy.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -11917,9 +12958,14 @@
     "categories": [
       "provider"
     ],
+    "maker": "cloudflare",
     "website": "https://developers.cloudflare.com/workers-ai",
-    "aliases": [],
+    "aliases": [
+      "Workers AI",
+      "Cloudflare Workers AI"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -11947,9 +12993,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://worldrouter.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -11976,9 +13024,13 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://x.ai",
-    "aliases": [],
+    "aliases": [
+      "x.ai"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -12005,9 +13057,11 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://mi.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -12031,9 +13085,11 @@
     "categories": [
       "model"
     ],
+    "maker": "xiaomi",
     "website": "https://platform.xiaomimimo.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -12060,9 +13116,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://github.com/xorbitsai/inference",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -12090,9 +13148,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://xpay.sh",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -12120,9 +13180,13 @@
     "categories": [
       "model"
     ],
+    "maker": null,
     "website": "https://github.com/Duxiaoman-DI/XuanYuan",
-    "aliases": [],
+    "aliases": [
+      "度小满轩辕"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -12150,9 +13214,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://ai.yandex.com",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -12179,9 +13245,13 @@
     "categories": [
       "model"
     ],
+    "maker": "zeroone",
     "website": "https://github.com/01-ai/Yi",
-    "aliases": [],
+    "aliases": [
+      "零一万物"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -12210,9 +13280,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://youmind.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -12239,9 +13311,13 @@
     "categories": [
       "app"
     ],
+    "maker": "tencent",
     "website": "https://yuanbao.tencent.com",
-    "aliases": [],
+    "aliases": [
+      "腾讯元宝"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -12269,9 +13345,11 @@
     "categories": [
       "app"
     ],
+    "maker": null,
     "website": "https://z.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -12298,9 +13376,11 @@
     "categories": [
       "gateway"
     ],
+    "maker": null,
     "website": "https://docs.zeldoc.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -12327,9 +13407,11 @@
     "categories": [
       "agent"
     ],
+    "maker": null,
     "website": "https://zencoder.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"
@@ -12357,9 +13439,11 @@
     "categories": [
       "provider"
     ],
+    "maker": null,
     "website": "https://zenmux.ai",
     "aliases": [],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -12386,9 +13470,13 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://lingyiwanwu.com/",
-    "aliases": [],
+    "aliases": [
+      "零一万物"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-dark.svg"
@@ -12417,9 +13505,17 @@
     "categories": [
       "lab"
     ],
+    "maker": null,
     "website": "https://zhipuai.cn",
-    "aliases": [],
+    "aliases": [
+      "智谱",
+      "Z.ai",
+      "BigModel",
+      "GLM",
+      "Zhipu AI"
+    ],
     "version": 1,
+    "former": [],
     "default": {
       "light": "mark-light.svg",
       "dark": "mark-light.svg"

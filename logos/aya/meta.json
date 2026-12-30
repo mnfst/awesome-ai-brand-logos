@@ -2,6 +2,7 @@
   "slug": "aya",
   "name": "Aya (Cohere)",
   "category": "model",
+  "maker": "cohere",
   "website": "https://cohere.com/research/aya",
   "color": null,
   "aliases": [],

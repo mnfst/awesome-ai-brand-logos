@@ -2,6 +2,7 @@
   "slug": "azureai",
   "name": "AzureAI",
   "category": "provider",
+  "maker": "microsoft",
   "website": "https://ai.azure.com",
   "color": null,
   "aliases": [],

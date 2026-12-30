@@ -2,6 +2,7 @@
   "slug": "muse",
   "name": "Muse (Meta)",
   "category": "model",
+  "maker": "meta",
   "website": "https://muse.ai",
   "color": null,
   "aliases": [],

@@ -4,7 +4,9 @@
   "category": "model",
   "website": "https://platform.sensenova.cn",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "商汤"
+  ],
   "version": 1,
   "versions": [
     {

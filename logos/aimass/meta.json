@@ -4,7 +4,9 @@
   "category": "provider",
   "website": "https://ai-maas.wair.ac.cn",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "紫东太初"
+  ],
   "version": 1,
   "versions": [
     {

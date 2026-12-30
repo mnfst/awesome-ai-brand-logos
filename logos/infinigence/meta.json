@@ -4,7 +4,9 @@
   "category": "provider",
   "website": "https://cloud.infini-ai.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "无问芯穹"
+  ],
   "version": 1,
   "versions": [
     {

@@ -2,9 +2,13 @@
   "slug": "hunyuan",
   "name": "Hunyuan (腾讯混元)",
   "category": "model",
+  "maker": "tencent",
   "website": "https://hunyuan.tencent.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "腾讯混元",
+    "Tencent Hunyuan"
+  ],
   "version": 1,
   "versions": [
     {

@@ -2,9 +2,12 @@
   "slug": "doubao",
   "name": "Doubao (豆包)",
   "category": "model",
+  "maker": "bytedance",
   "website": "https://team.doubao.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "豆包"
+  ],
   "version": 1,
   "versions": [
     {

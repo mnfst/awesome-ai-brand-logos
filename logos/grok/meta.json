@@ -2,9 +2,12 @@
   "slug": "grok",
   "name": "Grok (xAI)",
   "category": "model",
+  "maker": "xai",
   "website": "https://grok.x.ai",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "xAI Grok"
+  ],
   "version": 1,
   "versions": [
     {

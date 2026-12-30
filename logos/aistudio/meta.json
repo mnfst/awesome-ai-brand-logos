@@ -2,9 +2,12 @@
   "slug": "aistudio",
   "name": "AI Studio (Google)",
   "category": "provider",
+  "maker": "google",
   "website": "https://aistudio.google.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Google AI Studio"
+  ],
   "version": 1,
   "versions": [
     {

@@ -2,9 +2,12 @@
   "slug": "deepmind",
   "name": "DeepMind (Google)",
   "category": "lab",
+  "maker": "google",
   "website": "https://deepmind.google",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Google DeepMind"
+  ],
   "version": 1,
   "versions": [
     {

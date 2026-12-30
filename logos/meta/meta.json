@@ -4,7 +4,11 @@
   "category": "lab",
   "website": "https://llama.meta.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Facebook",
+    "Llama",
+    "Meta AI"
+  ],
   "version": 1,
   "versions": [
     {

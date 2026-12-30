@@ -2,9 +2,13 @@
   "slug": "vertexai",
   "name": "VertexAI (Google)",
   "category": "provider",
+  "maker": "google",
   "website": "https://cloud.google.com/generative-ai-studio",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Vertex AI",
+    "Google Vertex"
+  ],
   "version": 1,
   "versions": [
     {

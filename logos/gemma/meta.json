@@ -2,6 +2,7 @@
   "slug": "gemma",
   "name": "Gemma (Google)",
   "category": "model",
+  "maker": "google",
   "website": "https://ai.google.dev/gemma",
   "color": null,
   "aliases": [],

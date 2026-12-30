@@ -4,7 +4,9 @@
   "category": "app",
   "website": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "SD Webui"
+  ],
   "version": 1,
   "versions": [
     {

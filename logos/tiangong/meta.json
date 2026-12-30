@@ -4,7 +4,9 @@
   "category": "app",
   "website": "https://tiangong.cn",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "天工"
+  ],
   "version": 1,
   "versions": [
     {

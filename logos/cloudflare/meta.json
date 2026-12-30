@@ -4,7 +4,9 @@
   "category": "gateway",
   "website": "https://cloudflare.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Cloudflare AI"
+  ],
   "version": 1,
   "versions": [
     {

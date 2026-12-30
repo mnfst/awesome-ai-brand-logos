@@ -2,9 +2,12 @@
   "slug": "huaweicloud",
   "name": "HuaweiCloud (华为云)",
   "category": "provider",
+  "maker": "huawei",
   "website": "https://huaweicloud.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "华为云"
+  ],
   "version": 1,
   "versions": [
     {

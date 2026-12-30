@@ -4,7 +4,9 @@
   "category": "provider",
   "website": "https://siliconflow.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "SiliconFlow"
+  ],
   "version": 1,
   "versions": [
     {

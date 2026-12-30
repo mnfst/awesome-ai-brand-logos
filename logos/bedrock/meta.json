@@ -2,9 +2,12 @@
   "slug": "bedrock",
   "name": "Bedrock (AWS)",
   "category": "provider",
+  "maker": "aws",
   "website": "https://aws.amazon.com/bedrock",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Amazon Bedrock"
+  ],
   "version": 1,
   "versions": [
     {

@@ -2,9 +2,12 @@
   "slug": "baiducloud",
   "name": "BaiduCloud (百度智能云)",
   "category": "provider",
+  "maker": "baidu",
   "website": "https://cloud.baidu.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "百度智能云"
+  ],
   "version": 1,
   "versions": [
     {

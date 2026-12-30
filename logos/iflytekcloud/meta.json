@@ -4,7 +4,9 @@
   "category": "provider",
   "website": "https://xfyun.cn",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "讯飞开放平台"
+  ],
   "version": 1,
   "versions": [
     {

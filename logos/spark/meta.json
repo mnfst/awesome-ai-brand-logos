@@ -4,7 +4,9 @@
   "category": "model",
   "website": "https://xinghuo.xfyun.cn",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "讯飞星火"
+  ],
   "version": 1,
   "versions": [
     {

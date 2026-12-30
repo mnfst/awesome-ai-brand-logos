@@ -4,7 +4,10 @@
   "category": "lab",
   "website": "https://openai.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "ChatGPT",
+    "GPT"
+  ],
   "version": 1,
   "versions": [
     {

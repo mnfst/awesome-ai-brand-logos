@@ -2,6 +2,7 @@
   "slug": "copilot",
   "name": "Microsoft Copilot",
   "category": "agent",
+  "maker": "microsoft",
   "website": "https://copilot.microsoft.com",
   "color": null,
   "aliases": [],

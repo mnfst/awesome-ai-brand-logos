@@ -2,9 +2,12 @@
   "slug": "nova",
   "name": "Nova (AWS)",
   "category": "model",
+  "maker": "aws",
   "website": "https://nova.amazon.com/",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Amazon Nova"
+  ],
   "version": 1,
   "versions": [
     {

@@ -2,6 +2,7 @@
   "slug": "dreammachine",
   "name": "DreamMachine (Luma)",
   "category": "app",
+  "maker": "luma",
   "website": "https://lumalabs.ai/dream-machine",
   "color": null,
   "aliases": [],

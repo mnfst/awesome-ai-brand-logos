@@ -4,7 +4,10 @@
   "category": "provider",
   "website": "https://aws.amazon.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Amazon Web Services",
+    "Amazon"
+  ],
   "version": 1,
   "versions": [
     {

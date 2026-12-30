@@ -4,7 +4,9 @@
   "category": "provider",
   "website": "https://modelscope.cn",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "魔搭"
+  ],
   "version": 1,
   "versions": [
     {

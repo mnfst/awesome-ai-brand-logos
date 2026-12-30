@@ -2,6 +2,7 @@
   "slug": "v0",
   "name": "V0 (Vercel)",
   "category": "app",
+  "maker": "vercel",
   "website": "https://v0.dev",
   "color": null,
   "aliases": [],

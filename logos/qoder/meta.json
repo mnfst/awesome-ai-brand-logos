@@ -2,6 +2,7 @@
   "slug": "qoder",
   "name": "Qoder",
   "category": "agent",
+  "maker": "alibaba",
   "website": "https://qoder.com",
   "color": null,
   "aliases": [],

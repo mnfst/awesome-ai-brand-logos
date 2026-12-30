@@ -4,7 +4,10 @@
   "category": "lab",
   "website": "https://nvidia.com/en-us/ai-on-rtx/chat-with-rtx-generative-ai/",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Nemotron",
+    "NIM"
+  ],
   "version": 1,
   "versions": [
     {

@@ -4,7 +4,9 @@
   "category": "model",
   "website": "https://github.com/Duxiaoman-DI/XuanYuan",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "度小满轩辕"
+  ],
   "version": 1,
   "versions": [
     {

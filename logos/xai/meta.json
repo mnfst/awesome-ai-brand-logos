@@ -4,7 +4,9 @@
   "category": "lab",
   "website": "https://x.ai",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "x.ai"
+  ],
   "version": 1,
   "versions": [
     {

@@ -7,7 +7,10 @@
   ],
   "website": "https://mistral.ai",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Mistral AI",
+    "Le Chat"
+  ],
   "version": 1,
   "versions": [
     {

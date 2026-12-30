@@ -2,9 +2,15 @@
   "slug": "qwen",
   "name": "Qwen (千问)",
   "category": "model",
+  "maker": "alibaba",
   "website": "https://huggingface.co/Qwen",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "千问",
+    "Tongyi",
+    "Tongyi Qianwen",
+    "通义千问"
+  ],
   "version": 1,
   "versions": [
     {

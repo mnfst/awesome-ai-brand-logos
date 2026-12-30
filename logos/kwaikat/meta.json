@@ -4,7 +4,9 @@
   "category": "model",
   "website": "https://streamlake.ai/product/kat-coder",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "KAT-Coder"
+  ],
   "version": 1,
   "versions": [
     {

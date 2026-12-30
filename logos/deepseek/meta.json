@@ -7,7 +7,9 @@
   ],
   "website": "https://deepseek.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Deep Seek"
+  ],
   "version": 1,
   "versions": [
     {

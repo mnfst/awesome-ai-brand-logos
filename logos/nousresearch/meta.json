@@ -4,7 +4,10 @@
   "category": "lab",
   "website": "https://nousresearch.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Hermes",
+    "Nous"
+  ],
   "version": 1,
   "versions": [
     {

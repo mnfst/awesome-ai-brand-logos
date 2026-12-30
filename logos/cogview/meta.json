@@ -2,6 +2,7 @@
   "slug": "cogview",
   "name": "CogView",
   "category": "model",
+  "maker": "zhipu",
   "website": "https://github.com/THUDM/CogView3",
   "color": null,
   "aliases": [],

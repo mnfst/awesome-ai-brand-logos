@@ -4,7 +4,10 @@
   "category": "lab",
   "website": "https://huggingface.co/ibm-granite",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Granite",
+    "watsonx"
+  ],
   "version": 1,
   "versions": [
     {

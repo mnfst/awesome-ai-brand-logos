@@ -4,7 +4,9 @@
   "category": "gateway",
   "website": "https://aihubmix.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "推理时代"
+  ],
   "version": 1,
   "versions": [
     {

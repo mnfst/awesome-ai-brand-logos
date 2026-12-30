@@ -4,7 +4,10 @@
   "category": "lab",
   "website": "https://perplexity.ai",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Sonar",
+    "pplx"
+  ],
   "version": 1,
   "versions": [
     {

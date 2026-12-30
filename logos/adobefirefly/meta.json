@@ -4,7 +4,9 @@
   "category": "app",
   "website": "https://firefly.adobe.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Adobe"
+  ],
   "version": 1,
   "versions": [
     {

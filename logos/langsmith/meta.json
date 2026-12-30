@@ -2,6 +2,7 @@
   "slug": "langsmith",
   "name": "LangSmith (LangChain)",
   "category": "app",
+  "maker": "langchain",
   "website": "https://langchain.com/langsmith",
   "color": null,
   "aliases": [],

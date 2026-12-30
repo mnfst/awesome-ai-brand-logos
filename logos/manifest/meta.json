@@ -4,7 +4,10 @@
   "category": "gateway",
   "website": "https://manifest.build",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Manifest LLM Gateway",
+    "mnfst"
+  ],
   "version": 1,
   "versions": [
     {

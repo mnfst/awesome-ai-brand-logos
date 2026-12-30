@@ -2,9 +2,12 @@
   "slug": "ling",
   "name": "Ling (百灵)",
   "category": "model",
+  "maker": "antgroup",
   "website": "https://www.ant-ling.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "百灵"
+  ],
   "version": 1,
   "versions": [
     {

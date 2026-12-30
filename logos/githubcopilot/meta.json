@@ -2,9 +2,12 @@
   "slug": "githubcopilot",
   "name": "Github Copilot",
   "category": "agent",
+  "maker": "github",
   "website": "https://github.com/features/copilot",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Copilot"
+  ],
   "version": 1,
   "versions": [
     {

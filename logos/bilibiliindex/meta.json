@@ -2,6 +2,7 @@
   "slug": "bilibiliindex",
   "name": "Bilibili Index (Index Team)",
   "category": "model",
+  "maker": "bilibili",
   "website": "https://huggingface.co/IndexTeam",
   "color": null,
   "aliases": [],

@@ -4,7 +4,9 @@
   "category": "provider",
   "website": "https://open.bochaai.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "博查"
+  ],
   "version": 1,
   "versions": [
     {

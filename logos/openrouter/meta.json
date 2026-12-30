@@ -4,7 +4,9 @@
   "category": "gateway",
   "website": "https://openrouter.ai",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Open Router"
+  ],
   "version": 1,
   "versions": [
     {

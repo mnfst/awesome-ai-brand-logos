@@ -4,7 +4,11 @@
   "category": "lab",
   "website": "https://lgresearch.ai",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "KMMLU",
+    "EXAONE",
+    "LG AI Research"
+  ],
   "version": 1,
   "versions": [
     {

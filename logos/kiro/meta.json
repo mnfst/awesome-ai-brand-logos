@@ -2,6 +2,7 @@
   "slug": "kiro",
   "name": "Kiro",
   "category": "agent",
+  "maker": "aws",
   "website": "https://kiro.dev",
   "color": null,
   "aliases": [],

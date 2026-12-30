@@ -2,9 +2,13 @@
   "slug": "workersai",
   "name": "WorkersAI (Cloudflare)",
   "category": "provider",
+  "maker": "cloudflare",
   "website": "https://developers.cloudflare.com/workers-ai",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Workers AI",
+    "Cloudflare Workers AI"
+  ],
   "version": 1,
   "versions": [
     {

@@ -7,7 +7,9 @@
   ],
   "website": "https://baai.ac.cn",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "智源研究院"
+  ],
   "version": 1,
   "versions": [
     {

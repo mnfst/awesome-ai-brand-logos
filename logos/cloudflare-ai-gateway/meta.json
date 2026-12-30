@@ -2,6 +2,7 @@
   "slug": "cloudflare-ai-gateway",
   "name": "Cloudflare AI Gateway",
   "category": "gateway",
+  "maker": "cloudflare",
   "website": "https://developers.cloudflare.com",
   "aliases": [],
   "version": 1,

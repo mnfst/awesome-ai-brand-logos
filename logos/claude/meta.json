@@ -2,9 +2,12 @@
   "slug": "claude",
   "name": "Claude",
   "category": "model",
+  "maker": "anthropic",
   "website": "https://claude.ai",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Anthropic Claude"
+  ],
   "version": 1,
   "versions": [
     {

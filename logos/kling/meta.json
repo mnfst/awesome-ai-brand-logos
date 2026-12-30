@@ -4,7 +4,9 @@
   "category": "app",
   "website": "https://klingai.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "可灵"
+  ],
   "version": 1,
   "versions": [
     {

@@ -2,9 +2,12 @@
   "slug": "hailuo",
   "name": "Hailuo (海螺)",
   "category": "app",
+  "maker": "minimax",
   "website": "https://hailuoai.video",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "海螺"
+  ],
   "version": 1,
   "versions": [
     {

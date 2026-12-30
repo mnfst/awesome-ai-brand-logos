@@ -2,6 +2,7 @@
   "slug": "flux",
   "name": "Flux (black forest labs)",
   "category": "model",
+  "maker": "bfl",
   "website": "https://blackforestlabs.ai",
   "color": null,
   "aliases": [],

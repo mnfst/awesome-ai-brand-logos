@@ -4,7 +4,9 @@
   "category": "provider",
   "website": "https://ctyun.cn/act/xirang/deepseek",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "天翼云"
+  ],
   "version": 1,
   "versions": [
     {

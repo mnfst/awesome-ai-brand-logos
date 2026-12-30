@@ -2,9 +2,12 @@
   "slug": "bailian",
   "name": "Bailian (阿里云百炼)",
   "category": "provider",
+  "maker": "alibaba",
   "website": "https://bailian.console.aliyun.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "阿里云百炼"
+  ],
   "version": 1,
   "versions": [
     {

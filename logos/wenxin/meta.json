@@ -2,9 +2,15 @@
   "slug": "wenxin",
   "name": "Wenxin (文心)",
   "category": "model",
+  "maker": "baidu",
   "website": "https://yiyan.baidu.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "文心",
+    "Ernie",
+    "ERNIE Bot",
+    "文心一言"
+  ],
   "version": 1,
   "versions": [
     {

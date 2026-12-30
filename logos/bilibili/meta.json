@@ -4,7 +4,9 @@
   "category": "provider",
   "website": "https://github.com/bilibili",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "哔哩哔哩"
+  ],
   "version": 1,
   "versions": [
     {

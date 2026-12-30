@@ -2,9 +2,12 @@
   "slug": "yuanbao",
   "name": "Yuanbao (腾讯元宝)",
   "category": "app",
+  "maker": "tencent",
   "website": "https://yuanbao.tencent.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "腾讯元宝"
+  ],
   "version": 1,
   "versions": [
     {

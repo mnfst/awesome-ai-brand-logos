@@ -2,9 +2,12 @@
   "slug": "volcengine",
   "name": "Volcengine (火山引擎)",
   "category": "provider",
+  "maker": "bytedance",
   "website": "https://volcengine.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "火山引擎"
+  ],
   "version": 1,
   "versions": [
     {

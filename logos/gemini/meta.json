@@ -2,9 +2,13 @@
   "slug": "gemini",
   "name": "Gemini (Google)",
   "category": "model",
+  "maker": "google",
   "website": "https://deepmind.google/technologies/gemini",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Google Gemini",
+    "Bard"
+  ],
   "version": 1,
   "versions": [
     {

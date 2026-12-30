@@ -7,6 +7,18 @@ const root = new URL('../', import.meta.url);
 const logos = new URL('logos/', root);
 const entries = [];
 
+// The files of each former logo: [{ version, since, files }].
+async function former(slug, meta) {
+  const list = [];
+  for (const { version, since } of meta.versions ?? []) {
+    if (version === meta.version) continue;
+    const files = await readdir(new URL(`${slug}/v${version}/`, logos)).catch(() => []);
+    const svg = files.filter((name) => name.endsWith('.svg')).sort();
+    if (svg.length) list.push({ version, since: since ?? null, files: svg });
+  }
+  return list;
+}
+
 for (const dirent of await readdir(logos, { withFileTypes: true })) {
   if (!dirent.isDirectory()) continue;
   const meta = JSON.parse(await readFile(new URL(`${dirent.name}/meta.json`, logos), 'utf8'));
@@ -30,9 +42,13 @@ for (const dirent of await readdir(logos, { withFileTypes: true })) {
     category: meta.category,
     // Every category the brand belongs to, its main one first.
     categories: [meta.category, ...(meta.categories ?? []).filter((c) => c !== meta.category)],
+    // The brand that makes this one, when that brand is on file: OpenAI for Sora, LangChain for LangGraph.
+    maker: meta.maker ?? null,
     website: meta.website,
     aliases: meta.aliases,
     version: meta.version,
+    // Former logos, each in its folder v<N>, oldest first.
+    former: await former(dirent.name, meta),
     // The logo to show when one is enough: the mark, or the full logo when the brand has no mark.
     default: { light: light[first], dark: dark[first] },
     light,

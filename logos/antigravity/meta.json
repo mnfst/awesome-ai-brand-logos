@@ -2,6 +2,7 @@
   "slug": "antigravity",
   "name": "Antigravity (Google)",
   "category": "agent",
+  "maker": "google",
   "website": "https://antigravity.google",
   "color": null,
   "aliases": [],

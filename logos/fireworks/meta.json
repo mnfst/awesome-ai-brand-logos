@@ -4,7 +4,9 @@
   "category": "provider",
   "website": "https://fireworks.ai",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Fireworks AI"
+  ],
   "version": 1,
   "versions": [
     {

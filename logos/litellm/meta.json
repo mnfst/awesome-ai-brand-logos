@@ -3,7 +3,10 @@
   "name": "LiteLLM",
   "category": "gateway",
   "website": "https://litellm.ai",
-  "aliases": [],
+  "aliases": [
+    "LiteLLM Proxy",
+    "BerriAI"
+  ],
   "version": 1,
   "versions": [
     {

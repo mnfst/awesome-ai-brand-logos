@@ -4,7 +4,11 @@
   "category": "lab",
   "website": "https://deepmind.google/technologies/gemini",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "StableDiffusion",
+    "Stable Diffusion",
+    "Stability AI"
+  ],
   "version": 1,
   "versions": [
     {

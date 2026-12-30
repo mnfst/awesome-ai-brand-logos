@@ -4,7 +4,9 @@
   "category": "provider",
   "website": "https://wow.groq.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Groq Cloud"
+  ],
   "version": 1,
   "versions": [
     {

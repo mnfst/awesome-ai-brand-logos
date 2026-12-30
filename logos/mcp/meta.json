@@ -4,7 +4,9 @@
   "category": "app",
   "website": "https://modelcontextprotocol.io",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Model Context Protocol"
+  ],
   "version": 1,
   "versions": [
     {

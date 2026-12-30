@@ -2,6 +2,7 @@
   "slug": "langgraph",
   "name": "LangGraph (LangChain)",
   "category": "app",
+  "maker": "langchain",
   "website": "https://langchain.com/LangGraph",
   "color": null,
   "aliases": [],

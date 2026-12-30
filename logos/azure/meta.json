@@ -2,9 +2,14 @@
   "slug": "azure",
   "name": "Microsoft Azure",
   "category": "provider",
+  "maker": "microsoft",
   "website": "https://azure.microsoft.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Azure",
+    "Azure AI",
+    "Azure OpenAI"
+  ],
   "version": 1,
   "versions": [
     {

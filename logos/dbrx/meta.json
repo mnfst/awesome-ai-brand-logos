@@ -2,6 +2,7 @@
   "slug": "dbrx",
   "name": "DBRX (Databricks)",
   "category": "model",
+  "maker": "databricks",
   "website": "https://databricks.com",
   "color": null,
   "aliases": [],

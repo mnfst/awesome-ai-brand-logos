@@ -4,7 +4,9 @@
   "category": "lab",
   "website": "https://cohere.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Command"
+  ],
   "version": 1,
   "versions": [
     {

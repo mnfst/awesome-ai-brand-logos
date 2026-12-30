@@ -2,6 +2,7 @@
   "slug": "glmv",
   "name": "GLM-V",
   "category": "model",
+  "maker": "zhipu",
   "website": "https://huggingface.co/zai-org/GLM-4.1V-9B-Thinking",
   "color": null,
   "aliases": [],

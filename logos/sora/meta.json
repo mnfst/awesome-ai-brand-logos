@@ -2,6 +2,7 @@
   "slug": "sora",
   "name": "Sora (OpenAI)",
   "category": "model",
+  "maker": "openai",
   "website": "https://platform.openai.com/docs/models/sora-2",
   "color": null,
   "aliases": [],

@@ -4,7 +4,9 @@
   "category": "agent",
   "website": "https://windsurf.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Codeium"
+  ],
   "version": 1,
   "versions": [
     {

@@ -2,9 +2,12 @@
   "slug": "chatglm",
   "name": "ChatGLM (智谱)",
   "category": "model",
+  "maker": "zhipu",
   "website": "https://github.com/THUDM/ChatGLM-6B",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "智谱"
+  ],
   "version": 1,
   "versions": [
     {

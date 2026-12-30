@@ -2,6 +2,7 @@
   "slug": "nanobanana",
   "name": "Nano Banana (Google)",
   "category": "model",
+  "maker": "google",
   "website": "https://gemini.google/overview/image-generation",
   "color": null,
   "aliases": [],

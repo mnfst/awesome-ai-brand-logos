@@ -2,9 +2,12 @@
   "slug": "qingyan",
   "name": "Qingyan (智谱清言)",
   "category": "app",
+  "maker": "zhipu",
   "website": "https://chatglm.cn",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "智谱清言"
+  ],
   "version": 1,
   "versions": [
     {

@@ -2,6 +2,7 @@
   "slug": "palm",
   "name": "PaLM (Google)",
   "category": "model",
+  "maker": "google",
   "website": "https://ai.google/discover/palm2",
   "color": null,
   "aliases": [],

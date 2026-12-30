@@ -4,7 +4,10 @@
   "category": "lab",
   "website": "https://tii.ae",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Falcon",
+    "TII"
+  ],
   "version": 1,
   "versions": [
     {

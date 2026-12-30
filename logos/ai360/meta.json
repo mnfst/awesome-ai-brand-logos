@@ -4,7 +4,9 @@
   "category": "provider",
   "website": "https://ai.360.com/",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "360智脑"
+  ],
   "version": 1,
   "versions": [
     {

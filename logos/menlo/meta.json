@@ -4,7 +4,10 @@
   "category": "provider",
   "website": "https://menlo.ai",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Lucy",
+    "Jan-nano"
+  ],
   "version": 1,
   "versions": [
     {

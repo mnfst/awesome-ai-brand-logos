@@ -2,9 +2,12 @@
   "slug": "jimeng",
   "name": "Jimeng (即梦)",
   "category": "app",
+  "maker": "bytedance",
   "website": "https://jimeng.jianying.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "即梦"
+  ],
   "version": 1,
   "versions": [
     {

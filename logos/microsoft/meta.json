@@ -4,7 +4,10 @@
   "category": "lab",
   "website": "https://microsoft.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Microsoft AI",
+    "MSFT"
+  ],
   "version": 1,
   "versions": [
     {

@@ -6,9 +6,12 @@
     "model",
     "app"
   ],
+  "maker": "moonshot",
   "website": "https://kimi.moonshot.cn",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Kimi AI"
+  ],
   "version": 1,
   "versions": [
     {

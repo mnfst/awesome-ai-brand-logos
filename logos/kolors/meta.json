@@ -4,7 +4,9 @@
   "category": "model",
   "website": "https://kolors.kuaishou.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "快手可图"
+  ],
   "version": 1,
   "versions": [
     {

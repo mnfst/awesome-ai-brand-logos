@@ -4,7 +4,9 @@
   "category": "provider",
   "website": "https://qiniu.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "七牛云"
+  ],
   "version": 1,
   "versions": [
     {

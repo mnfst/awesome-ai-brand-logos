@@ -4,7 +4,9 @@
   "category": "lab",
   "website": "https://anthropic.com",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Claude"
+  ],
   "version": 1,
   "versions": [
     {

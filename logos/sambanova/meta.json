@@ -4,7 +4,9 @@
   "category": "provider",
   "website": "https://sambanova.ai",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Samba Nova"
+  ],
   "version": 1,
   "versions": [
     {

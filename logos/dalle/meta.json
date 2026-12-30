@@ -2,6 +2,7 @@
   "slug": "dalle",
   "name": "DALL·E (OpenAI)",
   "category": "model",
+  "maker": "openai",
   "website": "https://openai.com/dall-e-3",
   "color": null,
   "aliases": [],

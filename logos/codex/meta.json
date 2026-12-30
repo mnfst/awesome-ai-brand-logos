@@ -2,6 +2,7 @@
   "slug": "codex",
   "name": "Codex (OpenAI)",
   "category": "model",
+  "maker": "openai",
   "website": "https://openai.com/codex",
   "color": null,
   "aliases": [],

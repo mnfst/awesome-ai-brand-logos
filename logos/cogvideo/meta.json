@@ -2,6 +2,7 @@
   "slug": "cogvideo",
   "name": "CogVideo",
   "category": "model",
+  "maker": "zhipu",
   "website": "https://github.com/THUDM/CogVideo",
   "color": null,
   "aliases": [],

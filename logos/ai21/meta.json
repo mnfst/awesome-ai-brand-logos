@@ -7,7 +7,10 @@
   ],
   "website": "https://huggingface.co/ai21labs",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "Jamba",
+    "AI21"
+  ],
   "version": 1,
   "versions": [
     {

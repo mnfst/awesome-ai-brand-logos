@@ -4,7 +4,9 @@
   "category": "model",
   "website": "https://dphn.ai",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "dphnAI"
+  ],
   "version": 1,
   "versions": [
     {

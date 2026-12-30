@@ -2,6 +2,7 @@
   "slug": "geminicli",
   "name": "Gemini CLI",
   "category": "agent",
+  "maker": "google",
   "website": "https://geminicli.com",
   "color": null,
   "aliases": [],

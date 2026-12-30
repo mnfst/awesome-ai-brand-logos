@@ -4,7 +4,9 @@
   "category": "lab",
   "website": "https://bfl.ai",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "bfl"
+  ],
   "version": 1,
   "versions": [
     {

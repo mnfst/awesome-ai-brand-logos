@@ -4,7 +4,9 @@
   "category": "model",
   "website": "https://skywork.ai",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "天工"
+  ],
   "version": 1,
   "versions": [
     {

@@ -2,9 +2,12 @@
   "slug": "yi",
   "name": "Yi (零一万物)",
   "category": "model",
+  "maker": "zeroone",
   "website": "https://github.com/01-ai/Yi",
   "color": null,
-  "aliases": [],
+  "aliases": [
+    "零一万物"
+  ],
   "version": 1,
   "versions": [
     {

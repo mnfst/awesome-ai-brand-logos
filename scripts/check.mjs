@@ -4,6 +4,7 @@
 //   node scripts/check.mjs                  every brand, files and meta.json only
 //   node scripts/check.mjs --render         also draws each file on its page and refuses one that cannot be seen
 //   node scripts/check.mjs --render a b     only the brands a and b
+import { existsSync } from 'node:fs';
 import { readdir, readFile, stat } from 'node:fs/promises';
 import { optimize } from 'svgo';
 
@@ -70,6 +71,8 @@ for (const slug of wanted) {
   for (const extra of meta.categories ?? []) if (!CATEGORIES.includes(extra)) problems.push(`${slug}: unknown category "${extra}" in categories`);
   if (meta.website !== null && !/^https?:\/\/[^\s]+$/.test(meta.website ?? '')) problems.push(`${slug}: website is not a link`);
   if (!Array.isArray(meta.aliases)) problems.push(`${slug}: aliases is not a list`);
+  else if (meta.aliases.some((alias) => typeof alias !== 'string' || !alias.trim())) problems.push(`${slug}: an alias is empty`);
+  if (meta.maker !== undefined && (meta.maker === slug || !existsSync(new URL(`../logos/${meta.maker}/meta.json`, import.meta.url)))) problems.push(`${slug}: maker "${meta.maker}" is not another brand of this repository`);
   if (!Number.isInteger(meta.version) || meta.version < 1) problems.push(`${slug}: version is not a whole number`);
   if (!Array.isArray(meta.versions) || meta.versions.at(-1)?.version !== meta.version) problems.push(`${slug}: versions does not end with version ${meta.version}`);
 
