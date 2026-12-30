@@ -5,33 +5,40 @@
   "website": "https://mastra.ai",
   "color": null,
   "aliases": [],
-  "version": 1,
+  "version": 2,
   "versions": [
     {
       "version": 1,
       "since": "2026-12-29"
+    },
+    {
+      "version": 2,
+      "since": "2026-12-30"
     }
   ],
   "files": {
+    "lockup-dark.svg": {
+      "origin": "official",
+      "source": "Given by hand: the Mastra logo kit (Mastra_Logo_0.svg, white)"
+    },
+    "lockup-light.svg": {
+      "origin": "official",
+      "source": "Given by hand: the Mastra logo kit (Mastra_Logo_0.svg, black)"
+    },
     "mark-dark.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (mastra.svg)"
+      "origin": "official",
+      "source": "Given by hand: the Mastra logo kit (Mastra_Symbol_0.svg)",
+      "adapted": "Painted white for a dark page, as the kit does for the full logo"
     },
     "mark-light.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (mastra.svg)"
-    },
-    "wordmark-dark.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (mastra-text.svg)"
-    },
-    "wordmark-light.svg": {
-      "origin": "lobe-icons",
-      "license": "MIT",
-      "source": "https://github.com/lobehub/lobe-icons (mastra-text.svg)"
+      "origin": "official",
+      "source": "Given by hand: the Mastra logo kit (Mastra_Symbol_0.svg)"
     }
+  },
+  "taken": {
+    "on": "2026-12-30",
+    "via": "press",
+    "from": "https://mastra.ai",
+    "hash": "9aebd3ede0baabc1"
   }
 }
