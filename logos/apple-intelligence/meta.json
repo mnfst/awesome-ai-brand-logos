@@ -12,9 +12,6 @@
     }
   ],
   "files": {
-    "mark-dark.svg": {},
-    "mark-light.svg": {},
-    "wordmark-dark.svg": {},
-    "wordmark-light.svg": {}
+    "mark-light.svg": {}
   }
 }
