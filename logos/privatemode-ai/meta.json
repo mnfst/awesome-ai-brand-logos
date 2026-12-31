@@ -1,0 +1,18 @@
+{
+  "slug": "privatemode-ai",
+  "name": "Privatemode",
+  "category": "provider",
+  "website": "https://docs.privatemode.ai",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-31"
+    }
+  ],
+  "files": {
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {}
+  }
+}
