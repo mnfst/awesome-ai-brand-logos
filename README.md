@@ -20,14 +20,14 @@ and at most 1024 px wide.
 
 | Shape      | What it is                              | Example |
 | ---------- | --------------------------------------- | ------- |
-| `mark`     | The symbol alone                        | <picture><source media="(prefers-color-scheme: dark)" srcset="logos/mcp/mark-dark.svg"><img src="logos/mcp/mark-light.svg" height="28" alt="Model Context Protocol mark"></picture> |
-| `wordmark` | The name in its lettering               | <picture><source media="(prefers-color-scheme: dark)" srcset="logos/mcp/wordmark-dark.svg"><img src="logos/mcp/wordmark-light.svg" height="22" alt="Model Context Protocol wordmark"></picture> |
-| `lockup`   | The full logo, the symbol with the name | <picture><source media="(prefers-color-scheme: dark)" srcset="logos/mcp/lockup-dark.svg"><img src="logos/mcp/lockup-light.svg" height="28" alt="Model Context Protocol lockup"></picture> |
+| `mark`     | The symbol alone                        | <img src="logos/gemini/mark-light.svg" height="28" alt="Gemini mark"> |
+| `wordmark` | The name in its lettering               | <picture><source media="(prefers-color-scheme: dark)" srcset="logos/gemini/wordmark-dark.svg"><img src="logos/gemini/wordmark-light.svg" height="22" alt="Gemini wordmark"></picture> |
+| `lockup`   | The full logo, the symbol with the name | <img src="logos/gemini/lockup-light.svg" height="28" alt="Gemini lockup"> |
 
 | Page    | What it is                                                | Example |
 | ------- | --------------------------------------------------------- | ------- |
-| `light` | The logo to show on a light page                          | <img src=".github/examples/page-light.svg" height="48" alt="Model Context Protocol lockup on a light page"> |
-| `dark`  | The logo to show on a dark page, when the brand draws one | <img src=".github/examples/page-dark.svg" height="48" alt="Model Context Protocol lockup on a dark page"> |
+| `light` | The logo to show on a light page                          | <img src=".github/examples/page-light.svg" height="48" alt="Gemini wordmark on a light page"> |
+| `dark`  | The logo to show on a dark page, when the brand draws one | <img src=".github/examples/page-dark.svg" height="48" alt="Gemini wordmark on a dark page"> |
 
 A brand has only the shapes its owner draws. When a brand has no `dark` file, its `light`
 file reads on both pages. Some brands also have a `black` and a `white` file, the logo in
