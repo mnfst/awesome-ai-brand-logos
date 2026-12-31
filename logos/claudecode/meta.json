@@ -14,7 +14,10 @@
     }
   ],
   "files": {
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {},
     "mark-black.svg": {},
+    "mark-dark.svg": {},
     "mark-light.svg": {},
     "mark-white.svg": {},
     "wordmark-dark.svg": {},
