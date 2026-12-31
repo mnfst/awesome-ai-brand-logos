@@ -12,11 +12,7 @@
     }
   ],
   "files": {
-    "lockup-dark.svg": {
-      "licence": "Public domain"
-    },
-    "lockup-light.svg": {
-      "licence": "Public domain"
-    }
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {}
   }
 }
