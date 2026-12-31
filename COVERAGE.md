@@ -2,17 +2,17 @@
 
 Which brands have a logo in this repository and which still wait for one. This file is rebuilt after every merge.
 
-**424 brands are ready to use. 282 wait for a logo, 32 of them with an open issue.**
+**432 brands are ready to use. 274 wait for a logo, 24 of them with an open issue.**
 
 | Category | Ready | Waiting | With an issue |
 | --- | ---: | ---: | ---: |
-| [Labs](#labs) | 64 | 29 | 5 |
-| [Providers](#providers) | 150 | 156 | 14 |
-| [Gateways](#gateways) | 32 | 47 | 4 |
+| [Labs](#labs) | 66 | 27 | 3 |
+| [Providers](#providers) | 155 | 151 | 9 |
+| [Gateways](#gateways) | 33 | 46 | 3 |
 | [Models](#models) | 75 | 14 | 1 |
 | [Agents](#agents) | 27 | 10 | 3 |
 | [Apps and tools](#apps-and-tools) | 104 | 26 | 5 |
-| **All brands** | **424** | **282** | **32** |
+| **All brands** | **432** | **274** | **24** |
 
 A brand filed under two categories counts as ready in both, so the Ready column adds up to more than the total.
 
@@ -20,7 +20,7 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 
 ## Labs
 
-64 ready, 29 waiting.
+66 ready, 27 waiting.
 
 | Brand | State | Issue |
 | --- | --- | --- |
@@ -41,10 +41,8 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [MBZUAI](https://mbzuai.ac.ae) | Not tried yet |  |
 | [MindLab](https://www.mindlab.im) | Not tried yet |  |
 | [NeoSmith](https://neosmith.ai) | Logo wanted | [#9](https://github.com/mnfst/awesome-llm-provider-logos/issues/9) |
-| [Nomic AI](https://www.nomic.ai) | Logo wanted | [#31](https://github.com/mnfst/awesome-llm-provider-logos/issues/31) |
 | [PlayHT](https://play.ht) | Not tried yet |  |
 | [Preferred Networks](https://www.preferred.jp) | Not tried yet |  |
-| [Recursive](https://recursive.com) | Logo wanted | [#17](https://github.com/mnfst/awesome-llm-provider-logos/issues/17) |
 | [Respeecher](https://www.respeecher.com) | Not tried yet |  |
 | [rinna](https://rinna.co.jp) | Not tried yet |  |
 | [River](https://river.ai) | Not tried yet |  |
@@ -56,7 +54,7 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 
 ## Providers
 
-150 ready, 156 waiting.
+155 ready, 151 waiting.
 
 | Brand | State | Issue |
 | --- | --- | --- |
@@ -87,7 +85,6 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [Clarifai](https://www.clarifai.com) | Not tried yet |  |
 | [Claudinio](https://claudin.io) | Not tried yet |  |
 | [CloudFerro Sherlock](https://docs.cloudferro.com) | Not tried yet |  |
-| [Cloudsway](https://www.cloudsway.ai) | Logo wanted | [#32](https://github.com/mnfst/awesome-llm-provider-logos/issues/32) |
 | [Confidential AI](https://confidential.ai) | Not tried yet |  |
 | [CoreWeave](https://docs.coreweave.com) | Not tried yet |  |
 | [Cortecs](https://api.cortecs.ai) | Not tried yet |  |
@@ -117,7 +114,6 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [Inference Cooperative](https://inference.coop) | Not tried yet |  |
 | Inference.net | Not tried yet |  |
 | [Inferris](https://inferris.ai) | Not tried yet |  |
-| [InferX](https://model.inferx.net) | Logo wanted | [#21](https://github.com/mnfst/awesome-llm-provider-logos/issues/21) |
 | [Infomaniak](https://www.infomaniak.com) | Not tried yet |  |
 | [Inworld](https://inworld.ai) | Not tried yet |  |
 | [Isoquant](https://isoquant.ai) | Not tried yet |  |
@@ -147,7 +143,6 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [Modular](https://docs.modular.com) | Not tried yet |  |
 | [Moneo](https://moneo.one) | Not tried yet |  |
 | Motif Technologies | Not tried yet |  |
-| [NaN](https://nan.builders) | Logo wanted | [#39](https://github.com/mnfst/awesome-llm-provider-logos/issues/39) |
 | [Neon](https://neon.com) | Not tried yet |  |
 | [Nex AGI](https://api.nex-agi.cn) | Logo wanted | [#24](https://github.com/mnfst/awesome-llm-provider-logos/issues/24) |
 | [Nscale](https://www.nscale.com) | Not tried yet |  |
@@ -177,7 +172,6 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | publicai | Not tried yet |  |
 | Quiver | Not tried yet |  |
 | RadixArk | Not tried yet |  |
-| [Refuseless](https://docs.refuseless.com) | Logo wanted | [#40](https://github.com/mnfst/awesome-llm-provider-logos/issues/40) |
 | [Regolo AI](https://docs.regolo.ai) | Not tried yet |  |
 | resetdata | Not tried yet |  |
 | [Respira](https://respira.press) | Not tried yet |  |
@@ -201,7 +195,6 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [Tenstorrent](https://console.tenstorrent.com) | Not tried yet |  |
 | [Tinfoil](https://docs.tinfoil.sh) | Not tried yet |  |
 | TNG | Not tried yet |  |
-| [ToAPIs](https://docs.toapis.com) | Logo wanted | [#23](https://github.com/mnfst/awesome-llm-provider-logos/issues/23) |
 | [TokenGo](https://www.tokengo.com) | Logo wanted | [#42](https://github.com/mnfst/awesome-llm-provider-logos/issues/42) |
 | [TrustedTokens](https://trustedtokens.eu) | Not tried yet |  |
 | [UncensuredAI](https://uncensuredai.com) | Not tried yet |  |
@@ -219,7 +212,7 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 
 ## Gateways
 
-32 ready, 47 waiting.
+33 ready, 46 waiting.
 
 | Brand | State | Issue |
 | --- | --- | --- |
@@ -249,7 +242,6 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [OrcaRouter](https://docs.orcarouter.ai) | Not tried yet |  |
 | [Phase Router](https://router.phase.xyz) | Not tried yet |  |
 | [Portkey](https://portkey.ai) | Logo wanted | [#14](https://github.com/mnfst/awesome-llm-provider-logos/issues/14) |
-| [Requesty](https://requesty.ai) | Logo wanted | [#13](https://github.com/mnfst/awesome-llm-provider-logos/issues/13) |
 | [Respan](https://respan.ai) | Not tried yet |  |
 | [routing.run](https://app.routing.run) | Not tried yet |  |
 | [RuAPI](https://www.ruapi.ai) | Logo wanted | [#20](https://github.com/mnfst/awesome-llm-provider-logos/issues/20) |

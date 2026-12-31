@@ -2622,6 +2622,32 @@
     ]
   },
   {
+    "slug": "cloudsway",
+    "name": "Cloudsway",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "maker": null,
+    "website": "https://www.cloudsway.ai",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg"
+    },
+    "files": [
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "codebuddy",
     "name": "CodeBuddy",
     "category": "agent",
@@ -6006,6 +6032,33 @@
     ]
   },
   {
+    "slug": "inferx",
+    "name": "InferX",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "maker": null,
+    "website": "https://model.inferx.net",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg"
+    },
+    "files": [
+      "mark-dark.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "infinigence",
     "name": "Infinigence (无问芯穹)",
     "category": "provider",
@@ -8580,6 +8633,33 @@
     ]
   },
   {
+    "slug": "nan",
+    "name": "NaN",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "maker": null,
+    "website": "https://nan.builders",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "wordmark-light.svg",
+      "dark": "wordmark-dark.svg"
+    },
+    "light": {
+      "wordmark": "wordmark-light.svg"
+    },
+    "dark": {
+      "wordmark": "wordmark-dark.svg"
+    },
+    "files": [
+      "wordmark-dark.svg",
+      "wordmark-light.svg"
+    ]
+  },
+  {
     "slug": "nanobanana",
     "name": "Nano Banana (Google)",
     "category": "model",
@@ -8830,6 +8910,32 @@
     },
     "files": [
       "mark-dark.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
+    "slug": "nomic-ai",
+    "name": "Nomic AI",
+    "category": "lab",
+    "categories": [
+      "lab"
+    ],
+    "maker": null,
+    "website": "https://www.nomic.ai",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg"
+    },
+    "files": [
       "mark-light.svg"
     ]
   },
@@ -10394,6 +10500,37 @@
     ]
   },
   {
+    "slug": "recursive",
+    "name": "Recursive",
+    "category": "lab",
+    "categories": [
+      "lab"
+    ],
+    "maker": null,
+    "website": "https://recursive.com",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg",
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
+      "mark-dark.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "reflection",
     "name": "Reflection",
     "category": "lab",
@@ -10424,6 +10561,32 @@
       "mark-white.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "refuseless",
+    "name": "Refuseless",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "maker": null,
+    "website": "https://docs.refuseless.com",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg"
+    },
+    "files": [
+      "mark-light.svg"
     ]
   },
   {
@@ -10555,6 +10718,33 @@
       "mark-white.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "requesty",
+    "name": "Requesty",
+    "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
+    "maker": null,
+    "website": "https://requesty.ai",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg"
+    },
+    "files": [
+      "mark-dark.svg",
+      "mark-light.svg"
     ]
   },
   {
@@ -11992,6 +12182,32 @@
       "mark-white.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "toapis",
+    "name": "ToAPIs",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "maker": null,
+    "website": "https://docs.toapis.com",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg"
+    },
+    "files": [
+      "mark-light.svg"
     ]
   },
   {
