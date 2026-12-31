@@ -1007,6 +1007,32 @@
     ]
   },
   {
+    "slug": "apple-intelligence",
+    "name": "Apple Intelligence",
+    "category": "app",
+    "categories": [
+      "app"
+    ],
+    "maker": null,
+    "website": "https://www.apple.com/apple-intelligence",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg"
+    },
+    "files": [
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "arcee",
     "name": "Arcee",
     "category": "lab",
@@ -10681,6 +10707,33 @@
       "mark-white.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "sail-research",
+    "name": "Sail Research",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "maker": null,
+    "website": "https://www.sailresearch.com",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
     ]
   },
   {

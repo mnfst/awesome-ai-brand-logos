@@ -140,7 +140,7 @@ The companies that train models.
 </tr>
 </table>
 
-### Providers (149)
+### Providers (150)
 
 The services that run models.
 
@@ -300,44 +300,45 @@ The services that run models.
 <tr>
 <td align="center" width="140"><a href="logos/replicate"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/replicate/mark-dark.svg"><img src="logos/replicate/mark-light.svg" width="48" height="48" alt="Replicate"></picture></a><br><sub>Replicate</sub></td>
 <td align="center" width="140"><a href="logos/runpod"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/runpod/mark-dark.svg"><img src="logos/runpod/mark-light.svg" width="48" height="48" alt="RunPod"></picture></a><br><sub>RunPod</sub></td>
+<td align="center" width="140"><a href="logos/sail-research"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/sail-research/lockup-dark.svg"><img src="logos/sail-research/lockup-light.svg" width="48" height="48" alt="Sail Research"></picture></a><br><sub>Sail Research</sub></td>
 <td align="center" width="140"><a href="logos/sambanova"><img src="logos/sambanova/mark-light.svg" width="48" height="48" alt="SambaNova"></a><br><sub>SambaNova</sub></td>
 <td align="center" width="140"><a href="logos/scaleway"><img src="logos/scaleway/mark-light.svg" width="48" height="48" alt="Scaleway"></a><br><sub>Scaleway</sub></td>
 <td align="center" width="140"><a href="logos/search1api"><img src="logos/search1api/mark-light.svg" width="48" height="48" alt="Search1API"></a><br><sub>Search1API</sub></td>
-<td align="center" width="140"><a href="logos/searchapi"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/searchapi/mark-dark.svg"><img src="logos/searchapi/mark-light.svg" width="48" height="48" alt="SearchApi"></picture></a><br><sub>SearchApi</sub></td>
 </tr>
 <tr>
+<td align="center" width="140"><a href="logos/searchapi"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/searchapi/mark-dark.svg"><img src="logos/searchapi/mark-light.svg" width="48" height="48" alt="SearchApi"></picture></a><br><sub>SearchApi</sub></td>
 <td align="center" width="140"><a href="logos/searxng"><img src="logos/searxng/mark-light.svg" width="48" height="48" alt="SearXNG"></a><br><sub>SearXNG</sub></td>
 <td align="center" width="140"><a href="logos/siliconcloud"><img src="logos/siliconcloud/mark-light.svg" width="48" height="48" alt="SiliconCloud (SiliconFlow)"></a><br><sub>SiliconCloud</sub></td>
 <td align="center" width="140"><a href="logos/snowflake"><img src="logos/snowflake/mark-light.svg" width="48" height="48" alt="Snowflake"></a><br><sub>Snowflake</sub></td>
 <td align="center" width="140"><a href="logos/sophnet"><img src="logos/sophnet/mark-light.svg" width="48" height="48" alt="SophNet"></a><br><sub>SophNet</sub></td>
 <td align="center" width="140"><a href="logos/speedai"><img src="logos/speedai/mark-light.svg" width="48" height="48" alt="SpeedAI"></a><br><sub>SpeedAI</sub></td>
-<td align="center" width="140"><a href="logos/statecloud"><img src="logos/statecloud/mark-light.svg" width="48" height="48" alt="StateCloud (天翼云)"></a><br><sub>StateCloud</sub></td>
 </tr>
 <tr>
+<td align="center" width="140"><a href="logos/statecloud"><img src="logos/statecloud/mark-light.svg" width="48" height="48" alt="StateCloud (天翼云)"></a><br><sub>StateCloud</sub></td>
 <td align="center" width="140"><a href="logos/straico"><img src="logos/straico/mark-light.svg" width="48" height="48" alt="Straico"></a><br><sub>Straico</sub></td>
 <td align="center" width="140"><a href="logos/streamlake"><img src="logos/streamlake/mark-light.svg" width="48" height="48" alt="StreamLake"></a><br><sub>StreamLake</sub></td>
 <td align="center" width="140"><a href="logos/sub2api"><img src="logos/sub2api/mark-light.svg" width="48" height="48" alt="Sub2API"></a><br><sub>Sub2API</sub></td>
 <td align="center" width="140"><a href="logos/submodel"><img src="logos/submodel/mark-light.svg" width="48" height="48" alt="SubModel"></a><br><sub>SubModel</sub></td>
 <td align="center" width="140"><a href="logos/targon"><img src="logos/targon/mark-light.svg" width="48" height="48" alt="Targon"></a><br><sub>Targon</sub></td>
-<td align="center" width="140"><a href="logos/telnyx"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/telnyx/mark-dark.svg"><img src="logos/telnyx/mark-light.svg" width="48" height="48" alt="Telnyx"></picture></a><br><sub>Telnyx</sub></td>
 </tr>
 <tr>
+<td align="center" width="140"><a href="logos/telnyx"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/telnyx/mark-dark.svg"><img src="logos/telnyx/mark-light.svg" width="48" height="48" alt="Telnyx"></picture></a><br><sub>Telnyx</sub></td>
 <td align="center" width="140"><a href="logos/tencentcloud"><img src="logos/tencentcloud/mark-light.svg" width="48" height="48" alt="TencentCloud (腾讯云)"></a><br><sub>TencentCloud</sub></td>
 <td align="center" width="140"><a href="logos/tensorx"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/tensorx/lockup-dark.svg"><img src="logos/tensorx/lockup-light.svg" width="48" height="48" alt="TensorX"></picture></a><br><sub>TensorX</sub></td>
 <td align="center" width="140"><a href="logos/together"><img src="logos/together/mark-light.svg" width="48" height="48" alt="together.ai"></a><br><sub>together.ai</sub></td>
 <td align="center" width="140"><a href="logos/tokenwatt"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/tokenwatt/mark-dark.svg"><img src="logos/tokenwatt/mark-light.svg" width="48" height="48" alt="TokenWatt"></picture></a><br><sub>TokenWatt</sub></td>
 <td align="center" width="140"><a href="logos/typesafeai"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/typesafeai/mark-dark.svg"><img src="logos/typesafeai/mark-light.svg" width="48" height="48" alt="TypeSafe AI"></picture></a><br><sub>TypeSafe AI</sub></td>
-<td align="center" width="140"><a href="logos/unsloth"><img src="logos/unsloth/mark-light.svg" width="48" height="48" alt="Unsloth"></a><br><sub>Unsloth</sub></td>
 </tr>
 <tr>
+<td align="center" width="140"><a href="logos/unsloth"><img src="logos/unsloth/mark-light.svg" width="48" height="48" alt="Unsloth"></a><br><sub>Unsloth</sub></td>
 <td align="center" width="140"><a href="logos/vertexai"><img src="logos/vertexai/mark-light.svg" width="48" height="48" alt="VertexAI (Google)"></a><br><sub>VertexAI</sub></td>
 <td align="center" width="140"><a href="logos/vllm"><img src="logos/vllm/mark-light.svg" width="48" height="48" alt="vLLM"></a><br><sub>vLLM</sub></td>
 <td align="center" width="140"><a href="logos/volcengine"><img src="logos/volcengine/mark-light.svg" width="48" height="48" alt="Volcengine (火山引擎)"></a><br><sub>Volcengine</sub></td>
 <td align="center" width="140"><a href="logos/wafer"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/wafer/mark-dark.svg"><img src="logos/wafer/mark-light.svg" width="48" height="48" alt="Wafer"></picture></a><br><sub>Wafer</sub></td>
 <td align="center" width="140"><a href="logos/wavespeed"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/wavespeed/mark-dark.svg"><img src="logos/wavespeed/mark-light.svg" width="48" height="48" alt="WaveSpeed"></picture></a><br><sub>WaveSpeed</sub></td>
-<td align="center" width="140"><a href="logos/workersai"><img src="logos/workersai/mark-light.svg" width="48" height="48" alt="WorkersAI (Cloudflare)"></a><br><sub>WorkersAI</sub></td>
 </tr>
 <tr>
+<td align="center" width="140"><a href="logos/workersai"><img src="logos/workersai/mark-light.svg" width="48" height="48" alt="WorkersAI (Cloudflare)"></a><br><sub>WorkersAI</sub></td>
 <td align="center" width="140"><a href="logos/worldrouter"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/worldrouter/mark-dark.svg"><img src="logos/worldrouter/mark-light.svg" width="48" height="48" alt="WorldRouter"></picture></a><br><sub>WorldRouter</sub></td>
 <td align="center" width="140"><a href="logos/xinference"><img src="logos/xinference/mark-light.svg" width="48" height="48" alt="Xinference"></a><br><sub>Xinference</sub></td>
 <td align="center" width="140"><a href="logos/xpay"><img src="logos/xpay/mark-light.svg" width="48" height="48" alt="Xpay"></a><br><sub>Xpay</sub></td>
@@ -549,7 +550,7 @@ Coding and general agents.
 </tr>
 </table>
 
-### Apps and tools (103)
+### Apps and tools (104)
 
 Products and libraries built on models.
 
@@ -559,138 +560,139 @@ Products and libraries built on models.
 <td align="center" width="140"><a href="logos/agui"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/agui/mark-dark.svg"><img src="logos/agui/mark-light.svg" width="48" height="48" alt="AG-UI"></picture></a><br><sub>AG-UI</sub></td>
 <td align="center" width="140"><a href="logos/agnesai"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/agnesai/mark-dark.svg"><img src="logos/agnesai/mark-light.svg" width="48" height="48" alt="Agnes AI"></picture></a><br><sub>Agnes AI</sub></td>
 <td align="center" width="140"><a href="logos/airjelly"><img src="logos/airjelly/mark-light.svg" width="48" height="48" alt="AirJelly"></a><br><sub>AirJelly</sub></td>
+<td align="center" width="140"><a href="logos/apple-intelligence"><img src="logos/apple-intelligence/mark-light.svg" width="48" height="48" alt="Apple Intelligence"></a><br><sub>Apple Intelligence</sub></td>
 <td align="center" width="140"><a href="logos/artificial-analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/artificial-analysis/mark-dark.svg"><img src="logos/artificial-analysis/mark-light.svg" width="48" height="48" alt="Artificial Analysis"></picture></a><br><sub>Artificial Analysis</sub></td>
-<td align="center" width="140"><a href="logos/askverdict"><img src="logos/askverdict/mark-light.svg" width="48" height="48" alt="AskVerdict"></a><br><sub>AskVerdict</sub></td>
 </tr>
 <tr>
+<td align="center" width="140"><a href="logos/askverdict"><img src="logos/askverdict/mark-light.svg" width="48" height="48" alt="AskVerdict"></a><br><sub>AskVerdict</sub></td>
 <td align="center" width="140"><a href="logos/atria"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/atria/lockup-dark.svg"><img src="logos/atria/lockup-light.svg" width="48" height="48" alt="Atria"></picture></a><br><sub>Atria</sub></td>
 <td align="center" width="140"><a href="logos/automatic"><img src="logos/automatic/mark-light.svg" width="48" height="48" alt="Automatic1111 (SD Webui)"></a><br><sub>Automatic1111</sub></td>
 <td align="center" width="140"><a href="logos/celestoai"><img src="logos/celestoai/mark-light.svg" width="48" height="48" alt="CelestoAI"></a><br><sub>CelestoAI</sub></td>
 <td align="center" width="140"><a href="logos/character-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/character-ai/lockup-dark.svg"><img src="logos/character-ai/lockup-light.svg" width="48" height="48" alt="Character.AI"></picture></a><br><sub>Character.AI</sub></td>
 <td align="center" width="140"><a href="logos/cherrystudio"><img src="logos/cherrystudio/mark-light.svg" width="48" height="48" alt="Cherry Studio"></a><br><sub>Cherry Studio</sub></td>
-<td align="center" width="140"><a href="logos/clipdrop"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/clipdrop/mark-dark.svg"><img src="logos/clipdrop/mark-light.svg" width="48" height="48" alt="Clipdrop"></picture></a><br><sub>Clipdrop</sub></td>
 </tr>
 <tr>
+<td align="center" width="140"><a href="logos/clipdrop"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/clipdrop/mark-dark.svg"><img src="logos/clipdrop/mark-light.svg" width="48" height="48" alt="Clipdrop"></picture></a><br><sub>Clipdrop</sub></td>
 <td align="center" width="140"><a href="logos/comfyui"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/comfyui/mark-dark.svg"><img src="logos/comfyui/mark-light.svg" width="48" height="48" alt="ComfyUI"></picture></a><br><sub>ComfyUI</sub></td>
 <td align="center" width="140"><a href="logos/copilotkit"><img src="logos/copilotkit/mark-light.svg" width="48" height="48" alt="CopilotKit"></a><br><sub>CopilotKit</sub></td>
 <td align="center" width="140"><a href="logos/coqui"><img src="logos/coqui/mark-light.svg" width="48" height="48" alt="Coqui"></a><br><sub>Coqui</sub></td>
 <td align="center" width="140"><a href="logos/coze"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/coze/mark-dark.svg"><img src="logos/coze/mark-light.svg" width="48" height="48" alt="Coze"></picture></a><br><sub>Coze</sub></td>
 <td align="center" width="140"><a href="logos/crewai"><img src="logos/crewai/mark-light.svg" width="48" height="48" alt="CrewAI"></a><br><sub>CrewAI</sub></td>
-<td align="center" width="140"><a href="logos/deepai"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/deepai/mark-dark.svg"><img src="logos/deepai/mark-light.svg" width="48" height="48" alt="DeepAI"></picture></a><br><sub>DeepAI</sub></td>
 </tr>
 <tr>
+<td align="center" width="140"><a href="logos/deepai"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/deepai/mark-dark.svg"><img src="logos/deepai/mark-light.svg" width="48" height="48" alt="DeepAI"></picture></a><br><sub>DeepAI</sub></td>
 <td align="center" width="140"><a href="logos/deepl"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/deepl/mark-dark.svg"><img src="logos/deepl/mark-light.svg" width="48" height="48" alt="DeepL"></picture></a><br><sub>DeepL</sub></td>
 <td align="center" width="140"><a href="logos/dify"><img src="logos/dify/mark-light.svg" width="48" height="48" alt="Dify"></a><br><sub>Dify</sub></td>
 <td align="center" width="140"><a href="logos/doc2x"><img src="logos/doc2x/mark-light.svg" width="48" height="48" alt="Doc2X"></a><br><sub>Doc2X</sub></td>
 <td align="center" width="140"><a href="logos/dreammachine"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/dreammachine/mark-dark.svg"><img src="logos/dreammachine/mark-light.svg" width="48" height="48" alt="DreamMachine (Luma)"></picture></a><br><sub>DreamMachine</sub></td>
 <td align="center" width="140"><a href="logos/fastgpt"><img src="logos/fastgpt/mark-light.svg" width="48" height="48" alt="FastGPT"></a><br><sub>FastGPT</sub></td>
-<td align="center" width="140"><a href="logos/firecrawl"><img src="logos/firecrawl/mark-light.svg" width="48" height="48" alt="Firecrawl"></a><br><sub>Firecrawl</sub></td>
 </tr>
 <tr>
+<td align="center" width="140"><a href="logos/firecrawl"><img src="logos/firecrawl/mark-light.svg" width="48" height="48" alt="Firecrawl"></a><br><sub>Firecrawl</sub></td>
 <td align="center" width="140"><a href="logos/adobefirefly"><img src="logos/adobefirefly/mark-light.svg" width="48" height="48" alt="Firefly (Adobe)"></a><br><sub>Firefly</sub></td>
 <td align="center" width="140"><a href="logos/flora"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/flora/mark-dark.svg"><img src="logos/flora/mark-light.svg" width="48" height="48" alt="Flora"></picture></a><br><sub>Flora</sub></td>
 <td align="center" width="140"><a href="logos/flowith"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/flowith/mark-dark.svg"><img src="logos/flowith/mark-light.svg" width="48" height="48" alt="Flowith"></picture></a><br><sub>Flowith</sub></td>
 <td align="center" width="140"><a href="logos/glif"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/glif/mark-dark.svg"><img src="logos/glif/mark-light.svg" width="48" height="48" alt="Glif"></picture></a><br><sub>Glif</sub></td>
 <td align="center" width="140"><a href="logos/gradio"><img src="logos/gradio/mark-light.svg" width="48" height="48" alt="Gradio"></a><br><sub>Gradio</sub></td>
-<td align="center" width="140"><a href="logos/greptile"><img src="logos/greptile/mark-light.svg" width="48" height="48" alt="Greptile"></a><br><sub>Greptile</sub></td>
 </tr>
 <tr>
+<td align="center" width="140"><a href="logos/greptile"><img src="logos/greptile/mark-light.svg" width="48" height="48" alt="Greptile"></a><br><sub>Greptile</sub></td>
 <td align="center" width="140"><a href="logos/grokbot"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/grokbot/mark-dark.svg"><img src="logos/grokbot/mark-light.svg" width="48" height="48" alt="Grok Bot"></picture></a><br><sub>Grok Bot</sub></td>
 <td align="center" width="140"><a href="logos/hailuo"><img src="logos/hailuo/mark-light.svg" width="48" height="48" alt="Hailuo (海螺)"></a><br><sub>Hailuo</sub></td>
 <td align="center" width="140"><a href="logos/haiper"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/haiper/mark-dark.svg"><img src="logos/haiper/mark-light.svg" width="48" height="48" alt="Haiper"></picture></a><br><sub>Haiper</sub></td>
 <td align="center" width="140"><a href="logos/hedra"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/hedra/mark-dark.svg"><img src="logos/hedra/mark-light.svg" width="48" height="48" alt="Hedra"></picture></a><br><sub>Hedra</sub></td>
 <td align="center" width="140"><a href="logos/heygen"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/heygen/lockup-dark.svg"><img src="logos/heygen/lockup-light.svg" width="48" height="48" alt="HeyGen"></picture></a><br><sub>HeyGen</sub></td>
-<td align="center" width="140"><a href="logos/ideogram"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/ideogram/mark-dark.svg"><img src="logos/ideogram/mark-light.svg" width="48" height="48" alt="Ideogram"></picture></a><br><sub>Ideogram</sub></td>
 </tr>
 <tr>
+<td align="center" width="140"><a href="logos/ideogram"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/ideogram/mark-dark.svg"><img src="logos/ideogram/mark-light.svg" width="48" height="48" alt="Ideogram"></picture></a><br><sub>Ideogram</sub></td>
 <td align="center" width="140"><a href="logos/jimeng"><img src="logos/jimeng/mark-light.svg" width="48" height="48" alt="Jimeng (即梦)"></a><br><sub>Jimeng</sub></td>
 <td align="center" width="140"><a href="logos/kimi"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/kimi/mark-dark.svg"><img src="logos/kimi/mark-light.svg" width="48" height="48" alt="Kimi"></picture></a><br><sub>Kimi</sub></td>
 <td align="center" width="140"><a href="logos/kling"><img src="logos/kling/mark-light.svg" width="48" height="48" alt="Kling (可灵)"></a><br><sub>Kling</sub></td>
 <td align="center" width="140"><a href="logos/klokintegration"><img src="logos/klokintegration/lockup-light.svg" width="48" height="48" alt="klokintegration.se"></a><br><sub>klokintegration.se</sub></td>
 <td align="center" width="140"><a href="logos/krea"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/krea/mark-dark.svg"><img src="logos/krea/mark-light.svg" width="48" height="48" alt="Krea"></picture></a><br><sub>Krea</sub></td>
-<td align="center" width="140"><a href="logos/langchain"><img src="logos/langchain/mark-light.svg" width="48" height="48" alt="LangChain"></a><br><sub>LangChain</sub></td>
 </tr>
 <tr>
+<td align="center" width="140"><a href="logos/langchain"><img src="logos/langchain/mark-light.svg" width="48" height="48" alt="LangChain"></a><br><sub>LangChain</sub></td>
 <td align="center" width="140"><a href="logos/langfuse"><img src="logos/langfuse/mark-light.svg" width="48" height="48" alt="Langfuse"></a><br><sub>Langfuse</sub></td>
 <td align="center" width="140"><a href="logos/langgraph"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/langgraph/mark-dark.svg"><img src="logos/langgraph/mark-light.svg" width="48" height="48" alt="LangGraph (LangChain)"></picture></a><br><sub>LangGraph</sub></td>
 <td align="center" width="140"><a href="logos/langsmith"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/langsmith/mark-dark.svg"><img src="logos/langsmith/mark-light.svg" width="48" height="48" alt="LangSmith (LangChain)"></picture></a><br><sub>LangSmith</sub></td>
 <td align="center" width="140"><a href="logos/lightricks"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/lightricks/mark-dark.svg"><img src="logos/lightricks/mark-light.svg" width="48" height="48" alt="Lightricks"></picture></a><br><sub>Lightricks</sub></td>
 <td align="center" width="140"><a href="logos/livekit"><img src="logos/livekit/mark-light.svg" width="48" height="48" alt="LiveKit"></a><br><sub>LiveKit</sub></td>
-<td align="center" width="140"><a href="logos/llamacpp"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/llamacpp/mark-dark.svg"><img src="logos/llamacpp/mark-light.svg" width="48" height="48" alt="llama.cpp"></picture></a><br><sub>llama.cpp</sub></td>
 </tr>
 <tr>
+<td align="center" width="140"><a href="logos/llamacpp"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/llamacpp/mark-dark.svg"><img src="logos/llamacpp/mark-light.svg" width="48" height="48" alt="llama.cpp"></picture></a><br><sub>llama.cpp</sub></td>
 <td align="center" width="140"><a href="logos/llamaindex"><img src="logos/llamaindex/mark-light.svg" width="48" height="48" alt="LlamaIndex"></a><br><sub>LlamaIndex</sub></td>
 <td align="center" width="140"><a href="logos/lobot"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/lobot/mark-dark.svg"><img src="logos/lobot/mark-light.svg" width="48" height="48" alt="Lobot"></picture></a><br><sub>Lobot</sub></td>
 <td align="center" width="140"><a href="logos/lovable"><img src="logos/lovable/mark-light.svg" width="48" height="48" alt="Lovable"></a><br><sub>Lovable</sub></td>
 <td align="center" width="140"><a href="logos/lovart"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/lovart/mark-dark.svg"><img src="logos/lovart/mark-light.svg" width="48" height="48" alt="Lovart"></picture></a><br><sub>Lovart</sub></td>
 <td align="center" width="140"><a href="logos/luma"><img src="logos/luma/mark-light.svg" width="48" height="48" alt="Luma"></a><br><sub>Luma</sub></td>
-<td align="center" width="140"><a href="logos/mastra"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/mastra/mark-dark.svg"><img src="logos/mastra/mark-light.svg" width="48" height="48" alt="Mastra"></picture></a><br><sub>Mastra</sub></td>
 </tr>
 <tr>
+<td align="center" width="140"><a href="logos/mastra"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/mastra/mark-dark.svg"><img src="logos/mastra/mark-light.svg" width="48" height="48" alt="Mastra"></picture></a><br><sub>Mastra</sub></td>
 <td align="center" width="140"><a href="logos/mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/mcp/mark-dark.svg"><img src="logos/mcp/mark-light.svg" width="48" height="48" alt="MCP (Model Context Protocol)"></picture></a><br><sub>MCP</sub></td>
 <td align="center" width="140"><a href="logos/mcpso"><img src="logos/mcpso/mark-light.svg" width="48" height="48" alt="MCP.so"></a><br><sub>MCP.so</sub></td>
 <td align="center" width="140"><a href="logos/metaai"><img src="logos/metaai/mark-light.svg" width="48" height="48" alt="MetaAI"></a><br><sub>MetaAI</sub></td>
 <td align="center" width="140"><a href="logos/metagpt"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/metagpt/mark-dark.svg"><img src="logos/metagpt/mark-light.svg" width="48" height="48" alt="MetaGPT"></picture></a><br><sub>MetaGPT</sub></td>
 <td align="center" width="140"><a href="logos/midjourney"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/midjourney/mark-dark.svg"><img src="logos/midjourney/mark-light.svg" width="48" height="48" alt="Midjourney"></picture></a><br><sub>Midjourney</sub></td>
-<td align="center" width="140"><a href="logos/monica"><img src="logos/monica/mark-light.svg" width="48" height="48" alt="Monica"></a><br><sub>Monica</sub></td>
 </tr>
 <tr>
+<td align="center" width="140"><a href="logos/monica"><img src="logos/monica/mark-light.svg" width="48" height="48" alt="Monica"></a><br><sub>Monica</sub></td>
 <td align="center" width="140"><a href="logos/moxt"><img src="logos/moxt/mark-light.svg" width="48" height="48" alt="Moxt"></a><br><sub>Moxt</sub></td>
 <td align="center" width="140"><a href="logos/myshell"><img src="logos/myshell/mark-light.svg" width="48" height="48" alt="MyShell"></a><br><sub>MyShell</sub></td>
 <td align="center" width="140"><a href="logos/n8n"><img src="logos/n8n/mark-light.svg" width="48" height="48" alt="n8n"></a><br><sub>n8n</sub></td>
 <td align="center" width="140"><a href="logos/neuralwatt"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/neuralwatt/mark-dark.svg"><img src="logos/neuralwatt/mark-light.svg" width="48" height="48" alt="Neuralwatt"></picture></a><br><sub>Neuralwatt</sub></td>
 <td align="center" width="140"><a href="logos/nokeep"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/nokeep/mark-dark.svg"><img src="logos/nokeep/mark-light.svg" width="48" height="48" alt="nokeep"></picture></a><br><sub>nokeep</sub></td>
-<td align="center" width="140"><a href="logos/notebooklm"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/notebooklm/mark-dark.svg"><img src="logos/notebooklm/mark-light.svg" width="48" height="48" alt="NotebookLM"></picture></a><br><sub>NotebookLM</sub></td>
 </tr>
 <tr>
+<td align="center" width="140"><a href="logos/notebooklm"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/notebooklm/mark-dark.svg"><img src="logos/notebooklm/mark-light.svg" width="48" height="48" alt="NotebookLM"></picture></a><br><sub>NotebookLM</sub></td>
 <td align="center" width="140"><a href="logos/novelai"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/novelai/mark-dark.svg"><img src="logos/novelai/mark-light.svg" width="48" height="48" alt="NovelAI"></picture></a><br><sub>NovelAI</sub></td>
 <td align="center" width="140"><a href="logos/openhuman"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/openhuman/mark-dark.svg"><img src="logos/openhuman/mark-light.svg" width="48" height="48" alt="OpenHuman"></picture></a><br><sub>OpenHuman</sub></td>
 <td align="center" width="140"><a href="logos/openwebui"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/openwebui/mark-dark.svg"><img src="logos/openwebui/mark-light.svg" width="48" height="48" alt="OpenWebUI"></picture></a><br><sub>OpenWebUI</sub></td>
 <td align="center" width="140"><a href="logos/phidata"><img src="logos/phidata/mark-light.svg" width="48" height="48" alt="Phidata"></a><br><sub>Phidata</sub></td>
 <td align="center" width="140"><a href="logos/pika"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/pika/mark-dark.svg"><img src="logos/pika/mark-light.svg" width="48" height="48" alt="Pika"></picture></a><br><sub>Pika</sub></td>
-<td align="center" width="140"><a href="logos/pixverse"><img src="logos/pixverse/mark-light.svg" width="48" height="48" alt="PixVerse"></a><br><sub>PixVerse</sub></td>
 </tr>
 <tr>
+<td align="center" width="140"><a href="logos/pixverse"><img src="logos/pixverse/mark-light.svg" width="48" height="48" alt="PixVerse"></a><br><sub>PixVerse</sub></td>
 <td align="center" width="140"><a href="logos/player2"><img src="logos/player2/mark-light.svg" width="48" height="48" alt="Player2"></a><br><sub>Player2</sub></td>
 <td align="center" width="140"><a href="logos/pollinations"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/pollinations/mark-dark.svg"><img src="logos/pollinations/mark-light.svg" width="48" height="48" alt="Pollinations"></picture></a><br><sub>Pollinations</sub></td>
 <td align="center" width="140"><a href="logos/pydanticai"><img src="logos/pydanticai/mark-light.svg" width="48" height="48" alt="PydanticAI"></a><br><sub>PydanticAI</sub></td>
 <td align="center" width="140"><a href="logos/qingyan"><img src="logos/qingyan/mark-light.svg" width="48" height="48" alt="Qingyan (智谱清言)"></a><br><sub>Qingyan</sub></td>
 <td align="center" width="140"><a href="logos/recraft"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/recraft/mark-dark.svg"><img src="logos/recraft/mark-light.svg" width="48" height="48" alt="Recraft"></picture></a><br><sub>Recraft</sub></td>
-<td align="center" width="140"><a href="logos/replit"><img src="logos/replit/mark-light.svg" width="48" height="48" alt="Replit"></a><br><sub>Replit</sub></td>
 </tr>
 <tr>
+<td align="center" width="140"><a href="logos/replit"><img src="logos/replit/mark-light.svg" width="48" height="48" alt="Replit"></a><br><sub>Replit</sub></td>
 <td align="center" width="140"><a href="logos/runway"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/runway/mark-dark.svg"><img src="logos/runway/mark-light.svg" width="48" height="48" alt="Runway"></picture></a><br><sub>Runway</sub></td>
 <td align="center" width="140"><a href="logos/sillytavern"><img src="logos/sillytavern/mark-light.svg" width="48" height="48" alt="SillyTavern"></a><br><sub>SillyTavern</sub></td>
 <td align="center" width="140"><a href="logos/slock"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/slock/mark-dark.svg"><img src="logos/slock/mark-light.svg" width="48" height="48" alt="Slock"></picture></a><br><sub>Slock</sub></td>
 <td align="center" width="140"><a href="logos/smithery"><img src="logos/smithery/mark-light.svg" width="48" height="48" alt="Smithery"></a><br><sub>Smithery</sub></td>
 <td align="center" width="140"><a href="logos/sourceful"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/sourceful/lockup-dark.svg"><img src="logos/sourceful/lockup-light.svg" width="48" height="48" alt="Sourceful"></picture></a><br><sub>Sourceful</sub></td>
-<td align="center" width="140"><a href="logos/suno"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/suno/mark-dark.svg"><img src="logos/suno/mark-light.svg" width="48" height="48" alt="Suno"></picture></a><br><sub>Suno</sub></td>
 </tr>
 <tr>
+<td align="center" width="140"><a href="logos/suno"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/suno/mark-dark.svg"><img src="logos/suno/mark-light.svg" width="48" height="48" alt="Suno"></picture></a><br><sub>Suno</sub></td>
 <td align="center" width="140"><a href="logos/sync"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/sync/mark-dark.svg"><img src="logos/sync/mark-light.svg" width="48" height="48" alt="Sync"></picture></a><br><sub>Sync</sub></td>
 <td align="center" width="140"><a href="logos/tabbit"><img src="logos/tabbit/mark-light.svg" width="48" height="48" alt="Tabbit"></a><br><sub>Tabbit</sub></td>
 <td align="center" width="140"><a href="logos/tavily"><img src="logos/tavily/mark-light.svg" width="48" height="48" alt="Tavily"></a><br><sub>Tavily</sub></td>
 <td align="center" width="140"><a href="logos/tiangong"><img src="logos/tiangong/mark-light.svg" width="48" height="48" alt="Tiangong (天工)"></a><br><sub>Tiangong</sub></td>
 <td align="center" width="140"><a href="logos/topazlabs"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/topazlabs/mark-dark.svg"><img src="logos/topazlabs/mark-light.svg" width="48" height="48" alt="TopazLabs"></picture></a><br><sub>TopazLabs</sub></td>
-<td align="center" width="140"><a href="logos/tripo"><img src="logos/tripo/mark-light.svg" width="48" height="48" alt="Tripo"></a><br><sub>Tripo</sub></td>
 </tr>
 <tr>
+<td align="center" width="140"><a href="logos/tripo"><img src="logos/tripo/mark-light.svg" width="48" height="48" alt="Tripo"></a><br><sub>Tripo</sub></td>
 <td align="center" width="140"><a href="logos/turix"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/turix/mark-dark.svg"><img src="logos/turix/mark-light.svg" width="48" height="48" alt="TuriX"></picture></a><br><sub>TuriX</sub></td>
 <td align="center" width="140"><a href="logos/udio"><img src="logos/udio/mark-light.svg" width="48" height="48" alt="Udio"></a><br><sub>Udio</sub></td>
 <td align="center" width="140"><a href="logos/unstructured"><img src="logos/unstructured/mark-light.svg" width="48" height="48" alt="Unstructured"></a><br><sub>Unstructured</sub></td>
 <td align="center" width="140"><a href="logos/v0"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/v0/mark-dark.svg"><img src="logos/v0/mark-light.svg" width="48" height="48" alt="V0 (Vercel)"></picture></a><br><sub>V0</sub></td>
 <td align="center" width="140"><a href="logos/vectorizerai"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/vectorizerai/mark-dark.svg"><img src="logos/vectorizerai/mark-light.svg" width="48" height="48" alt="Vectorizer.AI"></picture></a><br><sub>Vectorizer.AI</sub></td>
-<td align="center" width="140"><a href="logos/venice"><img src="logos/venice/mark-light.svg" width="48" height="48" alt="Venice"></a><br><sub>Venice</sub></td>
 </tr>
 <tr>
+<td align="center" width="140"><a href="logos/venice"><img src="logos/venice/mark-light.svg" width="48" height="48" alt="Venice"></a><br><sub>Venice</sub></td>
 <td align="center" width="140"><a href="logos/vidu"><img src="logos/vidu/mark-light.svg" width="48" height="48" alt="Vidu"></a><br><sub>Vidu</sub></td>
 <td align="center" width="140"><a href="logos/viggle"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/viggle/mark-dark.svg"><img src="logos/viggle/mark-light.svg" width="48" height="48" alt="Viggle"></picture></a><br><sub>Viggle</sub></td>
 <td align="center" width="140"><a href="logos/wandb"><img src="logos/wandb/mark-light.svg" width="48" height="48" alt="Weights & Biases"></a><br><sub>Weights & Biases</sub></td>
 <td align="center" width="140"><a href="logos/workbuddy"><img src="logos/workbuddy/mark-light.svg" width="48" height="48" alt="WorkBuddy"></a><br><sub>WorkBuddy</sub></td>
 <td align="center" width="140"><a href="logos/youmind"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/youmind/mark-dark.svg"><img src="logos/youmind/mark-light.svg" width="48" height="48" alt="YouMind"></picture></a><br><sub>YouMind</sub></td>
-<td align="center" width="140"><a href="logos/yuanbao"><img src="logos/yuanbao/mark-light.svg" width="48" height="48" alt="Yuanbao (腾讯元宝)"></a><br><sub>Yuanbao</sub></td>
 </tr>
 <tr>
+<td align="center" width="140"><a href="logos/yuanbao"><img src="logos/yuanbao/mark-light.svg" width="48" height="48" alt="Yuanbao (腾讯元宝)"></a><br><sub>Yuanbao</sub></td>
 <td align="center" width="140"><a href="logos/zai"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/zai/mark-dark.svg"><img src="logos/zai/mark-light.svg" width="48" height="48" alt="Z.ai"></picture></a><br><sub>Z.ai</sub></td>
 </tr>
 </table>
