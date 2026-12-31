@@ -2,17 +2,17 @@
 
 Which brands have a logo in this repository and which still wait for one. This file is rebuilt after every merge.
 
-**432 brands are ready to use. 274 wait for a logo, 27 of them with an open issue.**
+**442 brands are ready to use. 264 wait for a logo, 27 of them with an open issue.**
 
 | Category | Ready | Waiting | With an issue |
 | --- | ---: | ---: | ---: |
 | [Labs](#labs) | 66 | 27 | 4 |
-| [Providers](#providers) | 155 | 151 | 9 |
-| [Gateways](#gateways) | 33 | 46 | 3 |
+| [Providers](#providers) | 161 | 145 | 9 |
+| [Gateways](#gateways) | 35 | 44 | 3 |
 | [Models](#models) | 75 | 14 | 1 |
 | [Agents](#agents) | 27 | 10 | 3 |
-| [Apps and tools](#apps-and-tools) | 104 | 26 | 7 |
-| **All brands** | **432** | **274** | **27** |
+| [Apps and tools](#apps-and-tools) | 106 | 24 | 7 |
+| **All brands** | **442** | **264** | **27** |
 
 A brand filed under two categories counts as ready in both, so the Ready column adds up to more than the total.
 
@@ -54,7 +54,7 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 
 ## Providers
 
-155 ready, 151 waiting.
+161 ready, 145 waiting.
 
 | Brand | State | Issue |
 | --- | --- | --- |
@@ -82,7 +82,6 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [CheapestToken](https://cheapest-token.com) | Not tried yet |  |
 | [cheapllm.shop](https://cheapllm.shop) | Not tried yet |  |
 | [Cirrascale](https://www.cirrascale.com) | Not tried yet |  |
-| [Clarifai](https://www.clarifai.com) | Pull request open |  |
 | [Claudinio](https://claudin.io) | Not tried yet |  |
 | [CloudFerro Sherlock](https://docs.cloudferro.com) | Not tried yet |  |
 | [Confidential AI](https://confidential.ai) | Not tried yet |  |
@@ -99,7 +98,6 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [engy](https://engy.ai) | Not tried yet |  |
 | [Entrim](https://docs.entrim.ai) | Not tried yet |  |
 | [Ezkielyna](https://ezkielyna.store) | Not tried yet |  |
-| [Fortytwo](https://docs.fortytwo.network) | Pull request open |  |
 | [Frequency](https://docs.miraiminds.co) | Not tried yet |  |
 | gmi | Not tried yet |  |
 | [Gnani AI](https://docs.gnani.ai) | Not tried yet |  |
@@ -111,7 +109,6 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [Huawei Ascend](https://huawei.com/ascend) | Not tried yet |  |
 | [HUMAIN](https://platform.node.humain.com) | Not tried yet |  |
 | [Inference APIs](https://inferenceapis.com) | Logo wanted | [#41](https://github.com/mnfst/awesome-llm-provider-logos/issues/41) |
-| [Inference Cooperative](https://inference.coop) | Pull request open |  |
 | Inference.net | Not tried yet |  |
 | [Inferris](https://inferris.ai) | Not tried yet |  |
 | [Infomaniak](https://www.infomaniak.com) | Not tried yet |  |
@@ -133,7 +130,6 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | libertai | Not tried yet |  |
 | [Lyceum](https://docs.lyceum.technology) | Not tried yet |  |
 | [Lynkr](https://github.com) | Logo wanted |  |
-| [Makora](https://www.makora.com) | Pull request open |  |
 | [Mallard AI](https://mallardai.co.uk) | Not tried yet |  |
 | [Mancer 2](https://mancer.tech) | Not tried yet |  |
 | [Meganova](https://docs.meganova.ai) | Not tried yet |  |
@@ -163,11 +159,9 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [Pioneer](https://agent.fastino.ai) | Not tried yet |  |
 | [Polza](https://polza.ai) | Not tried yet |  |
 | [Powerspring](https://powerspring.eu) | Not tried yet |  |
-| [Prime Inference](https://docs.primeintellect.ai) | Pull request open |  |
 | Prime Intellect | Not tried yet |  |
 | prism | Not tried yet |  |
 | PrismML | Not tried yet |  |
-| [Privatemode](https://docs.privatemode.ai) | Pull request open |  |
 | [ProxyStacks Relay](https://proxystacks.com) | Not tried yet |  |
 | publicai | Not tried yet |  |
 | Quiver | Not tried yet |  |
@@ -212,7 +206,7 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 
 ## Gateways
 
-33 ready, 46 waiting.
+35 ready, 44 waiting.
 
 | Brand | State | Issue |
 | --- | --- | --- |
@@ -224,9 +218,7 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [APIKO](https://apiko.app) | Not tried yet |  |
 | [Bumo Router](https://bumo.ai) | Logo wanted | [#36](https://github.com/mnfst/awesome-llm-provider-logos/issues/36) |
 | [Concentrate](https://concentrate.ai) | Not tried yet |  |
-| [CrossModel](https://www.crossmodel.ai) | Pull request open |  |
 | [Hostinger Router](https://www.hostinger.com) | Not tried yet |  |
-| [Hubris](https://hubris.pro) | Pull request open |  |
 | [Infer by Flow7](https://infer.flow7.org) | Not tried yet |  |
 | [InferAll](https://inferall.ai) | Not tried yet |  |
 | [Infersia](https://infersia.com) | Not tried yet |  |
@@ -303,7 +295,7 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 
 ## Apps and tools
 
-104 ready, 26 waiting.
+106 ready, 24 waiting.
 
 | Brand | State | Issue |
 | --- | --- | --- |
@@ -318,9 +310,7 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [ChatWise](https://chatwise.app) | Not tried yet |  |
 | [ClackyAI](https://clacky.ai) | Not tried yet |  |
 | [Echo](https://app.tracerml.ai) | Not tried yet |  |
-| [Ghast](https://ghast.trapezohe.ai) | Pull request open |  |
 | [Gisoo](https://gisoo.pro) | Not tried yet |  |
-| [GitLab Duo](https://docs.gitlab.com) | Pull request open |  |
 | [Image 2](https://image2.to) | Logo wanted | [#55](https://github.com/mnfst/awesome-ai-brand-logos/issues/55) |
 | [Joyland](https://joyland.ai) | Not tried yet |  |
 | [MeiGen](https://meigen.com) | Not tried yet |  |

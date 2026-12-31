@@ -2426,6 +2426,32 @@
     ]
   },
   {
+    "slug": "clarifai",
+    "name": "Clarifai",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "maker": null,
+    "website": "https://www.clarifai.com",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg"
+    },
+    "files": [
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "claude",
     "name": "Claude",
     "category": "model",
@@ -2479,18 +2505,23 @@
     "former": [],
     "default": {
       "light": "mark-light.svg",
-      "dark": "mark-light.svg"
+      "dark": "mark-dark.svg"
     },
     "light": {
       "mark": "mark-light.svg",
-      "wordmark": "wordmark-light.svg"
+      "wordmark": "wordmark-light.svg",
+      "lockup": "lockup-light.svg"
     },
     "dark": {
-      "mark": "mark-light.svg",
-      "wordmark": "wordmark-dark.svg"
+      "mark": "mark-dark.svg",
+      "wordmark": "wordmark-dark.svg",
+      "lockup": "lockup-dark.svg"
     },
     "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg",
       "mark-black.svg",
+      "mark-dark.svg",
       "mark-light.svg",
       "mark-white.svg",
       "wordmark-dark.svg",
@@ -3199,6 +3230,33 @@
       "mark-white.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "crossmodel",
+    "name": "CrossModel",
+    "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
+    "maker": null,
+    "website": "https://www.crossmodel.ai",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg"
+    },
+    "files": [
+      "mark-dark.svg",
+      "mark-light.svg"
     ]
   },
   {
@@ -4582,6 +4640,33 @@
     ]
   },
   {
+    "slug": "fortytwo",
+    "name": "Fortytwo",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "maker": null,
+    "website": "https://docs.fortytwo.network",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
+    ]
+  },
+  {
     "slug": "freemodel",
     "name": "FreeModel",
     "category": "gateway",
@@ -4747,6 +4832,33 @@
     ]
   },
   {
+    "slug": "ghast",
+    "name": "Ghast",
+    "category": "app",
+    "categories": [
+      "app"
+    ],
+    "maker": null,
+    "website": "https://ghast.trapezohe.ai",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg"
+    },
+    "files": [
+      "mark-dark.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "giteeai",
     "name": "GiteeAI",
     "category": "provider",
@@ -4839,6 +4951,32 @@
       "mark-light.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "gitlab",
+    "name": "GitLab Duo",
+    "category": "app",
+    "categories": [
+      "app"
+    ],
+    "maker": null,
+    "website": "https://docs.gitlab.com",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg"
+    },
+    "files": [
+      "mark-light.svg"
     ]
   },
   {
@@ -5608,6 +5746,33 @@
     ]
   },
   {
+    "slug": "hubris",
+    "name": "Hubris",
+    "category": "gateway",
+    "categories": [
+      "gateway"
+    ],
+    "maker": null,
+    "website": "https://hubris.pro",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-dark.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-dark.svg"
+    },
+    "files": [
+      "mark-dark.svg",
+      "mark-light.svg"
+    ]
+  },
+  {
     "slug": "huggingface",
     "name": "HuggingFace",
     "category": "provider",
@@ -6013,6 +6178,36 @@
     },
     "files": [
       "mark-dark.svg",
+      "mark-light.svg",
+      "wordmark-dark.svg",
+      "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "inference-coop",
+    "name": "Inference Cooperative",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "maker": null,
+    "website": "https://inference.coop",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "mark-light.svg",
+      "dark": "mark-light.svg"
+    },
+    "light": {
+      "mark": "mark-light.svg",
+      "wordmark": "wordmark-light.svg"
+    },
+    "dark": {
+      "mark": "mark-light.svg",
+      "wordmark": "wordmark-dark.svg"
+    },
+    "files": [
       "mark-light.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
@@ -7761,6 +7956,33 @@
       "mark-light.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "makora",
+    "name": "Makora",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "maker": null,
+    "website": "https://www.makora.com",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
     ]
   },
   {
@@ -10232,6 +10454,60 @@
       "mark-light.svg",
       "wordmark-dark.svg",
       "wordmark-light.svg"
+    ]
+  },
+  {
+    "slug": "prime",
+    "name": "Prime Inference",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "maker": null,
+    "website": "https://docs.primeintellect.ai",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
+    ]
+  },
+  {
+    "slug": "privatemode-ai",
+    "name": "Privatemode",
+    "category": "provider",
+    "categories": [
+      "provider"
+    ],
+    "maker": null,
+    "website": "https://docs.privatemode.ai",
+    "aliases": [],
+    "version": 1,
+    "former": [],
+    "default": {
+      "light": "lockup-light.svg",
+      "dark": "lockup-dark.svg"
+    },
+    "light": {
+      "lockup": "lockup-light.svg"
+    },
+    "dark": {
+      "lockup": "lockup-dark.svg"
+    },
+    "files": [
+      "lockup-dark.svg",
+      "lockup-light.svg"
     ]
   },
   {

@@ -368,14 +368,6 @@
     "issue": null
   },
   {
-    "slug": "clarifai",
-    "name": "Clarifai",
-    "category": "provider",
-    "website": "https://www.clarifai.com",
-    "state": "Pull request open",
-    "issue": null
-  },
-  {
     "slug": "claudinio",
     "name": "Claudinio",
     "category": "provider",
@@ -453,14 +445,6 @@
     "category": "agent",
     "website": null,
     "state": "Not tried yet",
-    "issue": null
-  },
-  {
-    "slug": "crossmodel",
-    "name": "CrossModel",
-    "category": "gateway",
-    "website": "https://www.crossmodel.ai",
-    "state": "Pull request open",
     "issue": null
   },
   {
@@ -576,14 +560,6 @@
     "issue": null
   },
   {
-    "slug": "fortytwo",
-    "name": "Fortytwo",
-    "category": "provider",
-    "website": "https://docs.fortytwo.network",
-    "state": "Pull request open",
-    "issue": null
-  },
-  {
     "slug": "frequency",
     "name": "Frequency",
     "category": "provider",
@@ -616,14 +592,6 @@
     "issue": null
   },
   {
-    "slug": "ghast",
-    "name": "Ghast",
-    "category": "app",
-    "website": "https://ghast.trapezohe.ai",
-    "state": "Pull request open",
-    "issue": null
-  },
-  {
     "slug": "gigachat",
     "name": "GigaChat",
     "category": "model",
@@ -637,14 +605,6 @@
     "category": "app",
     "website": "https://gisoo.pro",
     "state": "Not tried yet",
-    "issue": null
-  },
-  {
-    "slug": "gitlab",
-    "name": "GitLab Duo",
-    "category": "app",
-    "website": "https://docs.gitlab.com",
-    "state": "Pull request open",
     "issue": null
   },
   {
@@ -744,14 +704,6 @@
     "issue": null
   },
   {
-    "slug": "hubris",
-    "name": "Hubris",
-    "category": "gateway",
-    "website": "https://hubris.pro",
-    "state": "Pull request open",
-    "issue": null
-  },
-  {
     "slug": "humain",
     "name": "HUMAIN",
     "category": "provider",
@@ -798,14 +750,6 @@
     "website": "https://inferenceapis.com",
     "state": "Logo wanted",
     "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/41"
-  },
-  {
-    "slug": "inference-coop",
-    "name": "Inference Cooperative",
-    "category": "provider",
-    "website": "https://inference.coop",
-    "state": "Pull request open",
-    "issue": null
   },
   {
     "slug": "inference-net",
@@ -1077,14 +1021,6 @@
     "category": "provider",
     "website": "https://github.com",
     "state": "Logo wanted",
-    "issue": null
-  },
-  {
-    "slug": "makora",
-    "name": "Makora",
-    "category": "provider",
-    "website": "https://www.makora.com",
-    "state": "Pull request open",
     "issue": null
   },
   {
@@ -1488,14 +1424,6 @@
     "issue": null
   },
   {
-    "slug": "prime",
-    "name": "Prime Inference",
-    "category": "provider",
-    "website": "https://docs.primeintellect.ai",
-    "state": "Pull request open",
-    "issue": null
-  },
-  {
     "slug": "prime-intellect",
     "name": "Prime Intellect",
     "category": "provider",
@@ -1517,14 +1445,6 @@
     "category": "provider",
     "website": null,
     "state": "Not tried yet",
-    "issue": null
-  },
-  {
-    "slug": "privatemode-ai",
-    "name": "Privatemode",
-    "category": "provider",
-    "website": "https://docs.privatemode.ai",
-    "state": "Pull request open",
     "issue": null
   },
   {
