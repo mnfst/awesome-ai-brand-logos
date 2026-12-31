@@ -2,7 +2,7 @@
 
 Which brands have a logo in this repository and which still wait for one. This file is rebuilt after every merge.
 
-**422 brands are ready to use. 284 wait for a logo, 31 of them with an open issue.**
+**422 brands are ready to use. 284 wait for a logo, 32 of them with an open issue.**
 
 | Category | Ready | Waiting | With an issue |
 | --- | ---: | ---: | ---: |
@@ -11,8 +11,8 @@ Which brands have a logo in this repository and which still wait for one. This f
 | [Gateways](#gateways) | 32 | 47 | 4 |
 | [Models](#models) | 75 | 14 | 1 |
 | [Agents](#agents) | 27 | 10 | 3 |
-| [Apps and tools](#apps-and-tools) | 103 | 27 | 4 |
-| **All brands** | **422** | **284** | **31** |
+| [Apps and tools](#apps-and-tools) | 103 | 27 | 5 |
+| **All brands** | **422** | **284** | **32** |
 
 A brand filed under two categories counts as ready in both, so the Ready column adds up to more than the total.
 
@@ -185,7 +185,7 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [Runcrate](https://www.runcrate.ai) | Not tried yet |  |
 | [RunInfra](https://www.rightnowai.co) | Not tried yet |  |
 | sail | Not tried yet |  |
-| [Sail Research](https://www.sailresearch.com) | Not tried yet |  |
+| [Sail Research](https://www.sailresearch.com) | Pull request open |  |
 | [SAP AI Core](https://help.sap.com) | Not tried yet |  |
 | [SCNet Token Plan](https://www.scnet.cn) | Not tried yet |  |
 | scx | Not tried yet |  |
@@ -318,8 +318,8 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | --- | --- | --- |
 | [Abacus](https://abacus.ai) | Not tried yet |  |
 | [AI Stupid Level](https://aistupidlevel.info) | Not tried yet |  |
-| [ainetcafe](https://ainetcafe.com) | Not tried yet |  |
-| [Apple Intelligence](https://www.apple.com/apple-intelligence) | Not tried yet |  |
+| [ainetcafe](https://ainetcafe.com) | Logo wanted | [#50](https://github.com/mnfst/awesome-ai-brand-logos/issues/50) |
+| [Apple Intelligence](https://www.apple.com/apple-intelligence) | Pull request open |  |
 | [Atomic Chat](https://atomic.chat) | Logo wanted | [#37](https://github.com/mnfst/awesome-llm-provider-logos/issues/37) |
 | [AxonHub](https://github.com/looplj/axonhub) | Logo wanted |  |
 | [Bee by HEOSSI](https://bee.heossi.com) | Logo wanted | [#30](https://github.com/mnfst/awesome-llm-provider-logos/issues/30) |
