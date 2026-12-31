@@ -1,0 +1,2274 @@
+[
+  {
+    "slug": "fiftyx",
+    "name": "50X",
+    "category": "provider",
+    "website": "https://ai.50x.energy",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/22"
+  },
+  {
+    "slug": "5dive",
+    "name": "5dive",
+    "category": "provider",
+    "website": "https://5dive.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "abacus",
+    "name": "Abacus",
+    "category": "app",
+    "website": "https://abacus.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "abliteratedllm",
+    "name": "AbliteratedLLM",
+    "category": "provider",
+    "website": "https://abliteratedllm.dev",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "abliteration-ai",
+    "name": "abliteration.ai",
+    "category": "provider",
+    "website": "https://docs.abliteration.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "above",
+    "name": "above.dev",
+    "category": "provider",
+    "website": "https://above.dev",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "adaption",
+    "name": "Adaption",
+    "category": "provider",
+    "website": "https://docs.adaptionlabs.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "adept-ai",
+    "name": "Adept AI",
+    "category": "lab",
+    "website": "https://www.adept.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "adzuki",
+    "name": "Adzuki AI",
+    "category": "provider",
+    "website": "https://adzukiai.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "agentrouter",
+    "name": "AgentRouter",
+    "category": "gateway",
+    "website": "https://agentrouter.org",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "aipg",
+    "name": "AI Power Grid",
+    "category": "provider",
+    "website": "https://aipowergrid.io",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "aistupidlevel",
+    "name": "AI Stupid Level",
+    "category": "app",
+    "website": "https://aistupidlevel.info",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "ai-router",
+    "name": "AI-ROUTER",
+    "category": "gateway",
+    "website": "https://ai-router.dev",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "ai4bharat",
+    "name": "AI4Bharat",
+    "category": "lab",
+    "website": "https://ai4bharat.iitm.ac.in",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "aigrow",
+    "name": "AIGROW",
+    "category": "provider",
+    "website": "https://aigrow.gg",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "ainetcafe",
+    "name": "ainetcafe",
+    "category": "app",
+    "website": "https://ainetcafe.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "aionly",
+    "name": "AiOnly",
+    "category": "provider",
+    "website": "https://aionly.app",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "aixy",
+    "name": "Aixy",
+    "category": "gateway",
+    "website": "https://docs.aixy-gateway.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "aki-io",
+    "name": "AKI.IO",
+    "category": "gateway",
+    "website": "https://aki.io",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "amazon-nova",
+    "name": "Amazon Nova",
+    "category": "model",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "ambient",
+    "name": "Ambient",
+    "category": "provider",
+    "website": "https://ambient.xyz",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "antdigital",
+    "name": "Ant Digital",
+    "category": "provider",
+    "website": "https://maas-global.oss-ap-southeast-1.aliyuncs.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "anyapi",
+    "name": "AnyAPI",
+    "category": "gateway",
+    "website": "https://docs.anyapi.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "apiko",
+    "name": "APIKO",
+    "category": "gateway",
+    "website": "https://apiko.app",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "apple-intelligence",
+    "name": "Apple Intelligence",
+    "category": "app",
+    "website": "https://www.apple.com/apple-intelligence",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "atom-infinite",
+    "name": "Atom-Infinite",
+    "category": "provider",
+    "website": "https://www.atominfinite.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "atomic-chat",
+    "name": "Atomic Chat",
+    "category": "app",
+    "website": "https://atomic.chat",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/37"
+  },
+  {
+    "slug": "autarcho",
+    "name": "Autarcho",
+    "category": "provider",
+    "website": "https://autarcho.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "avian",
+    "name": "Avian",
+    "category": "provider",
+    "website": "https://avian.io",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "axonhub",
+    "name": "AxonHub",
+    "category": "app",
+    "website": "https://github.com/looplj/axonhub",
+    "state": "Logo wanted",
+    "issue": null
+  },
+  {
+    "slug": "bailing",
+    "name": "Bailing",
+    "category": "provider",
+    "website": "https://developer.ant-ling.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "bee",
+    "name": "Bee by HEOSSI",
+    "category": "app",
+    "website": "https://bee.heossi.com",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/30"
+  },
+  {
+    "slug": "berget",
+    "name": "Berget.AI",
+    "category": "provider",
+    "website": "https://api.berget.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "bigscience",
+    "name": "BigScience",
+    "category": "lab",
+    "website": "https://bigscience.huggingface.co",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "blueclaw",
+    "name": "Blue Claw",
+    "category": "provider",
+    "website": "https://blueclaw.network",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "boundless",
+    "name": "Boundless",
+    "category": "provider",
+    "website": "https://inference.boundless.network",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "bumo",
+    "name": "Bumo Router",
+    "category": "gateway",
+    "website": "https://bumo.ai",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/36"
+  },
+  {
+    "slug": "cambricon",
+    "name": "Cambricon",
+    "category": "provider",
+    "website": "https://cambricon.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "canva-ai",
+    "name": "Canva AI",
+    "category": "app",
+    "website": "https://www.canva.com/ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "cedarllm",
+    "name": "CedarLLM",
+    "category": "provider",
+    "website": "https://cedarllm.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "celeris",
+    "name": "Celeris",
+    "category": "lab",
+    "website": "https://celeris.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "chatgpt",
+    "name": "ChatGPT",
+    "category": "app",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "chatwise",
+    "name": "ChatWise",
+    "category": "app",
+    "website": "https://chatwise.app",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "cheapest-token",
+    "name": "CheapestToken",
+    "category": "provider",
+    "website": "https://cheapest-token.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "cheapllm",
+    "name": "cheapllm.shop",
+    "category": "provider",
+    "website": "https://cheapllm.shop",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "cirrascale",
+    "name": "Cirrascale",
+    "category": "provider",
+    "website": "https://www.cirrascale.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "clackyai",
+    "name": "ClackyAI",
+    "category": "app",
+    "website": "https://clacky.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "clarifai",
+    "name": "Clarifai",
+    "category": "provider",
+    "website": "https://www.clarifai.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "claudinio",
+    "name": "Claudinio",
+    "category": "provider",
+    "website": "https://claudin.io",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "cloudcode",
+    "name": "CloudCode.ONE",
+    "category": "agent",
+    "website": "https://cloudcode.one",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/34"
+  },
+  {
+    "slug": "cloudferro-sherlock",
+    "name": "CloudFerro Sherlock",
+    "category": "provider",
+    "website": "https://docs.cloudferro.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "cloudsway",
+    "name": "Cloudsway",
+    "category": "provider",
+    "website": "https://www.cloudsway.ai",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/32"
+  },
+  {
+    "slug": "codestral",
+    "name": "Codestral",
+    "category": "model",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "cognition",
+    "name": "Cognition",
+    "category": "lab",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "concentrate",
+    "name": "Concentrate",
+    "category": "gateway",
+    "website": "https://concentrate.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "confidential-ai",
+    "name": "Confidential AI",
+    "category": "provider",
+    "website": "https://confidential.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "coreweave",
+    "name": "CoreWeave",
+    "category": "provider",
+    "website": "https://docs.coreweave.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "cortecs",
+    "name": "Cortecs",
+    "category": "provider",
+    "website": "https://api.cortecs.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "cosine",
+    "name": "Cosine",
+    "category": "agent",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "crossmodel",
+    "name": "CrossModel",
+    "category": "gateway",
+    "website": "https://www.crossmodel.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "crucible",
+    "name": "Crucible",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "cysuo",
+    "name": "cysuo",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "drun",
+    "name": "D.Run (China)",
+    "category": "provider",
+    "website": "https://www.d.run",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "daoxe",
+    "name": "DaoXE",
+    "category": "provider",
+    "website": "https://daoxe.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "darkbloom",
+    "name": "Darkbloom",
+    "category": "provider",
+    "website": "https://www.darkbloom.dev",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "dekallm",
+    "name": "DekaLLM",
+    "category": "provider",
+    "website": "https://www.cloudeka.id",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/38"
+  },
+  {
+    "slug": "doubleword",
+    "name": "Doubleword",
+    "category": "provider",
+    "website": "https://docs.doubleword.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "ebcloud",
+    "name": "EBCloud",
+    "category": "provider",
+    "website": "https://docs.ebtech.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "echo",
+    "name": "Echo",
+    "category": "app",
+    "website": "https://app.tracerml.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "eleutherai",
+    "name": "EleutherAI",
+    "category": "lab",
+    "website": "https://www.eleuther.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "engy",
+    "name": "engy",
+    "category": "provider",
+    "website": "https://engy.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "entrim",
+    "name": "Entrim",
+    "category": "provider",
+    "website": "https://docs.entrim.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "ezkielyna",
+    "name": "Ezkielyna",
+    "category": "provider",
+    "website": "https://ezkielyna.store",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "factory",
+    "name": "Factory",
+    "category": "agent",
+    "website": "https://factory.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "fortytwo",
+    "name": "Fortytwo",
+    "category": "provider",
+    "website": "https://docs.fortytwo.network",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "frequency",
+    "name": "Frequency",
+    "category": "provider",
+    "website": "https://docs.miraiminds.co",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "frogbot",
+    "name": "FrogBot",
+    "category": "agent",
+    "website": "https://docs.frogbot.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "fudan-moss",
+    "name": "Fudan MOSS",
+    "category": "lab",
+    "website": "https://moss.fastnlp.top",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "g42",
+    "name": "G42",
+    "category": "lab",
+    "website": "https://www.g42.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "ghast",
+    "name": "Ghast",
+    "category": "app",
+    "website": "https://ghast.trapezohe.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "gigachat",
+    "name": "GigaChat",
+    "category": "model",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "gisoo",
+    "name": "Gisoo",
+    "category": "app",
+    "website": "https://gisoo.pro",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "gitlab",
+    "name": "GitLab Duo",
+    "category": "app",
+    "website": "https://docs.gitlab.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "gmi",
+    "name": "gmi",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "gnani",
+    "name": "Gnani AI",
+    "category": "provider",
+    "website": "https://docs.gnani.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "goodput",
+    "name": "GoodPut",
+    "category": "provider",
+    "website": "https://goodputai.cn",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "gradient-ai",
+    "name": "Gradient AI",
+    "category": "lab",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "graphn",
+    "name": "GraphN",
+    "category": "provider",
+    "website": "https://graphn.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "gryphe",
+    "name": "gryphe",
+    "category": "model",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "heroku",
+    "name": "Heroku",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "higgsfield",
+    "name": "Higgsfield",
+    "category": "lab",
+    "website": "https://higgsfield.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "hopper",
+    "name": "Hopper",
+    "category": "provider",
+    "website": "https://withhopper.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "hostinger-router",
+    "name": "Hostinger Router",
+    "category": "gateway",
+    "website": "https://www.hostinger.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "hpc-ai",
+    "name": "HPC-AI",
+    "category": "provider",
+    "website": "https://www.hpc-ai.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "huawei-ascend",
+    "name": "Huawei Ascend",
+    "category": "provider",
+    "website": "https://huawei.com/ascend",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "hubris",
+    "name": "Hubris",
+    "category": "gateway",
+    "website": "https://hubris.pro",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "humain",
+    "name": "HUMAIN",
+    "category": "provider",
+    "website": "https://platform.node.humain.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "image-2",
+    "name": "Image 2",
+    "category": "app",
+    "website": "https://image2.to",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "inclusionai",
+    "name": "inclusionAI",
+    "category": "lab",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "infer",
+    "name": "Infer by Flow7",
+    "category": "gateway",
+    "website": "https://infer.flow7.org",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "inferall",
+    "name": "InferAll",
+    "category": "gateway",
+    "website": "https://inferall.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "inferenceapis",
+    "name": "Inference APIs",
+    "category": "provider",
+    "website": "https://inferenceapis.com",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/41"
+  },
+  {
+    "slug": "inference-coop",
+    "name": "Inference Cooperative",
+    "category": "provider",
+    "website": "https://inference.coop",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "inference-net",
+    "name": "Inference.net",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "inferris",
+    "name": "Inferris",
+    "category": "provider",
+    "website": "https://inferris.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "infersia",
+    "name": "Infersia",
+    "category": "gateway",
+    "website": "https://infersia.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "inferx",
+    "name": "InferX",
+    "category": "provider",
+    "website": "https://model.inferx.net",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/21"
+  },
+  {
+    "slug": "infomaniak",
+    "name": "Infomaniak",
+    "category": "provider",
+    "website": "https://www.infomaniak.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "inworld",
+    "name": "Inworld",
+    "category": "provider",
+    "website": "https://inworld.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "isoquant",
+    "name": "Isoquant",
+    "category": "provider",
+    "website": "https://isoquant.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "iteracompute",
+    "name": "IteraCompute",
+    "category": "provider",
+    "website": "https://iteracompute.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "jalapeno",
+    "name": "Jalapeno Cloud",
+    "category": "provider",
+    "website": "https://www.jalapeno-cloud.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "jd-chatrhino",
+    "name": "JD ChatRhino",
+    "category": "model",
+    "website": "https://www.jdcloud.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "joingonka",
+    "name": "JoinGonka",
+    "category": "provider",
+    "website": "https://gate.joingonka.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "joyland",
+    "name": "Joyland",
+    "category": "app",
+    "website": "https://joyland.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "juice",
+    "name": "Juice",
+    "category": "model",
+    "website": "https://tryjuice.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "jzstoken",
+    "name": "JZSTOKEN",
+    "category": "provider",
+    "website": "https://jzstoken.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "keln",
+    "name": "Keln",
+    "category": "provider",
+    "website": "https://docs.keln.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "kenari",
+    "name": "Kenari",
+    "category": "provider",
+    "website": "https://kenari.id",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "kimchi",
+    "name": "Kimchi Inference",
+    "category": "agent",
+    "website": "https://docs.kimchi.dev",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "kingsoft-cloud",
+    "name": "Kingsoft Cloud",
+    "category": "provider",
+    "website": "https://www.ksyun.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "klavo",
+    "name": "Klavo AI",
+    "category": "gateway",
+    "website": "https://ai.klavo.ru",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "kollab",
+    "name": "Kollab",
+    "category": "provider",
+    "website": "https://www.kollab.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "korouter",
+    "name": "KoRouter",
+    "category": "gateway",
+    "website": "https://korouter.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "kosmik",
+    "name": "Kosmik Compute",
+    "category": "provider",
+    "website": "https://api.koscompute.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "krutrim",
+    "name": "Krutrim",
+    "category": "lab",
+    "website": "https://olakrutrim.com",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/28"
+  },
+  {
+    "slug": "kt",
+    "name": "KT",
+    "category": "provider",
+    "website": "https://tokenfactory.kt.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "kuae-cloud-coding-plan",
+    "name": "KUAE Cloud Coding Plan",
+    "category": "provider",
+    "website": "https://docs.mthreads.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "kunavo",
+    "name": "Kunavo",
+    "category": "gateway",
+    "website": "https://kunavo.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "kyma",
+    "name": "kyma",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "lemonade",
+    "name": "lemonade",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "libertai",
+    "name": "libertai",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "lighton",
+    "name": "LightOn",
+    "category": "lab",
+    "website": "https://www.lighton.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "llamagate",
+    "name": "llamagate",
+    "category": "gateway",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "llmtr",
+    "name": "LLMTR",
+    "category": "gateway",
+    "website": "https://llmtr.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "lucidquery",
+    "name": "LucidQuery",
+    "category": "lab",
+    "website": "https://lucidquery.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "lyceum",
+    "name": "Lyceum",
+    "category": "provider",
+    "website": "https://docs.lyceum.technology",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "lynkr",
+    "name": "Lynkr",
+    "category": "provider",
+    "website": "https://github.com",
+    "state": "Logo wanted",
+    "issue": null
+  },
+  {
+    "slug": "makora",
+    "name": "Makora",
+    "category": "provider",
+    "website": "https://www.makora.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "mallard",
+    "name": "Mallard AI",
+    "category": "provider",
+    "website": "https://mallardai.co.uk",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "mancer",
+    "name": "Mancer 2",
+    "category": "provider",
+    "website": "https://mancer.tech",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "mbzuai",
+    "name": "MBZUAI",
+    "category": "lab",
+    "website": "https://mbzuai.ac.ae",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "meganova",
+    "name": "Meganova",
+    "category": "provider",
+    "website": "https://docs.meganova.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "meigen",
+    "name": "MeiGen",
+    "category": "app",
+    "website": "https://meigen.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "melious",
+    "name": "Melious",
+    "category": "provider",
+    "website": "https://melious.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "meragpt",
+    "name": "meraGPT",
+    "category": "provider",
+    "website": "https://meragpt.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "merge-gateway",
+    "name": "Merge Gateway",
+    "category": "gateway",
+    "website": "https://docs.merge.dev",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "meta-llama",
+    "name": "Meta Llama",
+    "category": "model",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "mindlab",
+    "name": "MindLab",
+    "category": "lab",
+    "website": "https://www.mindlab.im",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "moark",
+    "name": "Moark",
+    "category": "provider",
+    "website": "https://moark.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "model-oracle-ai",
+    "name": "Model Oracle AI",
+    "category": "gateway",
+    "website": "https://modeloracle.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "modelis",
+    "name": "Modelis",
+    "category": "gateway",
+    "website": "https://modelishub.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "modular",
+    "name": "Modular",
+    "category": "provider",
+    "website": "https://docs.modular.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "moneo",
+    "name": "Moneo",
+    "category": "provider",
+    "website": "https://moneo.one",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "motif-technologies",
+    "name": "Motif Technologies",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "nan",
+    "name": "NaN",
+    "category": "provider",
+    "website": "https://nan.builders",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/39"
+  },
+  {
+    "slug": "nano-gpt",
+    "name": "NanoGPT",
+    "category": "gateway",
+    "website": "https://docs.nano-gpt.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "naver-hyperclova",
+    "name": "NAVER HyperCLOVA",
+    "category": "model",
+    "website": "https://clova.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "neon",
+    "name": "Neon",
+    "category": "provider",
+    "website": "https://neon.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "neosmith",
+    "name": "NeoSmith",
+    "category": "lab",
+    "website": "https://neosmith.ai",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/9"
+  },
+  {
+    "slug": "nex-agi",
+    "name": "Nex AGI",
+    "category": "provider",
+    "website": "https://api.nex-agi.cn",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/24"
+  },
+  {
+    "slug": "nomic-ai",
+    "name": "Nomic AI",
+    "category": "lab",
+    "website": "https://www.nomic.ai",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/31"
+  },
+  {
+    "slug": "nscale",
+    "name": "Nscale",
+    "category": "provider",
+    "website": "https://www.nscale.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "oathbreaker",
+    "name": "Oathbreaker AI",
+    "category": "provider",
+    "website": "https://oathbreaker.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "obscurify",
+    "name": "Obscurify.ai",
+    "category": "app",
+    "website": "https://obscurify.ai",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/8"
+  },
+  {
+    "slug": "ofox",
+    "name": "Ofox",
+    "category": "provider",
+    "website": "https://ofox.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "oh-my-pi",
+    "name": "Oh My Pi",
+    "category": "agent",
+    "website": "https://omp.sh",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/16"
+  },
+  {
+    "slug": "openinfer",
+    "name": "openinfer",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "open-inference",
+    "name": "OpenInference",
+    "category": "provider",
+    "website": "https://www.openinference.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "openreason",
+    "name": "OpenReason",
+    "category": "app",
+    "website": "https://openreason.app",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "oppo-andesgpt",
+    "name": "OPPO AndesGPT",
+    "category": "model",
+    "website": "https://www.oppo.com",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-ai-brand-logos/issues/44"
+  },
+  {
+    "slug": "orcarouter",
+    "name": "OrcaRouter",
+    "category": "gateway",
+    "website": "https://docs.orcarouter.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "parallel",
+    "name": "Parallel",
+    "category": "app",
+    "website": "https://parallel.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "paraloncloud",
+    "name": "ParalonCloud",
+    "category": "provider",
+    "website": "https://paraloncloud.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "unbiased",
+    "name": "Pareto by Unbiased",
+    "category": "provider",
+    "website": "https://unbiased.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "pareto",
+    "name": "Pareto Inference",
+    "category": "provider",
+    "website": "https://docs.paretoinference.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "pareto-alpha",
+    "name": "ParetoAlpha",
+    "category": "provider",
+    "website": "https://paretoalphainference.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "particle-ai",
+    "name": "Particle AI",
+    "category": "provider",
+    "website": "https://particle.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "pearl-research",
+    "name": "Pearl Research",
+    "category": "provider",
+    "website": "https://pearlresearch.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "pendra",
+    "name": "Pendra",
+    "category": "provider",
+    "website": "https://pendra.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "perplexity-agent",
+    "name": "Perplexity Agent",
+    "category": "agent",
+    "website": "https://docs.perplexity.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "personastack",
+    "name": "PersonaStack",
+    "category": "provider",
+    "website": "https://personastack.ai",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/27"
+  },
+  {
+    "slug": "phase",
+    "name": "Phase Router",
+    "category": "gateway",
+    "website": "https://router.phase.xyz",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "pingtouge",
+    "name": "Pingtouge",
+    "category": "provider",
+    "website": "https://pingtouge.com",
+    "state": "Logo wanted",
+    "issue": null
+  },
+  {
+    "slug": "pinstripes",
+    "name": "pinstripes",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "pioneer",
+    "name": "Pioneer",
+    "category": "provider",
+    "website": "https://agent.fastino.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "playht",
+    "name": "PlayHT",
+    "category": "lab",
+    "website": "https://play.ht",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "polza",
+    "name": "Polza",
+    "category": "provider",
+    "website": "https://polza.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "portkey",
+    "name": "Portkey",
+    "category": "gateway",
+    "website": "https://portkey.ai",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/14"
+  },
+  {
+    "slug": "powerspring",
+    "name": "Powerspring",
+    "category": "provider",
+    "website": "https://powerspring.eu",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "preferred-networks",
+    "name": "Preferred Networks",
+    "category": "lab",
+    "website": "https://www.preferred.jp",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "prime",
+    "name": "Prime Inference",
+    "category": "provider",
+    "website": "https://docs.primeintellect.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "prime-intellect",
+    "name": "Prime Intellect",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "prism",
+    "name": "prism",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "prism-ml",
+    "name": "PrismML",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "privatemode-ai",
+    "name": "Privatemode",
+    "category": "provider",
+    "website": "https://docs.privatemode.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "proxystacks",
+    "name": "ProxyStacks Relay",
+    "category": "provider",
+    "website": "https://proxystacks.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "publicai",
+    "name": "publicai",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "quiver",
+    "name": "Quiver",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "qvac",
+    "name": "QVAC",
+    "category": "app",
+    "website": "https://docs.qvac.tether.io",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "radixark",
+    "name": "RadixArk",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "recursive",
+    "name": "Recursive",
+    "category": "lab",
+    "website": "https://recursive.com",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/17"
+  },
+  {
+    "slug": "refuseless",
+    "name": "Refuseless",
+    "category": "provider",
+    "website": "https://docs.refuseless.com",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/40"
+  },
+  {
+    "slug": "regolo-ai",
+    "name": "Regolo AI",
+    "category": "provider",
+    "website": "https://docs.regolo.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "requesty",
+    "name": "Requesty",
+    "category": "gateway",
+    "website": "https://requesty.ai",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/13"
+  },
+  {
+    "slug": "resetdata",
+    "name": "resetdata",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "respan",
+    "name": "Respan",
+    "category": "gateway",
+    "website": "https://respan.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "respeecher",
+    "name": "Respeecher",
+    "category": "lab",
+    "website": "https://www.respeecher.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "respira",
+    "name": "Respira",
+    "category": "provider",
+    "website": "https://respira.press",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "ricursiveai",
+    "name": "Ricursive",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "rikkahub",
+    "name": "RikkaHub",
+    "category": "app",
+    "website": "https://rikka-ai.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "rinna",
+    "name": "rinna",
+    "category": "lab",
+    "website": "https://rinna.co.jp",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "river",
+    "name": "River",
+    "category": "lab",
+    "website": "https://river.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "routing-run",
+    "name": "routing.run",
+    "category": "gateway",
+    "website": "https://app.routing.run",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "ruapi",
+    "name": "RuAPI",
+    "category": "gateway",
+    "website": "https://www.ruapi.ai",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/20"
+  },
+  {
+    "slug": "runcrate",
+    "name": "Runcrate",
+    "category": "provider",
+    "website": "https://www.runcrate.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "runinfra",
+    "name": "RunInfra",
+    "category": "provider",
+    "website": "https://www.rightnowai.co",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "sagg",
+    "name": "SAGG",
+    "category": "gateway",
+    "website": "https://api.privatedeskai.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "sail",
+    "name": "sail",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "sail-research",
+    "name": "Sail Research",
+    "category": "provider",
+    "website": "https://www.sailresearch.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "salad-cloud",
+    "name": "SaladCloud AI Gateway",
+    "category": "gateway",
+    "website": "https://docs.salad.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "sandbase",
+    "name": "SandBase",
+    "category": "gateway",
+    "website": "https://www.sandbase.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "sao10k",
+    "name": "Sao10K",
+    "category": "model",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "sap-ai-core",
+    "name": "SAP AI Core",
+    "category": "provider",
+    "website": "https://help.sap.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "sarvam",
+    "name": "Sarvam AI",
+    "category": "lab",
+    "website": "https://docs.sarvam.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "saygm",
+    "name": "SayGM",
+    "category": "gateway",
+    "website": "https://saygm.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "scaledown",
+    "name": "ScaleDown",
+    "category": "model",
+    "website": "https://scaledown.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "scnet-token-plan",
+    "name": "SCNet Token Plan",
+    "category": "provider",
+    "website": "https://www.scnet.cn",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "scx",
+    "name": "scx",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "scx-ai",
+    "name": "SCX.ai",
+    "category": "provider",
+    "website": "https://platform.scx.ai",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/19"
+  },
+  {
+    "slug": "shanghai-ai-lab",
+    "name": "Shanghai AI Lab",
+    "category": "lab",
+    "website": "https://www.shlab.org.cn",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "sider",
+    "name": "Sider",
+    "category": "app",
+    "website": "https://sider.ai",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/18"
+  },
+  {
+    "slug": "sk-telecom-ai",
+    "name": "SK Telecom AI",
+    "category": "lab",
+    "website": "https://www.sktelecom.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "skyreels",
+    "name": "SkyReels",
+    "category": "model",
+    "website": "https://www.skyreels.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "sokkan",
+    "name": "SOKKAN Router",
+    "category": "gateway",
+    "website": "https://router.sokkan.ch",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "sparrowcodes",
+    "name": "SparrowCodes",
+    "category": "gateway",
+    "website": "https://sparrowcodes.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "speechify",
+    "name": "Speechify",
+    "category": "app",
+    "website": "https://speechify.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "stackit",
+    "name": "STACKIT",
+    "category": "provider",
+    "website": "https://docs.stackit.cloud",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "standardcompute",
+    "name": "Standard Compute",
+    "category": "provider",
+    "website": "https://docs.standardcompute.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "subconscious",
+    "name": "Subconscious",
+    "category": "provider",
+    "website": "https://docs.subconscious.dev",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "subq",
+    "name": "SubQ",
+    "category": "provider",
+    "website": "https://docs.subq.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "subquadratic",
+    "name": "Subquadratic",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "superbot-gg",
+    "name": "superbot",
+    "category": "agent",
+    "website": "https://superbot.gg",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "switchpoint",
+    "name": "Switchpoint",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "synthetic",
+    "name": "Synthetic",
+    "category": "provider",
+    "website": "https://synthetic.new",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "synthorai",
+    "name": "Synthorai",
+    "category": "gateway",
+    "website": "https://synthorai.io",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "tabnine",
+    "name": "Tabnine",
+    "category": "agent",
+    "website": "https://www.tabnine.com",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/33"
+  },
+  {
+    "slug": "tbox",
+    "name": "Tbox",
+    "category": "provider",
+    "website": "https://www.tbox.cn",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "teamorouter",
+    "name": "TeamoRouter",
+    "category": "gateway",
+    "website": "https://teamorouter.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "tensormesh",
+    "name": "tensormesh",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "tenstorrent",
+    "name": "Tenstorrent",
+    "category": "provider",
+    "website": "https://console.tenstorrent.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "the-grid-ai",
+    "name": "The Grid AI",
+    "category": "gateway",
+    "website": "https://thegrid.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "thedrummer",
+    "name": "TheDrummer",
+    "category": "model",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "therouter",
+    "name": "TheRouter",
+    "category": "gateway",
+    "website": "https://therouter.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "thinkingmachines",
+    "name": "Thinking Machines",
+    "category": "lab",
+    "website": "https://tinker-docs.thinkingmachines.ai",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/25"
+  },
+  {
+    "slug": "tinfoil",
+    "name": "Tinfoil",
+    "category": "provider",
+    "website": "https://docs.tinfoil.sh",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "tngtech",
+    "name": "TNG",
+    "category": "provider",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "toapis",
+    "name": "ToAPIs",
+    "category": "provider",
+    "website": "https://docs.toapis.com",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/23"
+  },
+  {
+    "slug": "tokenharbor",
+    "name": "Token Harbor",
+    "category": "gateway",
+    "website": "https://tokenharbor.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "tokengo",
+    "name": "TokenGo",
+    "category": "provider",
+    "website": "https://www.tokengo.com",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/42"
+  },
+  {
+    "slug": "tokenify",
+    "name": "Tokenify",
+    "category": "gateway",
+    "website": "https://www.tokenify.dev",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "tokenlab",
+    "name": "TokenLab",
+    "category": "gateway",
+    "website": "https://tokenlab.sh",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "tokenrouter",
+    "name": "TokenRouter",
+    "category": "gateway",
+    "website": "https://www.tokenrouter.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "trustedtokens",
+    "name": "TrustedTokens",
+    "category": "provider",
+    "website": "https://trustedtokens.eu",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "umans-ai",
+    "name": "Umans AI",
+    "category": "agent",
+    "website": "https://app.umans.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "uncensuredai",
+    "name": "UncensuredAI",
+    "category": "provider",
+    "website": "https://uncensuredai.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "unorouter",
+    "name": "UnoRouter",
+    "category": "gateway",
+    "website": "https://unorouter.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "unrestricted",
+    "name": "Unrestricted",
+    "category": "provider",
+    "website": "https://unrestricted.sh",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/26"
+  },
+  {
+    "slug": "uplinkswitch",
+    "name": "UplinkSwitch",
+    "category": "gateway",
+    "website": "https://uplinkswitch.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "vancine",
+    "name": "Vancine",
+    "category": "provider",
+    "website": "https://vancine.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "verda",
+    "name": "Verda",
+    "category": "provider",
+    "website": "https://docs.verda.com",
+    "state": "Logo wanted",
+    "issue": null
+  },
+  {
+    "slug": "vispark",
+    "name": "Vispark",
+    "category": "provider",
+    "website": "https://lab.vispark.in",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "vivgrid",
+    "name": "Vivgrid",
+    "category": "provider",
+    "website": "https://docs.vivgrid.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "vivo-bluelm",
+    "name": "vivo BlueLM",
+    "category": "model",
+    "website": "https://developers.vivo.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "vultr",
+    "name": "Vultr",
+    "category": "provider",
+    "website": "https://api.vultrinference.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "wallaby",
+    "name": "Wallaby",
+    "category": "provider",
+    "website": "https://wallabytoken.com",
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/29"
+  },
+  {
+    "slug": "watt",
+    "name": "Watt Cloud",
+    "category": "provider",
+    "website": "https://www.watt-cloud.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "writer",
+    "name": "Writer",
+    "category": "lab",
+    "website": null,
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "wukongai",
+    "name": "WukongAI",
+    "category": "app",
+    "website": "https://wukongai.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "xxapi",
+    "name": "xxapi",
+    "category": "gateway",
+    "website": "https://docs.xxapi.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "you-com",
+    "name": "You.com",
+    "category": "app",
+    "website": "https://you.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "zenifra",
+    "name": "Zenifra",
+    "category": "provider",
+    "website": "https://docs.zenifra.com",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "zerogpu",
+    "name": "ZeroGPU",
+    "category": "provider",
+    "website": "https://docs.zerogpu.ai",
+    "state": "Not tried yet",
+    "issue": null
+  },
+  {
+    "slug": "zro",
+    "name": "Zro",
+    "category": "provider",
+    "website": "https://zro.moonmath.ai",
+    "state": "Not tried yet",
+    "issue": null
+  }
+]
