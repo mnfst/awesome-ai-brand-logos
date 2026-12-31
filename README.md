@@ -450,7 +450,7 @@ Model families with a logo of their own.
 <td align="center" width="140"><a href="logos/essentialai"><img src="logos/essentialai/mark-light.svg" width="48" height="48" alt="Essential AI"></a><br><sub>Essential AI</sub></td>
 <td align="center" width="140"><a href="logos/fishaudio"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/fishaudio/mark-dark.svg"><img src="logos/fishaudio/mark-light.svg" width="48" height="48" alt="FishAudio (Bert)"></picture></a><br><sub>FishAudio</sub></td>
 <td align="center" width="140"><a href="logos/flux"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/flux/mark-dark.svg"><img src="logos/flux/mark-light.svg" width="48" height="48" alt="Flux (black forest labs)"></picture></a><br><sub>Flux</sub></td>
-<td align="center" width="140"><a href="logos/gemini"><img src="logos/gemini/mark-light.svg" width="48" height="48" alt="Gemini (Google)"></a><br><sub>Gemini</sub></td>
+<td align="center" width="140"><a href="logos/gemini"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/gemini/mark-dark.svg"><img src="logos/gemini/mark-light.svg" width="48" height="48" alt="Gemini (Google)"></picture></a><br><sub>Gemini</sub></td>
 <td align="center" width="140"><a href="logos/gemma"><img src="logos/gemma/mark-light.svg" width="48" height="48" alt="Gemma (Google)"></a><br><sub>Gemma</sub></td>
 </tr>
 <tr>

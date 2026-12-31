@@ -2,17 +2,17 @@
 
 Which brands have a logo in this repository and which still wait for one. This file is rebuilt after every merge.
 
-**432 brands are ready to use. 274 wait for a logo, 24 of them with an open issue.**
+**432 brands are ready to use. 274 wait for a logo, 27 of them with an open issue.**
 
 | Category | Ready | Waiting | With an issue |
 | --- | ---: | ---: | ---: |
-| [Labs](#labs) | 66 | 27 | 3 |
+| [Labs](#labs) | 66 | 27 | 4 |
 | [Providers](#providers) | 155 | 151 | 9 |
 | [Gateways](#gateways) | 33 | 46 | 3 |
 | [Models](#models) | 75 | 14 | 1 |
 | [Agents](#agents) | 27 | 10 | 3 |
-| [Apps and tools](#apps-and-tools) | 104 | 26 | 5 |
-| **All brands** | **432** | **274** | **24** |
+| [Apps and tools](#apps-and-tools) | 104 | 26 | 7 |
+| **All brands** | **432** | **274** | **27** |
 
 A brand filed under two categories counts as ready in both, so the Ready column adds up to more than the total.
 
@@ -26,7 +26,7 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | --- | --- | --- |
 | [Adept AI](https://www.adept.ai) | Not tried yet |  |
 | [AI4Bharat](https://ai4bharat.iitm.ac.in) | Not tried yet |  |
-| [BigScience](https://bigscience.huggingface.co) | Not tried yet |  |
+| [BigScience](https://bigscience.huggingface.co) | Logo wanted | [#54](https://github.com/mnfst/awesome-ai-brand-logos/issues/54) |
 | [Celeris](https://celeris.ai) | Not tried yet |  |
 | Cognition | Not tried yet |  |
 | [EleutherAI](https://www.eleuther.ai) | Not tried yet |  |
@@ -41,7 +41,7 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [MBZUAI](https://mbzuai.ac.ae) | Not tried yet |  |
 | [MindLab](https://www.mindlab.im) | Not tried yet |  |
 | [NeoSmith](https://neosmith.ai) | Logo wanted | [#9](https://github.com/mnfst/awesome-llm-provider-logos/issues/9) |
-| [PlayHT](https://play.ht) | Not tried yet |  |
+| [PlayHT](https://play.ht) | Logo wanted |  |
 | [Preferred Networks](https://www.preferred.jp) | Not tried yet |  |
 | [Respeecher](https://www.respeecher.com) | Not tried yet |  |
 | [rinna](https://rinna.co.jp) | Not tried yet |  |
@@ -71,7 +71,7 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [Ambient](https://ambient.xyz) | Not tried yet |  |
 | [Ant Digital](https://maas-global.oss-ap-southeast-1.aliyuncs.com) | Not tried yet |  |
 | [Atom-Infinite](https://www.atominfinite.ai) | Not tried yet |  |
-| [Autarcho](https://autarcho.com) | Not tried yet |  |
+| [Autarcho](https://autarcho.com) | Logo wanted |  |
 | [Avian](https://avian.io) | Not tried yet |  |
 | [Bailing](https://developer.ant-ling.com) | Not tried yet |  |
 | [Berget.AI](https://api.berget.ai) | Not tried yet |  |
@@ -82,7 +82,7 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [CheapestToken](https://cheapest-token.com) | Not tried yet |  |
 | [cheapllm.shop](https://cheapllm.shop) | Not tried yet |  |
 | [Cirrascale](https://www.cirrascale.com) | Not tried yet |  |
-| [Clarifai](https://www.clarifai.com) | Not tried yet |  |
+| [Clarifai](https://www.clarifai.com) | Pull request open |  |
 | [Claudinio](https://claudin.io) | Not tried yet |  |
 | [CloudFerro Sherlock](https://docs.cloudferro.com) | Not tried yet |  |
 | [Confidential AI](https://confidential.ai) | Not tried yet |  |
@@ -99,7 +99,7 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [engy](https://engy.ai) | Not tried yet |  |
 | [Entrim](https://docs.entrim.ai) | Not tried yet |  |
 | [Ezkielyna](https://ezkielyna.store) | Not tried yet |  |
-| [Fortytwo](https://docs.fortytwo.network) | Not tried yet |  |
+| [Fortytwo](https://docs.fortytwo.network) | Pull request open |  |
 | [Frequency](https://docs.miraiminds.co) | Not tried yet |  |
 | gmi | Not tried yet |  |
 | [Gnani AI](https://docs.gnani.ai) | Not tried yet |  |
@@ -111,7 +111,7 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [Huawei Ascend](https://huawei.com/ascend) | Not tried yet |  |
 | [HUMAIN](https://platform.node.humain.com) | Not tried yet |  |
 | [Inference APIs](https://inferenceapis.com) | Logo wanted | [#41](https://github.com/mnfst/awesome-llm-provider-logos/issues/41) |
-| [Inference Cooperative](https://inference.coop) | Not tried yet |  |
+| [Inference Cooperative](https://inference.coop) | Pull request open |  |
 | Inference.net | Not tried yet |  |
 | [Inferris](https://inferris.ai) | Not tried yet |  |
 | [Infomaniak](https://www.infomaniak.com) | Not tried yet |  |
@@ -133,7 +133,7 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | libertai | Not tried yet |  |
 | [Lyceum](https://docs.lyceum.technology) | Not tried yet |  |
 | [Lynkr](https://github.com) | Logo wanted |  |
-| [Makora](https://www.makora.com) | Not tried yet |  |
+| [Makora](https://www.makora.com) | Pull request open |  |
 | [Mallard AI](https://mallardai.co.uk) | Not tried yet |  |
 | [Mancer 2](https://mancer.tech) | Not tried yet |  |
 | [Meganova](https://docs.meganova.ai) | Not tried yet |  |
@@ -163,11 +163,11 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [Pioneer](https://agent.fastino.ai) | Not tried yet |  |
 | [Polza](https://polza.ai) | Not tried yet |  |
 | [Powerspring](https://powerspring.eu) | Not tried yet |  |
-| [Prime Inference](https://docs.primeintellect.ai) | Not tried yet |  |
+| [Prime Inference](https://docs.primeintellect.ai) | Pull request open |  |
 | Prime Intellect | Not tried yet |  |
 | prism | Not tried yet |  |
 | PrismML | Not tried yet |  |
-| [Privatemode](https://docs.privatemode.ai) | Not tried yet |  |
+| [Privatemode](https://docs.privatemode.ai) | Pull request open |  |
 | [ProxyStacks Relay](https://proxystacks.com) | Not tried yet |  |
 | publicai | Not tried yet |  |
 | Quiver | Not tried yet |  |
@@ -224,9 +224,9 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [APIKO](https://apiko.app) | Not tried yet |  |
 | [Bumo Router](https://bumo.ai) | Logo wanted | [#36](https://github.com/mnfst/awesome-llm-provider-logos/issues/36) |
 | [Concentrate](https://concentrate.ai) | Not tried yet |  |
-| [CrossModel](https://www.crossmodel.ai) | Not tried yet |  |
+| [CrossModel](https://www.crossmodel.ai) | Pull request open |  |
 | [Hostinger Router](https://www.hostinger.com) | Not tried yet |  |
-| [Hubris](https://hubris.pro) | Not tried yet |  |
+| [Hubris](https://hubris.pro) | Pull request open |  |
 | [Infer by Flow7](https://infer.flow7.org) | Not tried yet |  |
 | [InferAll](https://inferall.ai) | Not tried yet |  |
 | [Infersia](https://infersia.com) | Not tried yet |  |
@@ -318,17 +318,17 @@ Not tried yet: the brand is in the queue. Logo wanted: the brand has no logo her
 | [ChatWise](https://chatwise.app) | Not tried yet |  |
 | [ClackyAI](https://clacky.ai) | Not tried yet |  |
 | [Echo](https://app.tracerml.ai) | Not tried yet |  |
-| [Ghast](https://ghast.trapezohe.ai) | Not tried yet |  |
+| [Ghast](https://ghast.trapezohe.ai) | Pull request open |  |
 | [Gisoo](https://gisoo.pro) | Not tried yet |  |
-| [GitLab Duo](https://docs.gitlab.com) | Not tried yet |  |
-| [Image 2](https://image2.to) | Not tried yet |  |
+| [GitLab Duo](https://docs.gitlab.com) | Pull request open |  |
+| [Image 2](https://image2.to) | Logo wanted | [#55](https://github.com/mnfst/awesome-ai-brand-logos/issues/55) |
 | [Joyland](https://joyland.ai) | Not tried yet |  |
 | [MeiGen](https://meigen.com) | Not tried yet |  |
 | [Obscurify.ai](https://obscurify.ai) | Logo wanted | [#8](https://github.com/mnfst/awesome-llm-provider-logos/issues/8) |
 | [OpenReason](https://openreason.app) | Not tried yet |  |
 | [Parallel](https://parallel.ai) | Not tried yet |  |
 | [QVAC](https://docs.qvac.tether.io) | Not tried yet |  |
-| [RikkaHub](https://rikka-ai.com) | Not tried yet |  |
+| [RikkaHub](https://rikka-ai.com) | Logo wanted | [#56](https://github.com/mnfst/awesome-ai-brand-logos/issues/56) |
 | [Sider](https://sider.ai) | Logo wanted | [#18](https://github.com/mnfst/awesome-llm-provider-logos/issues/18) |
 | [Speechify](https://speechify.com) | Not tried yet |  |
 | [WukongAI](https://wukongai.com) | Not tried yet |  |
