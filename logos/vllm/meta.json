@@ -2,7 +2,7 @@
   "slug": "vllm",
   "name": "vLLM",
   "category": "provider",
-  "website": "https://github.com/vllm-project",
+  "website": "https://vllm.ai",
   "color": null,
   "aliases": [],
   "version": 1,
@@ -13,7 +13,10 @@
     }
   ],
   "files": {
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {},
     "mark-black.svg": {},
+    "mark-dark.svg": {},
     "mark-light.svg": {},
     "mark-white.svg": {},
     "wordmark-dark.svg": {},
