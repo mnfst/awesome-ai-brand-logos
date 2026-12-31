@@ -1,0 +1,24 @@
+{
+  "slug": "apple-intelligence",
+  "name": "Apple Intelligence",
+  "category": "app",
+  "website": "https://www.apple.com/apple-intelligence",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-31"
+    }
+  ],
+  "files": {
+    "mark-dark.svg": {},
+    "mark-light.svg": {},
+    "wordmark-dark.svg": {
+      "licence": "MIT"
+    },
+    "wordmark-light.svg": {
+      "licence": "MIT"
+    }
+  }
+}
