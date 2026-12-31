@@ -1,0 +1,17 @@
+{
+  "slug": "clarifai",
+  "name": "Clarifai",
+  "category": "provider",
+  "website": "https://www.clarifai.com",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-31"
+    }
+  ],
+  "files": {
+    "mark-light.svg": {}
+  }
+}

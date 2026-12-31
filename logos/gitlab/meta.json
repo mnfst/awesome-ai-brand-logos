@@ -1,0 +1,17 @@
+{
+  "slug": "gitlab",
+  "name": "GitLab Duo",
+  "category": "app",
+  "website": "https://docs.gitlab.com",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-31"
+    }
+  ],
+  "files": {
+    "mark-light.svg": {}
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "inference-coop",
+  "name": "Inference Cooperative",
+  "category": "provider",
+  "website": "https://inference.coop",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-31"
+    }
+  ],
+  "files": {
+    "mark-light.svg": {},
+    "wordmark-dark.svg": {},
+    "wordmark-light.svg": {}
+  }
+}
