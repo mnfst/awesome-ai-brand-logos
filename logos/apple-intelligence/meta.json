@@ -14,11 +14,7 @@
   "files": {
     "mark-dark.svg": {},
     "mark-light.svg": {},
-    "wordmark-dark.svg": {
-      "licence": "MIT"
-    },
-    "wordmark-light.svg": {
-      "licence": "MIT"
-    }
+    "wordmark-dark.svg": {},
+    "wordmark-light.svg": {}
   }
 }
