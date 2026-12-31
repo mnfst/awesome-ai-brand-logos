@@ -1,0 +1,17 @@
+{
+  "slug": "toapis",
+  "name": "ToAPIs",
+  "category": "provider",
+  "website": "https://docs.toapis.com",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-31"
+    }
+  ],
+  "files": {
+    "mark-light.svg": {}
+  }
+}

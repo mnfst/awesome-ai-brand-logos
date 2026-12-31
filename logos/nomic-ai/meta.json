@@ -1,0 +1,17 @@
+{
+  "slug": "nomic-ai",
+  "name": "Nomic AI",
+  "category": "lab",
+  "website": "https://www.nomic.ai",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-31"
+    }
+  ],
+  "files": {
+    "mark-light.svg": {}
+  }
+}

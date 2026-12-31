@@ -1,0 +1,17 @@
+{
+  "slug": "refuseless",
+  "name": "Refuseless",
+  "category": "provider",
+  "website": "https://docs.refuseless.com",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-31"
+    }
+  ],
+  "files": {
+    "mark-light.svg": {}
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "recursive",
+  "name": "Recursive",
+  "category": "lab",
+  "website": "https://recursive.com",
+  "aliases": [],
+  "version": 1,
+  "versions": [
+    {
+      "version": 1,
+      "since": "2026-12-31"
+    }
+  ],
+  "files": {
+    "lockup-dark.svg": {},
+    "lockup-light.svg": {},
+    "mark-dark.svg": {},
+    "mark-light.svg": {}
+  }
+}
