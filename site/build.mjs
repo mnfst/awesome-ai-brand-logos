@@ -98,9 +98,10 @@ ${body}
 <footer class="foot">
   ${sky()}
   <div class="foot-in">
+    <p class="foot-made">Made with <img src="/assets/heart.png" alt="love" width="18" height="16"> by <a href="https://manifest.build" rel="noopener">Manifest</a></p>
     <p><strong>${brands.length} brands</strong> ready to use. Free and open source.</p>
     <p>Every logo belongs to its owner and is shown here to identify the brand. <a href="/about/">Read more</a></p>
-    <p class="foot-links"><a href="/">All logos</a> ${CATEGORIES.map((c) => `<a href="/${c.path}/">${c.title}</a>`).join(' ')} <a href="/api/">API</a> <a href="https://github.com/${REPO}" rel="noopener">GitHub</a> <a href="https://manifest.build" rel="noopener">By Manifest</a> <a class="foot-heart" href="#play" hidden aria-label="Play the hidden game"><img src="/assets/heart.png" alt="" width="18" height="16"></a></p>
+    <p class="foot-links"><a href="/">All logos</a> ${CATEGORIES.map((c) => `<a href="/${c.path}/">${c.title}</a>`).join(' ')} <a href="/api/">API</a> <a href="https://github.com/${REPO}" rel="noopener">GitHub</a> <a class="foot-heart" href="#play" hidden aria-label="Play the hidden game"><img src="/assets/heart.png" alt="" width="18" height="16"></a></p>
   </div>
 </footer>
 <div class="hud" aria-live="polite"><span class="hud-title"></span><span class="hud-score">SCORE <b>0000</b></span></div>

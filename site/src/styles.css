@@ -269,6 +269,7 @@ code, pre { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; }
 .foot-in { position: relative; z-index: 1; }
 .foot p { margin: 6px 0; }
 .foot-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; font: 400 19px var(--pixel); margin-top: 16px !important; }
+.foot-made img { image-rendering: pixelated; vertical-align: -2px; margin: 0 2px; }
 .foot-heart img { image-rendering: pixelated; vertical-align: middle; }
 
 /* Score, toast, +1 */
