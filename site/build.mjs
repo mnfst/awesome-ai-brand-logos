@@ -91,7 +91,6 @@ ${og}
     <a href="/api/">API</a>
     <a href="/about/">About</a>
     <a href="https://github.com/${REPO}" rel="noopener">GitHub</a>
-    <a class="by" href="https://manifest.build" rel="noopener">By Manifest</a>
     <button class="mode" type="button" aria-label="Switch between day and night"><span class="mode-sun">${ICON.sun}</span><span class="mode-moon">${ICON.moon}</span></button>
   </nav>
 </header>
