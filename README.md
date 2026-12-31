@@ -20,14 +20,14 @@ and at most 1024 px wide.
 
 | Shape      | What it is                              | Example |
 | ---------- | --------------------------------------- | ------- |
-| `mark`     | The symbol alone                        | <img src="logos/gemini/mark-light.svg" height="28" alt="Gemini mark"> |
-| `wordmark` | The name in its lettering               | <picture><source media="(prefers-color-scheme: dark)" srcset="logos/gemini/wordmark-dark.svg"><img src="logos/gemini/wordmark-light.svg" height="22" alt="Gemini wordmark"></picture> |
-| `lockup`   | The full logo, the symbol with the name | <img src="logos/gemini/lockup-light.svg" height="28" alt="Gemini lockup"> |
+| `mark`     | The symbol alone                        | <img src="logos/alibaba/mark-light.svg" height="28" alt="Alibaba mark"> |
+| `wordmark` | The name in its lettering               | <picture><source media="(prefers-color-scheme: dark)" srcset="logos/alibaba/wordmark-dark.svg"><img src="logos/alibaba/wordmark-light.svg" height="22" alt="Alibaba wordmark"></picture> |
+| `lockup`   | The full logo, the symbol with the name | <img src="logos/alibaba/lockup-light.svg" height="28" alt="Alibaba lockup"> |
 
 | Page    | What it is                                                | Example |
 | ------- | --------------------------------------------------------- | ------- |
-| `light` | The logo to show on a light page                          | <img src=".github/examples/page-light.svg" height="48" alt="Gemini wordmark on a light page"> |
-| `dark`  | The logo to show on a dark page, when the brand draws one | <img src=".github/examples/page-dark.svg" height="48" alt="Gemini wordmark on a dark page"> |
+| `light` | The logo to show on a light page                          | <img src=".github/examples/page-light.svg" height="48" alt="Alibaba wordmark on a light page"> |
+| `dark`  | The logo to show on a dark page, when the brand draws one | <img src=".github/examples/page-dark.svg" height="48" alt="Alibaba wordmark on a dark page"> |
 
 A brand has only the shapes its owner draws. When a brand has no `dark` file, its `light`
 file reads on both pages. Some brands also have a `black` and a `white` file, the logo in
