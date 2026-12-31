@@ -124,8 +124,8 @@
     "name": "ainetcafe",
     "category": "app",
     "website": "https://ainetcafe.com",
-    "state": "Not tried yet",
-    "issue": null
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-ai-brand-logos/issues/50"
   },
   {
     "slug": "aionly",
@@ -192,14 +192,6 @@
     "issue": null
   },
   {
-    "slug": "apple-intelligence",
-    "name": "Apple Intelligence",
-    "category": "app",
-    "website": "https://www.apple.com/apple-intelligence",
-    "state": "Not tried yet",
-    "issue": null
-  },
-  {
     "slug": "atom-infinite",
     "name": "Atom-Infinite",
     "category": "provider",
@@ -220,7 +212,7 @@
     "name": "Autarcho",
     "category": "provider",
     "website": "https://autarcho.com",
-    "state": "Not tried yet",
+    "state": "Logo wanted",
     "issue": null
   },
   {
@@ -268,8 +260,8 @@
     "name": "BigScience",
     "category": "lab",
     "website": "https://bigscience.huggingface.co",
-    "state": "Not tried yet",
-    "issue": null
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-ai-brand-logos/issues/54"
   },
   {
     "slug": "blueclaw",
@@ -380,7 +372,7 @@
     "name": "Clarifai",
     "category": "provider",
     "website": "https://www.clarifai.com",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -406,14 +398,6 @@
     "website": "https://docs.cloudferro.com",
     "state": "Not tried yet",
     "issue": null
-  },
-  {
-    "slug": "cloudsway",
-    "name": "Cloudsway",
-    "category": "provider",
-    "website": "https://www.cloudsway.ai",
-    "state": "Logo wanted",
-    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/32"
   },
   {
     "slug": "codestral",
@@ -476,7 +460,7 @@
     "name": "CrossModel",
     "category": "gateway",
     "website": "https://www.crossmodel.ai",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -596,7 +580,7 @@
     "name": "Fortytwo",
     "category": "provider",
     "website": "https://docs.fortytwo.network",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -636,7 +620,7 @@
     "name": "Ghast",
     "category": "app",
     "website": "https://ghast.trapezohe.ai",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -660,7 +644,7 @@
     "name": "GitLab Duo",
     "category": "app",
     "website": "https://docs.gitlab.com",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -764,7 +748,7 @@
     "name": "Hubris",
     "category": "gateway",
     "website": "https://hubris.pro",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -780,8 +764,8 @@
     "name": "Image 2",
     "category": "app",
     "website": "https://image2.to",
-    "state": "Not tried yet",
-    "issue": null
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-ai-brand-logos/issues/55"
   },
   {
     "slug": "inclusionai",
@@ -820,7 +804,7 @@
     "name": "Inference Cooperative",
     "category": "provider",
     "website": "https://inference.coop",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -846,14 +830,6 @@
     "website": "https://infersia.com",
     "state": "Not tried yet",
     "issue": null
-  },
-  {
-    "slug": "inferx",
-    "name": "InferX",
-    "category": "provider",
-    "website": "https://model.inferx.net",
-    "state": "Logo wanted",
-    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/21"
   },
   {
     "slug": "infomaniak",
@@ -1108,7 +1084,7 @@
     "name": "Makora",
     "category": "provider",
     "website": "https://www.makora.com",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -1240,14 +1216,6 @@
     "issue": null
   },
   {
-    "slug": "nan",
-    "name": "NaN",
-    "category": "provider",
-    "website": "https://nan.builders",
-    "state": "Logo wanted",
-    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/39"
-  },
-  {
     "slug": "nano-gpt",
     "name": "NanoGPT",
     "category": "gateway",
@@ -1286,14 +1254,6 @@
     "website": "https://api.nex-agi.cn",
     "state": "Logo wanted",
     "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/24"
-  },
-  {
-    "slug": "nomic-ai",
-    "name": "Nomic AI",
-    "category": "lab",
-    "website": "https://www.nomic.ai",
-    "state": "Logo wanted",
-    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/31"
   },
   {
     "slug": "nscale",
@@ -1492,7 +1452,7 @@
     "name": "PlayHT",
     "category": "lab",
     "website": "https://play.ht",
-    "state": "Not tried yet",
+    "state": "Logo wanted",
     "issue": null
   },
   {
@@ -1532,7 +1492,7 @@
     "name": "Prime Inference",
     "category": "provider",
     "website": "https://docs.primeintellect.ai",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -1564,7 +1524,7 @@
     "name": "Privatemode",
     "category": "provider",
     "website": "https://docs.privatemode.ai",
-    "state": "Not tried yet",
+    "state": "Pull request open",
     "issue": null
   },
   {
@@ -1608,36 +1568,12 @@
     "issue": null
   },
   {
-    "slug": "recursive",
-    "name": "Recursive",
-    "category": "lab",
-    "website": "https://recursive.com",
-    "state": "Logo wanted",
-    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/17"
-  },
-  {
-    "slug": "refuseless",
-    "name": "Refuseless",
-    "category": "provider",
-    "website": "https://docs.refuseless.com",
-    "state": "Logo wanted",
-    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/40"
-  },
-  {
     "slug": "regolo-ai",
     "name": "Regolo AI",
     "category": "provider",
     "website": "https://docs.regolo.ai",
     "state": "Not tried yet",
     "issue": null
-  },
-  {
-    "slug": "requesty",
-    "name": "Requesty",
-    "category": "gateway",
-    "website": "https://requesty.ai",
-    "state": "Logo wanted",
-    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/13"
   },
   {
     "slug": "resetdata",
@@ -1684,8 +1620,8 @@
     "name": "RikkaHub",
     "category": "app",
     "website": "https://rikka-ai.com",
-    "state": "Not tried yet",
-    "issue": null
+    "state": "Logo wanted",
+    "issue": "https://github.com/mnfst/awesome-ai-brand-logos/issues/56"
   },
   {
     "slug": "rinna",
@@ -1748,14 +1684,6 @@
     "name": "sail",
     "category": "provider",
     "website": null,
-    "state": "Not tried yet",
-    "issue": null
-  },
-  {
-    "slug": "sail-research",
-    "name": "Sail Research",
-    "category": "provider",
-    "website": "https://www.sailresearch.com",
     "state": "Not tried yet",
     "issue": null
   },
@@ -2054,14 +1982,6 @@
     "website": null,
     "state": "Not tried yet",
     "issue": null
-  },
-  {
-    "slug": "toapis",
-    "name": "ToAPIs",
-    "category": "provider",
-    "website": "https://docs.toapis.com",
-    "state": "Logo wanted",
-    "issue": "https://github.com/mnfst/awesome-llm-provider-logos/issues/23"
   },
   {
     "slug": "tokenharbor",
