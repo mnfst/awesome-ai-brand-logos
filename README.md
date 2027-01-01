@@ -349,7 +349,7 @@ The services that run models.
 </tr>
 <tr>
 <td align="center" width="140"><a href="logos/vertexai"><img src="logos/vertexai/mark-light.svg" width="48" height="48" alt="VertexAI (Google)"></a><br><sub>VertexAI</sub></td>
-<td align="center" width="140"><a href="logos/vllm"><img src="logos/vllm/mark-light.svg" width="48" height="48" alt="vLLM"></a><br><sub>vLLM</sub></td>
+<td align="center" width="140"><a href="logos/vllm"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/vllm/mark-dark.svg"><img src="logos/vllm/mark-light.svg" width="48" height="48" alt="vLLM"></picture></a><br><sub>vLLM</sub></td>
 <td align="center" width="140"><a href="logos/volcengine"><img src="logos/volcengine/mark-light.svg" width="48" height="48" alt="Volcengine (火山引擎)"></a><br><sub>Volcengine</sub></td>
 <td align="center" width="140"><a href="logos/wafer"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/wafer/mark-dark.svg"><img src="logos/wafer/mark-light.svg" width="48" height="48" alt="Wafer"></picture></a><br><sub>Wafer</sub></td>
 <td align="center" width="140"><a href="logos/wavespeed"><picture><source media="(prefers-color-scheme: dark)" srcset="logos/wavespeed/mark-dark.svg"><img src="logos/wavespeed/mark-light.svg" width="48" height="48" alt="WaveSpeed"></picture></a><br><sub>WaveSpeed</sub></td>
